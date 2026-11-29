@@ -198,6 +198,11 @@
       "origin": "owned"
     },
     {
+      "path": "/news/bret-physical-exercises",
+      "file": "news/bret-physical-exercises.html",
+      "origin": "owned"
+    },
+    {
       "path": "/news/bret-journey-games",
       "file": "news/bret-journey-games.html",
       "origin": "owned"
@@ -699,6 +704,12 @@
     {
       "path": "/news",
       "exactSuffix": "/news",
+      "origin": "owned",
+      "sourceNoindex": false
+    },
+    {
+      "path": "/news/bret-physical-exercises",
+      "exactSuffix": "/news/bret-physical-exercises",
       "origin": "owned",
       "sourceNoindex": false
     },

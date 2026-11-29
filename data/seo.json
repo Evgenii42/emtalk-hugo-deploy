@@ -77,7 +77,7 @@
       "imageHeight": 1000
     },
     "/articles/how-to-know-if-you-are-burned-out": {
-      "title": "How to Know If You\u2019re Burned Out: Signs and Burnout Tests | EmTalk",
+      "title": "How to Know If You’re Burned Out: Signs and Burnout Tests | EmTalk",
       "description": "Read about signs of work-related burnout and questionnaires discussed in burnout research. Read or listen to the article on EmTalk.",
       "indexable": true,
       "image": "/media/405e3132b8bf95c14913-a870_6a8b1c1e55f48eb328f6f1ed_Generated-20Image-20August-2020-2C-202026-20--2012_34AM.webp",
@@ -122,11 +122,11 @@
       "imageHeight": 500
     },
     "/articles/what-burnout-really-is-and-why-rest-alone-wont-fix-it": {
-      "title": "What Burnout Really Is - and Why Rest Alone Won\u2019t Fix It | EmTalk",
+      "title": "What Burnout Really Is - and Why Rest Alone Won’t Fix It | EmTalk",
       "description": "Explore work-related exhaustion, the meaning of burnout and why recovery involves more than rest. Read or listen on EmTalk.",
       "indexable": true,
       "image": "/media/19b341ee6f2e1fce3890-f7a838_6a871eeb3441bbcea62f5ebc_-D0-B3-D0-BE-D0-BB-D1-83-D0-B1-D1-8C-201600-D1-851000.webp",
-      "headline": "What burnout really is and why rest alone won\u2019t fix it",
+      "headline": "What burnout really is and why rest alone won’t fix it",
       "imageWidth": 1600,
       "imageHeight": 1000
     },
@@ -135,13 +135,13 @@
       "description": "Explore sleep, rest and their role in everyday life in an introductory EmTalk article. Read the text or listen to the audio version.",
       "indexable": true,
       "image": "/media/bab45c4afdd0bb086900-d92fc3e55b10f7c03_6a6092212de65c51e9f8c5f4_-D0-B4-D0-B5-D1-81-D0-BA-D1-82-D0-BE-D0-BF.webp",
-      "headline": "A deep dive into sleep \u2014 the most underrated power hack in your career and life",
+      "headline": "A deep dive into sleep — the most underrated power hack in your career and life",
       "imageWidth": 1600,
       "imageHeight": 1000
     },
     "/bret": {
       "title": "Bret: Breathing, Relaxation and Games | EmTalk",
-      "description": "Try Bret breathing, guided meditations and four little games on the web. Physical practices are coming soon. Or get Bret on Android.",
+      "description": "Try Bret breathing, guided meditations and four little games on the web. Video-guided muscle relaxation is available. Or get Bret on Android.",
       "indexable": true,
       "headline": "Make a little space for yourself.",
       "image": "/media/social-bret.417874ecbd3d.webp",
@@ -284,7 +284,7 @@
     },
     "/tests/motivation-test-by-gerchikov": {
       "title": "Gerchikov Workplace Motivation Test | EmTalk",
-      "description": "Explore Gerchikov\u2019s workplace motivation questionnaire covering five motivation types.",
+      "description": "Explore Gerchikov’s workplace motivation questionnaire covering five motivation types.",
       "indexable": true,
       "image": "/media/ef13f351d1ca10926004-6a9dd83863edcc1eecfa6009_6a7a460b480ef2ffaef65209_motivation-test-by-gerchikov-16x10.webp",
       "headline": "Motivation Test by Gerchikov",
@@ -331,7 +331,7 @@
     },
     "/bret/practice": {
       "title": "Free Breathing Timer and Custom Rhythms | BRET",
-      "description": "Use a box breathing or 4-7-8 timer, or create a custom rhythm. Physical practices are coming soon. Free BRET web practice, with no account needed.",
+      "description": "Use a box breathing or 4-7-8 timer, or create a custom rhythm. Video-guided muscle relaxation is available. Free BRET web practice, with no account needed.",
       "indexable": false,
       "headline": "Breathing timer and custom rhythms"
     },
@@ -348,7 +348,7 @@
     "/news/bret-browser-practice": {
       "title": "Make room for a short pause with BRET | EmTalk",
       "headline": "Make room for a short pause with BRET",
-      "description": "Choose a breathing rhythm in your browser. Physical practices are coming soon.",
+      "description": "Choose a breathing rhythm in your browser. Video-guided muscle relaxation is available.",
       "indexable": true,
       "image": "/media/social-news-bret-practice.3a5f2768c6d5.webp",
       "imageWidth": 1200,
@@ -397,7 +397,7 @@
     },
     "/bret/app": {
       "title": "Bret | EmTalk",
-      "description": "Choose breathing, guided meditation or four little games at your own pace. Physical practices are coming soon.",
+      "description": "Choose breathing, guided meditation or four little games at your own pace. Video-guided muscle relaxation is available.",
       "headline": "Bret",
       "indexable": false
     },
@@ -422,7 +422,7 @@
     "/news/bret-journey-games": {
       "title": "Bret Breathing Journey, Games and Meditation | EmTalk",
       "headline": "A new Bret: breathing journeys, games and guided moments",
-      "description": "Explore Bret's breathing journey, four little games and two English guided meditations on the web. Physical practices are coming soon.",
+      "description": "Explore Bret's breathing journey, four little games and two English guided meditations on the web. Video-guided muscle relaxation is available.",
       "indexable": true,
       "image": "/media/social-news-bret-journey.65ba1a171925.webp",
       "imageWidth": 1200,
@@ -438,6 +438,16 @@
       "imageWidth": 1200,
       "imageHeight": 630,
       "imageAlt": "Two compared option shapes with the DOS title for the new decision workspace"
+    },
+    "/news/bret-physical-exercises": {
+      "title": "BRET Video-Guided Muscle Relaxation | EmTalk",
+      "headline": "Video-guided muscle relaxation is now in BRET",
+      "description": "Follow clear illustrated movements, take time to release tension and choose your sound in Practice settings.",
+      "indexable": true,
+      "image": "/media/social-news-bret-physical.2d04ea4fa1eaa6b4.webp",
+      "imageWidth": 720,
+      "imageHeight": 716,
+      "imageAlt": "The BRET woman demonstrating a forehead relaxation exercise"
     }
   }
 }

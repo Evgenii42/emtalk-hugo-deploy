@@ -4,6 +4,7 @@ import { renderSceneResult, writeFinishedPlace } from "./host-result.mjs";
 import { mountGame } from "./play.mjs";
 import { accrueTime, settleGoal } from "./session.mjs";
 import { setupDirections } from "./directions.mjs";
+import { setupPhysical } from "./physical.mjs";
 import { setupMeditation } from "./meditation.mjs";
 import { createProgressStore } from "./persistence.mjs";
 import { createViewHistory } from "./navigation.mjs";
@@ -68,6 +69,7 @@ let selected = null,
   runResult = null,
   directions = null,
   meditation = null,
+  physical = null,
   progressText = "";
 let frameId = 0;
 let checkpointRequest = null;
@@ -118,6 +120,7 @@ function cleanupGamesInitialization() {
     destroy();
   } finally {
     try {
+      physical?.dispose();
       if (typeof meditation?.dispose === "function") meditation.dispose();
       else meditation?.hide();
     } finally {
@@ -476,6 +479,7 @@ function renderGameHome() {
 }
 function hideViews() {
   meditation?.hide();
+  physical?.hide();
   $$("[data-game-home],[data-catalog],[data-player],[data-garden]").forEach(
     (n) => (n.hidden = true),
   );
@@ -1002,9 +1006,11 @@ function leaveGames() {
   return true;
 }
 meditation = setupMeditation(root);
+physical = setupPhysical(root);
 directions = setupDirections(root, {
   onMeditation: options => meditation.show(options),
-  onDirectionChange: () => meditation.hide(),
+  onPhysical: options => physical.show(options),
+  onDirectionChange: () => { meditation.hide(); physical.hide(); },
   onGames: library,
   onView: recordView,
   onLeave: leaveGames,

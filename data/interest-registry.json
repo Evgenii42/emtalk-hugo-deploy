@@ -204,6 +204,10 @@
     "/news/dos-workspace-update": [
       "page",
       "news"
+    ],
+    "/news/bret-physical-exercises": [
+      "page",
+      "news"
     ]
   },
   "labels": {

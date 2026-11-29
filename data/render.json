@@ -25097,7 +25097,7 @@
         "mode": "augment",
         "language": "en",
         "title": "Bret: a little space for yourself",
-        "lead": "Breathing, guided meditation and little games, at your own pace. Physical practices are coming soon on the web. Try Bret here or get the Android app.",
+        "lead": "Breathing, guided meditation and little games, at your own pace. Video-guided muscle relaxation is available on the web. Try Bret here or get the Android app.",
         "indexable": true,
         "sections": [],
         "actions": [
@@ -25107,7 +25107,7 @@
           }
         ]
       },
-      "ownedHash": "5d6459e493bb033b834d9ac3c2e66eeb55fc978e2d4b63777d3676046868c3ed",
+      "ownedHash": "a76521890a193895c1d9f179eea8db92121477bd0ce9acec7a5b15f5972c9da8",
       "skipTarget": {
         "id": "emtalk-main",
         "href": "#emtalk-main"
@@ -113489,7 +113489,7 @@
       "language": "en",
       "family": "owned",
       "origin": "owned",
-      "sourceHash": "e162eadd3a6027aee0a8a2f3624df6f1f4190b509063f96556488579016b1708",
+      "sourceHash": "758cea51858dcca96c1129a459c027d12bcba12166e9992698f4d9d6dd399dbc",
       "body": {
         "tag": "body",
         "attributes": {
@@ -113518,7 +113518,7 @@
         "mode": "new",
         "language": "en",
         "title": "Breathing timer and custom rhythms",
-        "lead": "Use five breathing rhythms, including box breathing and 4-7-8, or create a custom rhythm. Physical practices are coming soon. Free to use, without an account.",
+        "lead": "Use five breathing rhythms, including box breathing and 4-7-8, or create a custom rhythm. Video-guided muscle relaxation is available. Free to use, without an account.",
         "indexable": false,
         "sections": [],
         "actions": [
@@ -113528,7 +113528,7 @@
           }
         ]
       },
-      "ownedHash": "e162eadd3a6027aee0a8a2f3624df6f1f4190b509063f96556488579016b1708",
+      "ownedHash": "758cea51858dcca96c1129a459c027d12bcba12166e9992698f4d9d6dd399dbc",
       "skipTarget": {
         "id": "emtalk-main",
         "href": "#emtalk-main"
@@ -113777,6 +113777,72 @@
         "summary": "Project updates, product development and reading highlights across EmTalk.",
         "kind": "index",
         "draft": false
+      },
+      "skipTarget": {
+        "id": "emtalk-main",
+        "href": "#emtalk-main"
+      }
+    },
+    "/news/bret-physical-exercises": {
+      "routeId": "/news/bret-physical-exercises",
+      "title": "Video-guided muscle relaxation is now in BRET",
+      "language": "en",
+      "family": "owned",
+      "origin": "owned",
+      "sourceHash": "d2af24d9588db2a408b0fa11e33488e17d9ccba844d114c707c1e60464606184",
+      "body": {
+        "tag": "body",
+        "attributes": {
+          "class": "intent-page"
+        },
+        "children": [],
+        "void": false
+      },
+      "metadata": [],
+      "icons": [
+        {
+          "href": "/media/3561a3f39e4c5c23f6bc-69b87b346447532decbf8440_Logo.webp",
+          "rel": "shortcut icon",
+          "type": "image/x-icon"
+        },
+        {
+          "href": "/media/eb833c3fa2140894824f-69b87aa84a31aee24299973c_Logo.webp",
+          "rel": "apple-touch-icon"
+        }
+      ],
+      "structuredData": [],
+      "testModel": null,
+      "audioMp3": "",
+      "css": "css/intent-pages.css",
+      "ownedEntry": {
+        "mode": "new",
+        "language": "en",
+        "title": "Video-guided muscle relaxation is now in BRET",
+        "lead": "Follow clear illustrated movements, take time to release tension and choose your sound in Practice settings.",
+        "sections": [],
+        "actions": [],
+        "indexable": true
+      },
+      "ownedHash": "d2af24d9588db2a408b0fa11e33488e17d9ccba844d114c707c1e60464606184",
+      "newsEntry": {
+        "title": "Video-guided muscle relaxation is now in BRET",
+        "routeId": "/news/bret-physical-exercises",
+        "layout": "source",
+        "url": "/news/bret-physical-exercises.html",
+        "managedBy": "news033-author",
+        "summary": "Follow clear illustrated movements, take time to release tension and choose your sound in Practice settings.",
+        "kind": "product",
+        "availability": "available",
+        "draft": false,
+        "date": "2026-11-29",
+        "bodyParagraphs": [
+          "BRET now offers video-guided progressive muscle relaxation in the browser. Follow the illustrated character, movement arrows, visible phase labels and a timer at your own pace. Choose the full practice or a shorter set for the face, upper body, lower body or calm breathing.",
+          "Keep the effort gentle and continue breathing comfortably. The demonstrations make the movement clear; there is no need to copy an exaggerated expression or force a muscle. Pause or stop whenever you need.",
+          "Voice instructions, background music, track choice and music volume are separate options in Practice settings. Choose Soft Light or Quiet Strings, or practise without music. Sound preferences stay on your device. Spoken guidance currently covers the forehead exercise; every step also has visible English instructions.",
+          "The browser experience is available now without an account. Native application delivery is being prepared separately; this announcement does not claim that the new player is already implemented in the mobile app."
+        ],
+        "relatedRoute": "/bret/app#physical",
+        "ctaLabel": "Open Physical practice"
       },
       "skipTarget": {
         "id": "emtalk-main",

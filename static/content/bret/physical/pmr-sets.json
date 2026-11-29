@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "sets": [
+    {
+      "id": "complete",
+      "title": "Full practice",
+      "manifest": "/content/bret/physical/pmr-complete.json",
+      "clipIds": [
+        "00",
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "version": "4601b09490398080"
+    },
+    {
+      "id": "face",
+      "title": "Face relaxation",
+      "manifest": "/content/bret/physical/pmr-face.json",
+      "clipIds": [
+        "00",
+        "01",
+        "02",
+        "03",
+        "14",
+        "15",
+        "18"
+      ],
+      "version": "45167b2b6c136268"
+    },
+    {
+      "id": "upper-body",
+      "title": "Upper body relaxation",
+      "manifest": "/content/bret/physical/pmr-upper-body.json",
+      "clipIds": [
+        "00",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "14",
+        "15",
+        "18"
+      ],
+      "version": "0fdc3f6f252985f6"
+    },
+    {
+      "id": "lower-body",
+      "title": "Lower body relaxation",
+      "manifest": "/content/bret/physical/pmr-lower-body.json",
+      "clipIds": [
+        "00",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "18"
+      ],
+      "version": "9820e06ee96ec6fa"
+    },
+    {
+      "id": "breathing",
+      "title": "Calm breathing",
+      "manifest": "/content/bret/physical/pmr-breathing.json",
+      "clipIds": [
+        "00",
+        "17",
+        "18"
+      ],
+      "version": "ad68f037fbf8f8bb"
+    }
+  ],
+  "version": "3ea8e8887da6908e"
+}

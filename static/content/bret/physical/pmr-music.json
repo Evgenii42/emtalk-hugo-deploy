@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "pmr-background-h10",
+  "defaultEnabled": false,
+  "defaultSelection": "daylight",
+  "selectionBasis": "provisional design default; both candidates provided for listening",
+  "defaultVolume": 0.65,
+  "assets": [
+    {
+      "id": "daylight",
+      "title": "Soft Light",
+      "url": "/media/bret/pmr/pmr-music-soft-light.8a707d161daf688b.opus",
+      "durationSeconds": 76.0,
+      "sha256": "8a707d161daf688bfe009f152bda30f50db64d0bacaf1e89bb6dd980a95016b2",
+      "bytes": 479442,
+      "format": "audio/ogg; codecs=opus",
+      "integratedLUFS": -24.00638087455156,
+      "defaultVolume": 0.65
+    },
+    {
+      "id": "soft-strings",
+      "title": "Quiet Strings",
+      "url": "/media/bret/pmr/pmr-music-quiet-strings.edd9ce28e2c0d477.opus",
+      "durationSeconds": 76.0,
+      "sha256": "edd9ce28e2c0d4779a0986dd1f33bc5864673f8194529a65e5a8457b981af501",
+      "bytes": 504426,
+      "format": "audio/ogg; codecs=opus",
+      "integratedLUFS": -24.0088471497872,
+      "defaultVolume": 0.65
+    }
+  ],
+  "voiceEmbedded": false,
+  "rightsStatus": "owner_confirmed_corporate_permission",
+  "referenceVoiceAcceptedByOwner": "2026-11-30",
+  "playbackPolicy": {
+    "pageLoad": "silent",
+    "toggleOff": "music_only",
+    "pause": "all_tracks",
+    "stepBoundary": "continue_music_position",
+    "seek": "pause_music_then_resume_same_music_position",
+    "completion": "stop_music",
+    "tabHidden": "pause_all"
+  },
+  "speechDuckingGain": 0.75,
+  "balanceRevision": "v2",
+  "rightsConfirmedDate": "2026-11-30",
+  "delivery": "opus_only",
+  "version": "4f28f3b7a9d021b7"
+}

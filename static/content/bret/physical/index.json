@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "pmr",
+  "language": "en",
+  "sets": [
+    {
+      "id": "complete",
+      "title": "Full practice",
+      "jsonUrl": "/content/bret/physical/pmr-complete.json",
+      "version": "4601b09490398080",
+      "durationMs": 612000,
+      "clipCount": 19,
+      "narratedClipIds": [
+        "01"
+      ],
+      "thumbnailUrl": "/media/bret/pmr/pmr-01.2d04ea4fa1eaa6b4.webp"
+    },
+    {
+      "id": "face",
+      "title": "Face relaxation",
+      "jsonUrl": "/content/bret/physical/pmr-face.json",
+      "version": "45167b2b6c136268",
+      "durationMs": 174000,
+      "clipCount": 7,
+      "narratedClipIds": [
+        "01"
+      ],
+      "thumbnailUrl": "/media/bret/pmr/pmr-01.2d04ea4fa1eaa6b4.webp"
+    },
+    {
+      "id": "upper-body",
+      "title": "Upper body relaxation",
+      "jsonUrl": "/content/bret/physical/pmr-upper-body.json",
+      "version": "0fdc3f6f252985f6",
+      "durationMs": 288000,
+      "clipCount": 10,
+      "narratedClipIds": [],
+      "thumbnailUrl": "/media/bret/pmr/pmr-04.440b4051c2ef8a67.webp"
+    },
+    {
+      "id": "lower-body",
+      "title": "Lower body relaxation",
+      "jsonUrl": "/content/bret/physical/pmr-lower-body.json",
+      "version": "9820e06ee96ec6fa",
+      "durationMs": 214000,
+      "clipCount": 8,
+      "narratedClipIds": [],
+      "thumbnailUrl": "/media/bret/pmr/pmr-10.7f3627b492f3b006.webp"
+    },
+    {
+      "id": "breathing",
+      "title": "Calm breathing",
+      "jsonUrl": "/content/bret/physical/pmr-breathing.json",
+      "version": "ad68f037fbf8f8bb",
+      "durationMs": 56000,
+      "clipCount": 3,
+      "narratedClipIds": [],
+      "thumbnailUrl": "/media/bret/pmr/pmr-17.332ac035e583ca98.webp"
+    }
+  ],
+  "musicJsonUrl": "/content/bret/physical/pmr-music.json",
+  "musicVersion": "4f28f3b7a9d021b7",
+  "deliveryFormats": {
+    "video": [
+      "video/webm; codecs=vp9"
+    ],
+    "audio": [
+      "audio/ogg; codecs=opus"
+    ]
+  },
+  "offlinePolicy": "explicit_download_required",
+  "narrationCoverage": "forehead_only",
+  "version": "fd7990f6bbf0cc0e"
+}

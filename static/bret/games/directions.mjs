@@ -13,11 +13,11 @@ const DIRECTIONS = Object.freeze({
   },
   physical: {
     heading: "Physical",
-    copy: "Guided body practices are coming soon. A little space to release tension and move gently, at your own pace.",
+    copy: "Follow a complete, video-guided muscle relaxation practice at your own pace.",
     name: "Progressive Muscle Relaxation",
     category: "GUIDED BODY PRACTICE",
-    description: "A gentle body practice is on its way.",
-    chip: "Coming soon",
+    description: "Gentle movements and time to release tension.",
+    chip: "Video guidance",
     image: "physical.webp",
     mode: null,
   },
@@ -35,7 +35,7 @@ const DIRECTIONS = Object.freeze({
 const ORDER = ["breath", "physical", "meditation"];
 export function setupDirections(
   root,
-  { onGames = () => {}, onLeave = () => {}, onGarden = () => {}, onView = () => {}, onMeditation = () => {}, onDirectionChange = () => {} } = {},
+  { onGames = () => {}, onLeave = () => {}, onGarden = () => {}, onView = () => {}, onMeditation = () => {}, onPhysical = () => {}, onDirectionChange = () => {} } = {},
 ) {
   const $ = (s) => root.querySelector(s),
     $$ = (s) => [...root.querySelectorAll(s)],
@@ -49,7 +49,7 @@ export function setupDirections(
     ? window.matchMedia("(max-width:767px)") : null;
   let current = "games",
     startX = null,
-    lastSwipe = 0;
+    lastSwipe = -Infinity;
   // These two template-owned controls intentionally survive carousel renders.
   // render() moves them into the new active card before replacing the old track;
   // never clone them or leave their ownership with a discarded card.
@@ -149,7 +149,7 @@ export function setupDirections(
     // Their accessible button names identify the section during exploration.
     if (active) b.append(plate);
     on(b, "click", (e) => {
-      if (e.detail && performance.now() - lastSwipe < 350) return;
+      if (performance.now() - lastSwipe < 350) return;
       if (current !== name) {
         show(name);
         if (!panel.hidden) $("[data-direction-card].is-active")?.focus({ preventScroll: true });
@@ -177,6 +177,9 @@ export function setupDirections(
   }
 
   function render(name) {
+    // Physical and meditation have dedicated players in show(); this carousel
+    // only owns the breathing entry and its Journey/settings links.
+    if (name !== "breath") throw Error("Only breathing uses the direction carousel");
     // Replaced cards must not be retained by the page-lifetime abort signal.
     cardAbort.abort();
     cardAbort = new AbortController();
@@ -197,22 +200,13 @@ export function setupDirections(
       ),
     );
     alignTrack();
-    const available = Boolean(d.mode);
-    play.hidden = !available;
-    settings.hidden = !available;
-    if (available) {
-      const url =
-        name === "breath"
-          ? prefix + "/bret/journey/?mode=breathing&cycles=15"
-          : prefix + "/bret/practice?mode=" + d.mode;
-      play.href = url;
-      play.setAttribute("aria-label", d.playLabel);
-      settings.href = name === "breath" ? url + "#settings" : url;
-      settings.setAttribute("aria-label", d.settingsLabel);
-    } else {
-      play.removeAttribute("href");
-      settings.removeAttribute("href");
-    }
+    play.hidden = false;
+    settings.hidden = false;
+    const url = prefix + "/bret/journey/?mode=breathing&cycles=15";
+    play.href = url;
+    play.setAttribute("aria-label", d.playLabel);
+    settings.href = url + "#settings";
+    settings.setAttribute("aria-label", d.settingsLabel);
   }
   function show(name, { notify = true } = {}) {
     if (disposed) return;
@@ -238,13 +232,14 @@ export function setupDirections(
     $$("[data-game-home],[data-catalog],[data-player],[data-garden]").forEach(
       (n) => (n.hidden = true),
     );
-    panel.hidden = name === "meditation";
+    panel.hidden = name === "meditation" || name === "physical";
     if (name === "meditation") onMeditation({ focus: notify });
+    else if (name === "physical") onPhysical({ focus: notify });
     else render(name);
     if (notify) {
       onView(name);
       $("[data-direction-announcement]").textContent =
-        name === "meditation" ? "" : DIRECTIONS[name].heading + " selected.";
+        ["meditation","physical"].includes(name) ? "" : DIRECTIONS[name].heading + " selected.";
       window.scrollTo({ top: 0, behavior: "instant" });
     }
   }

@@ -148,7 +148,7 @@ cannot disappear behind the authored landing. The inherited footer still renders
 {{ end }}
 {{ if in (slice "/bret/app" "/bret/games") $page.routeId }}
   {{/* View styles precede the shared shell, which owns navigation positioning. */}}
-  {{ range slice "app" "play" "directions" "home" "meditation" "shell" }}
+  {{ range slice "app" "play" "directions" "home" "meditation" "physical" "shell" }}
     {{ $gameCss := resources.Get (printf "bret-games/%s.css" .) | resources.Copy (printf "bret/games/%s.css" .) | fingerprint }}
     <link rel="stylesheet" href="{{ $gameCss.RelPermalink }}" integrity="{{ $gameCss.Data.Integrity }}">
   {{ end }}

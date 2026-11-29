@@ -1,0 +1,2373 @@
+{
+  "schemaVersion": 1,
+  "id": "pmr-complete",
+  "revision": "PMR-web-142",
+  "language": "en",
+  "title": "Full practice",
+  "width": 720,
+  "height": 716,
+  "background": "#F5F1F8",
+  "phaseColours": {
+    "tense": "#FF7D09",
+    "relax": "#4AFF4A",
+    "switch": "#5B9FC9"
+  },
+  "durationMs": 612000,
+  "nominalDurationNote": "Excludes the user-controlled pause.",
+  "narrationStatus": "partial_forehead_accepted",
+  "clips": [
+    {
+      "id": "00",
+      "title": "Getting comfortable",
+      "instruction": "Sit comfortably, with your feet on the floor and your arms supported.",
+      "url": "/media/bret/pmr/pmr-00-720.e659453de89b6e96.webm",
+      "posterUrl": "/media/bret/pmr/pmr-00.7f3627b492f3b006.webp",
+      "mimeType": "video/webm",
+      "durationMs": 12000,
+      "frames": 288,
+      "fps": 24,
+      "sha256": "e659453de89b6e961aa0b665ec37b0f558228d308da387b7ce5c98cd31e211d7",
+      "bytes": 225540,
+      "sources": [
+        {
+          "url": "/media/bret/pmr/pmr-00-720.e659453de89b6e96.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 720,
+          "height": 716,
+          "sha256": "e659453de89b6e961aa0b665ec37b0f558228d308da387b7ce5c98cd31e211d7",
+          "bytes": 225540
+        },
+        {
+          "url": "/media/bret/pmr/pmr-00-360.71c3b53ad287ab64.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 360,
+          "height": 358,
+          "sha256": "71c3b53ad287ab6447066e37f577f9330c64b1be996c24abadcc3ab013ce55f0",
+          "bytes": 69964
+        }
+      ],
+      "phases": [
+        {
+          "id": "prepare-0",
+          "kind": "prepare",
+          "cycle": 0,
+          "startFrame": 0,
+          "endFrame": 96,
+          "state": "switch",
+          "instruction": "Sit comfortably, with your feet on the floor and your arms supported."
+        },
+        {
+          "id": "settle-1",
+          "kind": "settle",
+          "cycle": 0,
+          "startFrame": 96,
+          "endFrame": 192,
+          "state": "switch",
+          "instruction": "Use a gentle effort, without pain. Keep breathing naturally."
+        },
+        {
+          "id": "rest-2",
+          "kind": "rest",
+          "cycle": 0,
+          "startFrame": 192,
+          "endFrame": 288,
+          "state": "switch",
+          "instruction": "Notice the difference between tension and relaxation."
+        }
+      ],
+      "manualAdvance": false,
+      "bakedPhaseHalo": true,
+      "sourceRevision": "H7"
+    },
+    {
+      "id": "01",
+      "title": "Forehead",
+      "instruction": "Gently raise your eyebrows and notice your forehead tighten.",
+      "url": "/media/bret/pmr/pmr-01-720.97414d66be25c21e.webm",
+      "posterUrl": "/media/bret/pmr/pmr-01.2d04ea4fa1eaa6b4.webp",
+      "mimeType": "video/webm",
+      "durationMs": 40000,
+      "frames": 960,
+      "fps": 24,
+      "sha256": "97414d66be25c21e87dd7a4d91c96cefcbf90821ba469dd4cb174bcf805a91f6",
+      "bytes": 1774149,
+      "sources": [
+        {
+          "url": "/media/bret/pmr/pmr-01-720.97414d66be25c21e.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 720,
+          "height": 716,
+          "sha256": "97414d66be25c21e87dd7a4d91c96cefcbf90821ba469dd4cb174bcf805a91f6",
+          "bytes": 1774149
+        },
+        {
+          "url": "/media/bret/pmr/pmr-01-360.98788896e4018481.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 360,
+          "height": 358,
+          "sha256": "98788896e401848193a2728716dccf13ed36fbd00d2ed28c871893896244f736",
+          "bytes": 442677
+        }
+      ],
+      "phases": [
+        {
+          "id": "prepare-0",
+          "kind": "prepare",
+          "cycle": 1,
+          "startFrame": 0,
+          "endFrame": 72,
+          "state": "switch",
+          "instruction": "Gently raise your eyebrows and notice your forehead tighten."
+        },
+        {
+          "id": "raise-1",
+          "kind": "raise",
+          "cycle": 1,
+          "startFrame": 72,
+          "endFrame": 96,
+          "state": "tense",
+          "instruction": "Gently raise your eyebrows and notice your forehead tighten."
+        },
+        {
+          "id": "hold-2",
+          "kind": "hold",
+          "cycle": 1,
+          "startFrame": 96,
+          "endFrame": 216,
+          "state": "tense",
+          "instruction": "Keep a gentle effort. Continue breathing naturally."
+        },
+        {
+          "id": "release-3",
+          "kind": "release",
+          "cycle": 1,
+          "startFrame": 216,
+          "endFrame": 240,
+          "state": "relax",
+          "instruction": "Let the tension go."
+        },
+        {
+          "id": "rest-4",
+          "kind": "rest",
+          "cycle": 1,
+          "startFrame": 240,
+          "endFrame": 480,
+          "state": "relax",
+          "instruction": "Let the muscles soften. Notice the difference."
+        },
+        {
+          "id": "prepare-5",
+          "kind": "prepare",
+          "cycle": 2,
+          "startFrame": 480,
+          "endFrame": 528,
+          "state": "switch",
+          "instruction": "Once more. Gently raise your eyebrows and notice your forehead tighten."
+        },
+        {
+          "id": "raise-6",
+          "kind": "raise",
+          "cycle": 2,
+          "startFrame": 528,
+          "endFrame": 552,
+          "state": "tense",
+          "instruction": "Gently raise your eyebrows and notice your forehead tighten."
+        },
+        {
+          "id": "hold-7",
+          "kind": "hold",
+          "cycle": 2,
+          "startFrame": 552,
+          "endFrame": 672,
+          "state": "tense",
+          "instruction": "Keep a gentle effort. Continue breathing naturally."
+        },
+        {
+          "id": "release-8",
+          "kind": "release",
+          "cycle": 2,
+          "startFrame": 672,
+          "endFrame": 696,
+          "state": "relax",
+          "instruction": "Let the tension go."
+        },
+        {
+          "id": "rest-9",
+          "kind": "rest",
+          "cycle": 2,
+          "startFrame": 696,
+          "endFrame": 936,
+          "state": "relax",
+          "instruction": "Let the muscles soften. Notice the difference."
+        },
+        {
+          "id": "transition-10",
+          "kind": "transition",
+          "cycle": 2,
+          "startFrame": 936,
+          "endFrame": 960,
+          "state": "switch",
+          "instruction": "Rest comfortably before the next step."
+        }
+      ],
+      "manualAdvance": false,
+      "bakedPhaseHalo": true,
+      "sourceRevision": "H7",
+      "narration": {
+        "language": "en",
+        "durationMs": 40000,
+        "voice": "Alice, British",
+        "sources": [
+          {
+            "url": "/media/bret/pmr/pmr-voice-forehead.bcc29a2479c1932c.opus",
+            "mimeType": "audio/ogg; codecs=opus",
+            "sha256": "bcc29a2479c1932c35b6822845b4e066c18fbe00c05ee8ba324fe3ec8dc7769f",
+            "bytes": 122267
+          }
+        ],
+        "speechWindows": [
+          {
+            "start": 0,
+            "end": 1.4860833333333334
+          },
+          {
+            "start": 4,
+            "end": 5.904041666666666
+          },
+          {
+            "start": 9,
+            "end": 9.975249999999999
+          },
+          {
+            "start": 10,
+            "end": 11.671854166666666
+          },
+          {
+            "start": 20,
+            "end": 20.882375
+          },
+          {
+            "start": 23,
+            "end": 24.904041666666668
+          },
+          {
+            "start": 28,
+            "end": 28.97525
+          },
+          {
+            "start": 29,
+            "end": 30.671854166666666
+          }
+        ]
+      }
+    },
+    {
+      "id": "02",
+      "title": "Eyes, cheeks and nose",
+      "instruction": "Gently close your eyes, lift your cheeks and wrinkle your nose.",
+      "url": "/media/bret/pmr/pmr-02-720.bdcb3de0f10f85c3.webm",
+      "posterUrl": "/media/bret/pmr/pmr-02.0d38955842651c87.webp",
+      "mimeType": "video/webm",
+      "durationMs": 40000,
+      "frames": 960,
+      "fps": 24,
+      "sha256": "bdcb3de0f10f85c3a35106f7142cec99b03229232504c3ea4035f90f96dcd618",
+      "bytes": 1564794,
+      "sources": [
+        {
+          "url": "/media/bret/pmr/pmr-02-720.bdcb3de0f10f85c3.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 720,
+          "height": 716,
+          "sha256": "bdcb3de0f10f85c3a35106f7142cec99b03229232504c3ea4035f90f96dcd618",
+          "bytes": 1564794
+        },
+        {
+          "url": "/media/bret/pmr/pmr-02-360.7a0b1f3a99e8a07d.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 360,
+          "height": 358,
+          "sha256": "7a0b1f3a99e8a07dbb4895a86954fe879a91d867fbc8be2c5eaac2dcee79a6e7",
+          "bytes": 383536
+        }
+      ],
+      "phases": [
+        {
+          "id": "prepare-0",
+          "kind": "prepare",
+          "cycle": 1,
+          "startFrame": 0,
+          "endFrame": 72,
+          "state": "switch",
+          "instruction": "Gently close your eyes, lift your cheeks and wrinkle your nose."
+        },
+        {
+          "id": "raise-1",
+          "kind": "raise",
+          "cycle": 1,
+          "startFrame": 72,
+          "endFrame": 96,
+          "state": "tense",
+          "instruction": "Gently close your eyes, lift your cheeks and wrinkle your nose."
+        },
+        {
+          "id": "hold-2",
+          "kind": "hold",
+          "cycle": 1,
+          "startFrame": 96,
+          "endFrame": 216,
+          "state": "tense",
+          "instruction": "Keep a gentle effort. Continue breathing naturally."
+        },
+        {
+          "id": "release-3",
+          "kind": "release",
+          "cycle": 1,
+          "startFrame": 216,
+          "endFrame": 240,
+          "state": "relax",
+          "instruction": "Let the tension go."
+        },
+        {
+          "id": "rest-4",
+          "kind": "rest",
+          "cycle": 1,
+          "startFrame": 240,
+          "endFrame": 480,
+          "state": "relax",
+          "instruction": "Let the muscles soften. Notice the difference."
+        },
+        {
+          "id": "prepare-5",
+          "kind": "prepare",
+          "cycle": 2,
+          "startFrame": 480,
+          "endFrame": 528,
+          "state": "switch",
+          "instruction": "Once more. Gently close your eyes, lift your cheeks and wrinkle your nose."
+        },
+        {
+          "id": "raise-6",
+          "kind": "raise",
+          "cycle": 2,
+          "startFrame": 528,
+          "endFrame": 552,
+          "state": "tense",
+          "instruction": "Gently close your eyes, lift your cheeks and wrinkle your nose."
+        },
+        {
+          "id": "hold-7",
+          "kind": "hold",
+          "cycle": 2,
+          "startFrame": 552,
+          "endFrame": 672,
+          "state": "tense",
+          "instruction": "Keep a gentle effort. Continue breathing naturally."
+        },
+        {
+          "id": "release-8",
+          "kind": "release",
+          "cycle": 2,
+          "startFrame": 672,
+          "endFrame": 696,
+          "state": "relax",
+          "instruction": "Let the tension go."
+        },
+        {
+          "id": "rest-9",
+          "kind": "rest",
+          "cycle": 2,
+          "startFrame": 696,
+          "endFrame": 936,
+          "state": "relax",
+          "instruction": "Let the muscles soften. Notice the difference."
+        },
+        {
+          "id": "transition-10",
+          "kind": "transition",
+          "cycle": 2,
+          "startFrame": 936,
+          "endFrame": 960,
+          "state": "switch",
+          "instruction": "Rest comfortably before the next step."
+        }
+      ],
+      "manualAdvance": false,
+      "bakedPhaseHalo": true,
+      "sourceRevision": "H7"
+    },
+    {
+      "id": "03",
+      "title": "Lower face and jaw",
+      "instruction": "Gently tighten your lower face and stretch the corners of your mouth. Keep your jaw comfortable.",
+      "url": "/media/bret/pmr/pmr-03-720.a689448545b00fed.webm",
+      "posterUrl": "/media/bret/pmr/pmr-03.0d38955842651c87.webp",
+      "mimeType": "video/webm",
+      "durationMs": 40000,
+      "frames": 960,
+      "fps": 24,
+      "sha256": "a689448545b00fed56c81223556c01e07650f3892e53550afdbf2de7e47506d5",
+      "bytes": 1580821,
+      "sources": [
+        {
+          "url": "/media/bret/pmr/pmr-03-720.a689448545b00fed.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 720,
+          "height": 716,
+          "sha256": "a689448545b00fed56c81223556c01e07650f3892e53550afdbf2de7e47506d5",
+          "bytes": 1580821
+        },
+        {
+          "url": "/media/bret/pmr/pmr-03-360.a6136e87080a013c.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 360,
+          "height": 358,
+          "sha256": "a6136e87080a013c6a0430c61172c18787674650ef95fe11b869d86babfa8b72",
+          "bytes": 387694
+        }
+      ],
+      "phases": [
+        {
+          "id": "prepare-0",
+          "kind": "prepare",
+          "cycle": 1,
+          "startFrame": 0,
+          "endFrame": 72,
+          "state": "switch",
+          "instruction": "Gently tighten your lower face and stretch the corners of your mouth. Keep your jaw comfortable."
+        },
+        {
+          "id": "raise-1",
+          "kind": "raise",
+          "cycle": 1,
+          "startFrame": 72,
+          "endFrame": 96,
+          "state": "tense",
+          "instruction": "Gently tighten your lower face and stretch the corners of your mouth. Keep your jaw comfortable."
+        },
+        {
+          "id": "hold-2",
+          "kind": "hold",
+          "cycle": 1,
+          "startFrame": 96,
+          "endFrame": 216,
+          "state": "tense",
+          "instruction": "Keep a gentle effort. Continue breathing naturally."
+        },
+        {
+          "id": "release-3",
+          "kind": "release",
+          "cycle": 1,
+          "startFrame": 216,
+          "endFrame": 240,
+          "state": "relax",
+          "instruction": "Let the tension go."
+        },
+        {
+          "id": "rest-4",
+          "kind": "rest",
+          "cycle": 1,
+          "startFrame": 240,
+          "endFrame": 480,
+          "state": "relax",
+          "instruction": "Let the muscles soften. Notice the difference."
+        },
+        {
+          "id": "prepare-5",
+          "kind": "prepare",
+          "cycle": 2,
+          "startFrame": 480,
+          "endFrame": 528,
+          "state": "switch",
+          "instruction": "Once more. Gently tighten your lower face and stretch the corners of your mouth. Keep your jaw comfortable."
+        },
+        {
+          "id": "raise-6",
+          "kind": "raise",
+          "cycle": 2,
+          "startFrame": 528,
+          "endFrame": 552,
+          "state": "tense",
+          "instruction": "Gently tighten your lower face and stretch the corners of your mouth. Keep your jaw comfortable."
+        },
+        {
+          "id": "hold-7",
+          "kind": "hold",
+          "cycle": 2,
+          "startFrame": 552,
+          "endFrame": 672,
+          "state": "tense",
+          "instruction": "Keep a gentle effort. Continue breathing naturally."
+        },
+        {
+          "id": "release-8",
+          "kind": "release",
+          "cycle": 2,
+          "startFrame": 672,
+          "endFrame": 696,
+          "state": "relax",
+          "instruction": "Let the tension go."
+        },
+        {
+          "id": "rest-9",
+          "kind": "rest",
+          "cycle": 2,
+          "startFrame": 696,
+          "endFrame": 936,
+          "state": "relax",
+          "instruction": "Let the muscles soften. Notice the difference."
+        },
+        {
+          "id": "transition-10",
+          "kind": "transition",
+          "cycle": 2,
+          "startFrame": 936,
+          "endFrame": 960,
+          "state": "switch",
+          "instruction": "Rest comfortably before the next step."
+        }
+      ],
+      "manualAdvance": false,
+      "bakedPhaseHalo": true,
+      "sourceRevision": "H7"
+    },
+    {
+      "id": "04",
+      "title": "Neck and shoulders",
+      "instruction": "Lift your shoulders towards your ears. Keep your head upright.",
+      "url": "/media/bret/pmr/pmr-04-720.9c0a9e6555aee876.webm",
+      "posterUrl": "/media/bret/pmr/pmr-04.440b4051c2ef8a67.webp",
+      "mimeType": "video/webm",
+      "durationMs": 40000,
+      "frames": 960,
+      "fps": 24,
+      "sha256": "9c0a9e6555aee87683794355af1cf0dcee944762518ff838253e665517086c78",
+      "bytes": 936170,
+      "sources": [
+        {
+          "url": "/media/bret/pmr/pmr-04-720.9c0a9e6555aee876.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 720,
+          "height": 716,
+          "sha256": "9c0a9e6555aee87683794355af1cf0dcee944762518ff838253e665517086c78",
+          "bytes": 936170
+        },
+        {
+          "url": "/media/bret/pmr/pmr-04-360.078c9fa6812f78d9.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 360,
+          "height": 358,
+          "sha256": "078c9fa6812f78d9d015b1753649d20e1ec3c17e2d7cf3e56dcf16ac2e5279d4",
+          "bytes": 280503
+        }
+      ],
+      "phases": [
+        {
+          "id": "prepare-0",
+          "kind": "prepare",
+          "cycle": 1,
+          "startFrame": 0,
+          "endFrame": 72,
+          "state": "switch",
+          "instruction": "Lift your shoulders towards your ears. Keep your head upright."
+        },
+        {
+          "id": "raise-1",
+          "kind": "raise",
+          "cycle": 1,
+          "startFrame": 72,
+          "endFrame": 96,
+          "state": "tense",
+          "instruction": "Lift your shoulders towards your ears. Keep your head upright."
+        },
+        {
+          "id": "hold-2",
+          "kind": "hold",
+          "cycle": 1,
+          "startFrame": 96,
+          "endFrame": 216,
+          "state": "tense",
+          "instruction": "Keep a gentle effort. Continue breathing naturally."
+        },
+        {
+          "id": "release-3",
+          "kind": "release",
+          "cycle": 1,
+          "startFrame": 216,
+          "endFrame": 240,
+          "state": "relax",
+          "instruction": "Let the tension go."
+        },
+        {
+          "id": "rest-4",
+          "kind": "rest",
+          "cycle": 1,
+          "startFrame": 240,
+          "endFrame": 480,
+          "state": "relax",
+          "instruction": "Let the muscles soften. Notice the difference."
+        },
+        {
+          "id": "prepare-5",
+          "kind": "prepare",
+          "cycle": 2,
+          "startFrame": 480,
+          "endFrame": 528,
+          "state": "switch",
+          "instruction": "Once more. Lift your shoulders towards your ears. Keep your head upright."
+        },
+        {
+          "id": "raise-6",
+          "kind": "raise",
+          "cycle": 2,
+          "startFrame": 528,
+          "endFrame": 552,
+          "state": "tense",
+          "instruction": "Lift your shoulders towards your ears. Keep your head upright."
+        },
+        {
+          "id": "hold-7",
+          "kind": "hold",
+          "cycle": 2,
+          "startFrame": 552,
+          "endFrame": 672,
+          "state": "tense",
+          "instruction": "Keep a gentle effort. Continue breathing naturally."
+        },
+        {
+          "id": "release-8",
+          "kind": "release",
+          "cycle": 2,
+          "startFrame": 672,
+          "endFrame": 696,
+          "state": "relax",
+          "instruction": "Let the tension go."
+        },
+        {
+          "id": "rest-9",
+          "kind": "rest",
+          "cycle": 2,
+          "startFrame": 696,
+          "endFrame": 936,
+          "state": "relax",
+          "instruction": "Let the muscles soften. Notice the difference."
+        },
+        {
+          "id": "transition-10",
+          "kind": "transition",
+          "cycle": 2,
+          "startFrame": 936,
+          "endFrame": 960,
+          "state": "switch",
+          "instruction": "Rest comfortably before the next step."
+        }
+      ],
+      "manualAdvance": false,
+      "bakedPhaseHalo": true,
+      "sourceRevision": "H7"
+    },
+    {
+      "id": "05",
+      "title": "Shoulder blades and upper back",
+      "instruction": "Gently draw your shoulder blades together. Keep your shoulders down.",
+      "url": "/media/bret/pmr/pmr-05-720.d7e24f76eb3bae7b.webm",
+      "posterUrl": "/media/bret/pmr/pmr-05.7f3627b492f3b006.webp",
+      "mimeType": "video/webm",
+      "durationMs": 40000,
+      "frames": 960,
+      "fps": 24,
+      "sha256": "d7e24f76eb3bae7be2d39b01bb1ce54d69a4c797c44a0b0f7842fb2138e9b07c",
+      "bytes": 747877,
+      "sources": [
+        {
+          "url": "/media/bret/pmr/pmr-05-720.d7e24f76eb3bae7b.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 720,
+          "height": 716,
+          "sha256": "d7e24f76eb3bae7be2d39b01bb1ce54d69a4c797c44a0b0f7842fb2138e9b07c",
+          "bytes": 747877
+        },
+        {
+          "url": "/media/bret/pmr/pmr-05-360.d53ca617d0840b45.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 360,
+          "height": 358,
+          "sha256": "d53ca617d0840b45a6fbb49fdb8b97dd1bc73c4fe5d6d80e40e19a6f905f1cca",
+          "bytes": 230562
+        }
+      ],
+      "phases": [
+        {
+          "id": "prepare-0",
+          "kind": "prepare",
+          "cycle": 1,
+          "startFrame": 0,
+          "endFrame": 72,
+          "state": "switch",
+          "instruction": "Gently draw your shoulder blades together. Keep your shoulders down."
+        },
+        {
+          "id": "raise-1",
+          "kind": "raise",
+          "cycle": 1,
+          "startFrame": 72,
+          "endFrame": 96,
+          "state": "tense",
+          "instruction": "Gently draw your shoulder blades together. Keep your shoulders down."
+        },
+        {
+          "id": "hold-2",
+          "kind": "hold",
+          "cycle": 1,
+          "startFrame": 96,
+          "endFrame": 216,
+          "state": "tense",
+          "instruction": "Keep a gentle effort. Continue breathing naturally."
+        },
+        {
+          "id": "release-3",
+          "kind": "release",
+          "cycle": 1,
+          "startFrame": 216,
+          "endFrame": 240,
+          "state": "relax",
+          "instruction": "Let the tension go."
+        },
+        {
+          "id": "rest-4",
+          "kind": "rest",
+          "cycle": 1,
+          "startFrame": 240,
+          "endFrame": 480,
+          "state": "relax",
+          "instruction": "Let the muscles soften. Notice the difference."
+        },
+        {
+          "id": "prepare-5",
+          "kind": "prepare",
+          "cycle": 2,
+          "startFrame": 480,
+          "endFrame": 528,
+          "state": "switch",
+          "instruction": "Once more. Gently draw your shoulder blades together. Keep your shoulders down."
+        },
+        {
+          "id": "raise-6",
+          "kind": "raise",
+          "cycle": 2,
+          "startFrame": 528,
+          "endFrame": 552,
+          "state": "tense",
+          "instruction": "Gently draw your shoulder blades together. Keep your shoulders down."
+        },
+        {
+          "id": "hold-7",
+          "kind": "hold",
+          "cycle": 2,
+          "startFrame": 552,
+          "endFrame": 672,
+          "state": "tense",
+          "instruction": "Keep a gentle effort. Continue breathing naturally."
+        },
+        {
+          "id": "release-8",
+          "kind": "release",
+          "cycle": 2,
+          "startFrame": 672,
+          "endFrame": 696,
+          "state": "relax",
+          "instruction": "Let the tension go."
+        },
+        {
+          "id": "rest-9",
+          "kind": "rest",
+          "cycle": 2,
+          "startFrame": 696,
+          "endFrame": 936,
+          "state": "relax",
+          "instruction": "Let the muscles soften. Notice the difference."
+        },
+        {
+          "id": "transition-10",
+          "kind": "transition",
+          "cycle": 2,
+          "startFrame": 936,
+          "endFrame": 960,
+          "state": "switch",
+          "instruction": "Rest comfortably before the next step."
+        }
+      ],
+      "manualAdvance": false,
+      "bakedPhaseHalo": true,
+      "sourceRevision": "H7"
+    },
+    {
+      "id": "06",
+      "title": "Lower back: gentle arch",
+      "instruction": "Very gently increase the natural curve in your lower back. Keep your pelvis on the seat and your feet supported.",
+      "url": "/media/bret/pmr/pmr-06-720.b76a69bb4611210e.webm",
+      "posterUrl": "/media/bret/pmr/pmr-06.ed5e422ab3c804fc.webp",
+      "mimeType": "video/webm",
+      "durationMs": 40000,
+      "frames": 960,
+      "fps": 24,
+      "sha256": "b76a69bb4611210ea3976df673ed8f2cc5c539635373fda464ab6f59a13fdd0c",
+      "bytes": 291453,
+      "sources": [
+        {
+          "url": "/media/bret/pmr/pmr-06-720.b76a69bb4611210e.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 720,
+          "height": 716,
+          "sha256": "b76a69bb4611210ea3976df673ed8f2cc5c539635373fda464ab6f59a13fdd0c",
+          "bytes": 291453
+        },
+        {
+          "url": "/media/bret/pmr/pmr-06-360.4d635458976165bd.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 360,
+          "height": 358,
+          "sha256": "4d635458976165bd432e9f6d7bd5c195a98f9555f2f8bc6a836dcf44b751c07d",
+          "bytes": 102764
+        }
+      ],
+      "phases": [
+        {
+          "id": "prepare-0",
+          "kind": "prepare",
+          "cycle": 1,
+          "startFrame": 0,
+          "endFrame": 72,
+          "state": "switch",
+          "instruction": "Very gently increase the natural curve in your lower back. Keep your pelvis on the seat and your feet supported."
+        },
+        {
+          "id": "raise-1",
+          "kind": "raise",
+          "cycle": 1,
+          "startFrame": 72,
+          "endFrame": 96,
+          "state": "tense",
+          "instruction": "Very gently increase the natural curve in your lower back. Keep your pelvis on the seat and your feet supported."
+        },
+        {
+          "id": "hold-2",
+          "kind": "hold",
+          "cycle": 1,
+          "startFrame": 96,
+          "endFrame": 216,
+          "state": "tense",
+          "instruction": "Keep a gentle effort. Continue breathing naturally."
+        },
+        {
+          "id": "release-3",
+          "kind": "release",
+          "cycle": 1,
+          "startFrame": 216,
+          "endFrame": 240,
+          "state": "relax",
+          "instruction": "Let the tension go."
+        },
+        {
+          "id": "rest-4",
+          "kind": "rest",
+          "cycle": 1,
+          "startFrame": 240,
+          "endFrame": 480,
+          "state": "relax",
+          "instruction": "Let the muscles soften. Notice the difference."
+        },
+        {
+          "id": "prepare-5",
+          "kind": "prepare",
+          "cycle": 2,
+          "startFrame": 480,
+          "endFrame": 528,
+          "state": "switch",
+          "instruction": "Once more. Very gently increase the natural curve in your lower back. Keep your pelvis on the seat and your feet supported."
+        },
+        {
+          "id": "raise-6",
+          "kind": "raise",
+          "cycle": 2,
+          "startFrame": 528,
+          "endFrame": 552,
+          "state": "tense",
+          "instruction": "Very gently increase the natural curve in your lower back. Keep your pelvis on the seat and your feet supported."
+        },
+        {
+          "id": "hold-7",
+          "kind": "hold",
+          "cycle": 2,
+          "startFrame": 552,
+          "endFrame": 672,
+          "state": "tense",
+          "instruction": "Keep a gentle effort. Continue breathing naturally."
+        },
+        {
+          "id": "release-8",
+          "kind": "release",
+          "cycle": 2,
+          "startFrame": 672,
+          "endFrame": 696,
+          "state": "relax",
+          "instruction": "Let the tension go."
+        },
+        {
+          "id": "rest-9",
+          "kind": "rest",
+          "cycle": 2,
+          "startFrame": 696,
+          "endFrame": 936,
+          "state": "relax",
+          "instruction": "Let the muscles soften. Notice the difference."
+        },
+        {
+          "id": "transition-10",
+          "kind": "transition",
+          "cycle": 2,
+          "startFrame": 936,
+          "endFrame": 960,
+          "state": "switch",
+          "instruction": "Rest comfortably before the next step."
+        }
+      ],
+      "manualAdvance": false,
+      "bakedPhaseHalo": true,
+      "sourceRevision": "H8-side-v3"
+    },
+    {
+      "id": "07",
+      "title": "Arms: press into the armrests",
+      "instruction": "Gently press your palms down into the armrests.",
+      "url": "/media/bret/pmr/pmr-07-720.a614a5c96d18bc11.webm",
+      "posterUrl": "/media/bret/pmr/pmr-07.7f3627b492f3b006.webp",
+      "mimeType": "video/webm",
+      "durationMs": 40000,
+      "frames": 960,
+      "fps": 24,
+      "sha256": "a614a5c96d18bc11e48b87d80763e98860b28887dc4b7e6b3676d879295cacd5",
+      "bytes": 749339,
+      "sources": [
+        {
+          "url": "/media/bret/pmr/pmr-07-720.a614a5c96d18bc11.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 720,
+          "height": 716,
+          "sha256": "a614a5c96d18bc11e48b87d80763e98860b28887dc4b7e6b3676d879295cacd5",
+          "bytes": 749339
+        },
+        {
+          "url": "/media/bret/pmr/pmr-07-360.e9275781c470eacc.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 360,
+          "height": 358,
+          "sha256": "e9275781c470eacc40fc85b3668dbd0748118e40d5f15327bdbb78669fcaae55",
+          "bytes": 230686
+        }
+      ],
+      "phases": [
+        {
+          "id": "prepare-0",
+          "kind": "prepare",
+          "cycle": 1,
+          "startFrame": 0,
+          "endFrame": 72,
+          "state": "switch",
+          "instruction": "Gently press your palms down into the armrests."
+        },
+        {
+          "id": "raise-1",
+          "kind": "raise",
+          "cycle": 1,
+          "startFrame": 72,
+          "endFrame": 96,
+          "state": "tense",
+          "instruction": "Gently press your palms down into the armrests."
+        },
+        {
+          "id": "hold-2",
+          "kind": "hold",
+          "cycle": 1,
+          "startFrame": 96,
+          "endFrame": 216,
+          "state": "tense",
+          "instruction": "Keep a gentle effort. Continue breathing naturally."
+        },
+        {
+          "id": "release-3",
+          "kind": "release",
+          "cycle": 1,
+          "startFrame": 216,
+          "endFrame": 240,
+          "state": "relax",
+          "instruction": "Let the tension go."
+        },
+        {
+          "id": "rest-4",
+          "kind": "rest",
+          "cycle": 1,
+          "startFrame": 240,
+          "endFrame": 480,
+          "state": "relax",
+          "instruction": "Let the muscles soften. Notice the difference."
+        },
+        {
+          "id": "prepare-5",
+          "kind": "prepare",
+          "cycle": 2,
+          "startFrame": 480,
+          "endFrame": 528,
+          "state": "switch",
+          "instruction": "Once more. Gently press your palms down into the armrests."
+        },
+        {
+          "id": "raise-6",
+          "kind": "raise",
+          "cycle": 2,
+          "startFrame": 528,
+          "endFrame": 552,
+          "state": "tense",
+          "instruction": "Gently press your palms down into the armrests."
+        },
+        {
+          "id": "hold-7",
+          "kind": "hold",
+          "cycle": 2,
+          "startFrame": 552,
+          "endFrame": 672,
+          "state": "tense",
+          "instruction": "Keep a gentle effort. Continue breathing naturally."
+        },
+        {
+          "id": "release-8",
+          "kind": "release",
+          "cycle": 2,
+          "startFrame": 672,
+          "endFrame": 696,
+          "state": "relax",
+          "instruction": "Let the tension go."
+        },
+        {
+          "id": "rest-9",
+          "kind": "rest",
+          "cycle": 2,
+          "startFrame": 696,
+          "endFrame": 936,
+          "state": "relax",
+          "instruction": "Let the muscles soften. Notice the difference."
+        },
+        {
+          "id": "transition-10",
+          "kind": "transition",
+          "cycle": 2,
+          "startFrame": 936,
+          "endFrame": 960,
+          "state": "switch",
+          "instruction": "Rest comfortably before the next step."
+        }
+      ],
+      "manualAdvance": false,
+      "bakedPhaseHalo": true,
+      "sourceRevision": "H7"
+    },
+    {
+      "id": "08",
+      "title": "Hands and forearms",
+      "instruction": "Slowly close your hands into gentle fists.",
+      "url": "/media/bret/pmr/pmr-08-720.d9d99ad696b76c6a.webm",
+      "posterUrl": "/media/bret/pmr/pmr-08.8d1bf4576764a46a.webp",
+      "mimeType": "video/webm",
+      "durationMs": 40000,
+      "frames": 960,
+      "fps": 24,
+      "sha256": "d9d99ad696b76c6ade6a6e1b6abe993175420bdf6df698bb846ad430a12553c7",
+      "bytes": 928416,
+      "sources": [
+        {
+          "url": "/media/bret/pmr/pmr-08-720.d9d99ad696b76c6a.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 720,
+          "height": 716,
+          "sha256": "d9d99ad696b76c6ade6a6e1b6abe993175420bdf6df698bb846ad430a12553c7",
+          "bytes": 928416
+        },
+        {
+          "url": "/media/bret/pmr/pmr-08-360.932ff97dba82173c.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 360,
+          "height": 358,
+          "sha256": "932ff97dba82173c8a97bcf80436176c7ef0b5a7c7e63c85008d6bc5b0a61660",
+          "bytes": 274864
+        }
+      ],
+      "phases": [
+        {
+          "id": "prepare-0",
+          "kind": "prepare",
+          "cycle": 1,
+          "startFrame": 0,
+          "endFrame": 72,
+          "state": "switch",
+          "instruction": "Slowly close your hands into gentle fists."
+        },
+        {
+          "id": "raise-1",
+          "kind": "raise",
+          "cycle": 1,
+          "startFrame": 72,
+          "endFrame": 96,
+          "state": "tense",
+          "instruction": "Slowly close your hands into gentle fists."
+        },
+        {
+          "id": "hold-2",
+          "kind": "hold",
+          "cycle": 1,
+          "startFrame": 96,
+          "endFrame": 216,
+          "state": "tense",
+          "instruction": "Keep a gentle effort. Continue breathing naturally."
+        },
+        {
+          "id": "release-3",
+          "kind": "release",
+          "cycle": 1,
+          "startFrame": 216,
+          "endFrame": 240,
+          "state": "relax",
+          "instruction": "Let the tension go."
+        },
+        {
+          "id": "rest-4",
+          "kind": "rest",
+          "cycle": 1,
+          "startFrame": 240,
+          "endFrame": 480,
+          "state": "relax",
+          "instruction": "Let the muscles soften. Notice the difference."
+        },
+        {
+          "id": "prepare-5",
+          "kind": "prepare",
+          "cycle": 2,
+          "startFrame": 480,
+          "endFrame": 528,
+          "state": "switch",
+          "instruction": "Once more. Slowly close your hands into gentle fists."
+        },
+        {
+          "id": "raise-6",
+          "kind": "raise",
+          "cycle": 2,
+          "startFrame": 528,
+          "endFrame": 552,
+          "state": "tense",
+          "instruction": "Slowly close your hands into gentle fists."
+        },
+        {
+          "id": "hold-7",
+          "kind": "hold",
+          "cycle": 2,
+          "startFrame": 552,
+          "endFrame": 672,
+          "state": "tense",
+          "instruction": "Keep a gentle effort. Continue breathing naturally."
+        },
+        {
+          "id": "release-8",
+          "kind": "release",
+          "cycle": 2,
+          "startFrame": 672,
+          "endFrame": 696,
+          "state": "relax",
+          "instruction": "Let the tension go."
+        },
+        {
+          "id": "rest-9",
+          "kind": "rest",
+          "cycle": 2,
+          "startFrame": 696,
+          "endFrame": 936,
+          "state": "relax",
+          "instruction": "Let the muscles soften. Notice the difference."
+        },
+        {
+          "id": "transition-10",
+          "kind": "transition",
+          "cycle": 2,
+          "startFrame": 936,
+          "endFrame": 960,
+          "state": "switch",
+          "instruction": "Rest comfortably before the next step."
+        }
+      ],
+      "manualAdvance": false,
+      "bakedPhaseHalo": true,
+      "sourceRevision": "H7"
+    },
+    {
+      "id": "09",
+      "title": "Chest: easy breathing",
+      "instruction": "Breathe without effort. Let your shoulders soften.",
+      "url": "/media/bret/pmr/pmr-09-720.72d3d336deabb81f.webm",
+      "posterUrl": "/media/bret/pmr/pmr-09.332ac035e583ca98.webp",
+      "mimeType": "video/webm",
+      "durationMs": 34000,
+      "frames": 816,
+      "fps": 24,
+      "sha256": "72d3d336deabb81fafb1d53f714a62af0970f8e8235235dd28d5db7d38901d48",
+      "bytes": 646651,
+      "sources": [
+        {
+          "url": "/media/bret/pmr/pmr-09-720.72d3d336deabb81f.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 720,
+          "height": 716,
+          "sha256": "72d3d336deabb81fafb1d53f714a62af0970f8e8235235dd28d5db7d38901d48",
+          "bytes": 646651
+        },
+        {
+          "url": "/media/bret/pmr/pmr-09-360.4933b6bb26d4c089.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 360,
+          "height": 358,
+          "sha256": "4933b6bb26d4c0892d4f099150f482422c62335ba5d664916f65789a8383e014",
+          "bytes": 200082
+        }
+      ],
+      "phases": [
+        {
+          "id": "prepare-0",
+          "kind": "prepare",
+          "cycle": 0,
+          "startFrame": 0,
+          "endFrame": 48,
+          "state": "switch",
+          "instruction": "Breathe without effort. Let your shoulders soften."
+        },
+        {
+          "id": "inhale-1",
+          "kind": "inhale",
+          "cycle": 1,
+          "startFrame": 48,
+          "endFrame": 120,
+          "state": "relax",
+          "instruction": "Breathe in gently. Let your chest expand."
+        },
+        {
+          "id": "breath-turn-2",
+          "kind": "breath-turn",
+          "cycle": 1,
+          "startFrame": 120,
+          "endFrame": 144,
+          "state": "relax",
+          "instruction": "Begin a smooth breath out, without holding your breath."
+        },
+        {
+          "id": "exhale-3",
+          "kind": "exhale",
+          "cycle": 1,
+          "startFrame": 144,
+          "endFrame": 240,
+          "state": "relax",
+          "instruction": "Breathe out smoothly. Keep your shoulders relaxed."
+        },
+        {
+          "id": "rest-4",
+          "kind": "rest",
+          "cycle": 1,
+          "startFrame": 240,
+          "endFrame": 288,
+          "state": "relax",
+          "instruction": "Breathe at a pace that feels comfortable."
+        },
+        {
+          "id": "inhale-5",
+          "kind": "inhale",
+          "cycle": 2,
+          "startFrame": 288,
+          "endFrame": 360,
+          "state": "relax",
+          "instruction": "Breathe in gently. Let your chest expand."
+        },
+        {
+          "id": "breath-turn-6",
+          "kind": "breath-turn",
+          "cycle": 2,
+          "startFrame": 360,
+          "endFrame": 384,
+          "state": "relax",
+          "instruction": "Begin a smooth breath out, without holding your breath."
+        },
+        {
+          "id": "exhale-7",
+          "kind": "exhale",
+          "cycle": 2,
+          "startFrame": 384,
+          "endFrame": 480,
+          "state": "relax",
+          "instruction": "Breathe out smoothly. Keep your shoulders relaxed."
+        },
+        {
+          "id": "rest-8",
+          "kind": "rest",
+          "cycle": 2,
+          "startFrame": 480,
+          "endFrame": 528,
+          "state": "relax",
+          "instruction": "Breathe at a pace that feels comfortable."
+        },
+        {
+          "id": "inhale-9",
+          "kind": "inhale",
+          "cycle": 3,
+          "startFrame": 528,
+          "endFrame": 600,
+          "state": "relax",
+          "instruction": "Breathe in gently. Let your chest expand."
+        },
+        {
+          "id": "breath-turn-10",
+          "kind": "breath-turn",
+          "cycle": 3,
+          "startFrame": 600,
+          "endFrame": 624,
+          "state": "relax",
+          "instruction": "Begin a smooth breath out, without holding your breath."
+        },
+        {
+          "id": "exhale-11",
+          "kind": "exhale",
+          "cycle": 3,
+          "startFrame": 624,
+          "endFrame": 720,
+          "state": "relax",
+          "instruction": "Breathe out smoothly. Keep your shoulders relaxed."
+        },
+        {
+          "id": "rest-12",
+          "kind": "rest",
+          "cycle": 3,
+          "startFrame": 720,
+          "endFrame": 768,
+          "state": "relax",
+          "instruction": "Breathe at a pace that feels comfortable."
+        },
+        {
+          "id": "transition-13",
+          "kind": "transition",
+          "cycle": 3,
+          "startFrame": 768,
+          "endFrame": 816,
+          "state": "switch",
+          "instruction": "Return to your natural breathing."
+        }
+      ],
+      "manualAdvance": false,
+      "bakedPhaseHalo": true,
+      "sourceRevision": "H7"
+    },
+    {
+      "id": "10",
+      "title": "Abdomen",
+      "instruction": "Gently tighten your abdomen while continuing to breathe.",
+      "url": "/media/bret/pmr/pmr-10-720.bf523ba9b40416a7.webm",
+      "posterUrl": "/media/bret/pmr/pmr-10.7f3627b492f3b006.webp",
+      "mimeType": "video/webm",
+      "durationMs": 40000,
+      "frames": 960,
+      "fps": 24,
+      "sha256": "bf523ba9b40416a702a6ca729fe928c3164c49ffd21bd9269d5e7a6861cd0a7c",
+      "bytes": 750101,
+      "sources": [
+        {
+          "url": "/media/bret/pmr/pmr-10-720.bf523ba9b40416a7.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 720,
+          "height": 716,
+          "sha256": "bf523ba9b40416a702a6ca729fe928c3164c49ffd21bd9269d5e7a6861cd0a7c",
+          "bytes": 750101
+        },
+        {
+          "url": "/media/bret/pmr/pmr-10-360.c22c8896ab99f171.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 360,
+          "height": 358,
+          "sha256": "c22c8896ab99f17168539f3dbf24fd802c655d23e554de692b378856726b6eca",
+          "bytes": 230915
+        }
+      ],
+      "phases": [
+        {
+          "id": "prepare-0",
+          "kind": "prepare",
+          "cycle": 1,
+          "startFrame": 0,
+          "endFrame": 72,
+          "state": "switch",
+          "instruction": "Gently tighten your abdomen while continuing to breathe."
+        },
+        {
+          "id": "raise-1",
+          "kind": "raise",
+          "cycle": 1,
+          "startFrame": 72,
+          "endFrame": 96,
+          "state": "tense",
+          "instruction": "Gently tighten your abdomen while continuing to breathe."
+        },
+        {
+          "id": "hold-2",
+          "kind": "hold",
+          "cycle": 1,
+          "startFrame": 96,
+          "endFrame": 216,
+          "state": "tense",
+          "instruction": "Keep a gentle effort. Continue breathing naturally."
+        },
+        {
+          "id": "release-3",
+          "kind": "release",
+          "cycle": 1,
+          "startFrame": 216,
+          "endFrame": 240,
+          "state": "relax",
+          "instruction": "Let the tension go."
+        },
+        {
+          "id": "rest-4",
+          "kind": "rest",
+          "cycle": 1,
+          "startFrame": 240,
+          "endFrame": 480,
+          "state": "relax",
+          "instruction": "Let the muscles soften. Notice the difference."
+        },
+        {
+          "id": "prepare-5",
+          "kind": "prepare",
+          "cycle": 2,
+          "startFrame": 480,
+          "endFrame": 528,
+          "state": "switch",
+          "instruction": "Once more. Gently tighten your abdomen while continuing to breathe."
+        },
+        {
+          "id": "raise-6",
+          "kind": "raise",
+          "cycle": 2,
+          "startFrame": 528,
+          "endFrame": 552,
+          "state": "tense",
+          "instruction": "Gently tighten your abdomen while continuing to breathe."
+        },
+        {
+          "id": "hold-7",
+          "kind": "hold",
+          "cycle": 2,
+          "startFrame": 552,
+          "endFrame": 672,
+          "state": "tense",
+          "instruction": "Keep a gentle effort. Continue breathing naturally."
+        },
+        {
+          "id": "release-8",
+          "kind": "release",
+          "cycle": 2,
+          "startFrame": 672,
+          "endFrame": 696,
+          "state": "relax",
+          "instruction": "Let the tension go."
+        },
+        {
+          "id": "rest-9",
+          "kind": "rest",
+          "cycle": 2,
+          "startFrame": 696,
+          "endFrame": 936,
+          "state": "relax",
+          "instruction": "Let the muscles soften. Notice the difference."
+        },
+        {
+          "id": "transition-10",
+          "kind": "transition",
+          "cycle": 2,
+          "startFrame": 936,
+          "endFrame": 960,
+          "state": "switch",
+          "instruction": "Rest comfortably before the next step."
+        }
+      ],
+      "manualAdvance": false,
+      "bakedPhaseHalo": true,
+      "sourceRevision": "H7"
+    },
+    {
+      "id": "11",
+      "title": "Calves: lift your heels",
+      "instruction": "Lift your heels while keeping the balls of your feet on the floor.",
+      "url": "/media/bret/pmr/pmr-11-720.3e70eb3bb6f36926.webm",
+      "posterUrl": "/media/bret/pmr/pmr-11.1b75a81f9b4c53c2.webp",
+      "mimeType": "video/webm",
+      "durationMs": 40000,
+      "frames": 960,
+      "fps": 24,
+      "sha256": "3e70eb3bb6f36926df9313353214e32daa143eb84f5d77b8157f6d5643df3eee",
+      "bytes": 989147,
+      "sources": [
+        {
+          "url": "/media/bret/pmr/pmr-11-720.3e70eb3bb6f36926.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 720,
+          "height": 716,
+          "sha256": "3e70eb3bb6f36926df9313353214e32daa143eb84f5d77b8157f6d5643df3eee",
+          "bytes": 989147
+        },
+        {
+          "url": "/media/bret/pmr/pmr-11-360.65f36327129105b4.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 360,
+          "height": 358,
+          "sha256": "65f36327129105b41d5a8cc2ae7aaa5f42f9153744007139d15d3632359b7922",
+          "bytes": 302124
+        }
+      ],
+      "phases": [
+        {
+          "id": "prepare-0",
+          "kind": "prepare",
+          "cycle": 1,
+          "startFrame": 0,
+          "endFrame": 72,
+          "state": "switch",
+          "instruction": "Lift your heels while keeping the balls of your feet on the floor."
+        },
+        {
+          "id": "raise-1",
+          "kind": "raise",
+          "cycle": 1,
+          "startFrame": 72,
+          "endFrame": 96,
+          "state": "tense",
+          "instruction": "Lift your heels while keeping the balls of your feet on the floor."
+        },
+        {
+          "id": "hold-2",
+          "kind": "hold",
+          "cycle": 1,
+          "startFrame": 96,
+          "endFrame": 216,
+          "state": "tense",
+          "instruction": "Keep a gentle effort. Continue breathing naturally."
+        },
+        {
+          "id": "release-3",
+          "kind": "release",
+          "cycle": 1,
+          "startFrame": 216,
+          "endFrame": 240,
+          "state": "relax",
+          "instruction": "Let the tension go."
+        },
+        {
+          "id": "rest-4",
+          "kind": "rest",
+          "cycle": 1,
+          "startFrame": 240,
+          "endFrame": 480,
+          "state": "relax",
+          "instruction": "Let the muscles soften. Notice the difference."
+        },
+        {
+          "id": "prepare-5",
+          "kind": "prepare",
+          "cycle": 2,
+          "startFrame": 480,
+          "endFrame": 528,
+          "state": "switch",
+          "instruction": "Once more. Lift your heels while keeping the balls of your feet on the floor."
+        },
+        {
+          "id": "raise-6",
+          "kind": "raise",
+          "cycle": 2,
+          "startFrame": 528,
+          "endFrame": 552,
+          "state": "tense",
+          "instruction": "Lift your heels while keeping the balls of your feet on the floor."
+        },
+        {
+          "id": "hold-7",
+          "kind": "hold",
+          "cycle": 2,
+          "startFrame": 552,
+          "endFrame": 672,
+          "state": "tense",
+          "instruction": "Keep a gentle effort. Continue breathing naturally."
+        },
+        {
+          "id": "release-8",
+          "kind": "release",
+          "cycle": 2,
+          "startFrame": 672,
+          "endFrame": 696,
+          "state": "relax",
+          "instruction": "Let the tension go."
+        },
+        {
+          "id": "rest-9",
+          "kind": "rest",
+          "cycle": 2,
+          "startFrame": 696,
+          "endFrame": 936,
+          "state": "relax",
+          "instruction": "Let the muscles soften. Notice the difference."
+        },
+        {
+          "id": "transition-10",
+          "kind": "transition",
+          "cycle": 2,
+          "startFrame": 936,
+          "endFrame": 960,
+          "state": "switch",
+          "instruction": "Rest comfortably before the next step."
+        }
+      ],
+      "manualAdvance": false,
+      "bakedPhaseHalo": true,
+      "sourceRevision": "H7"
+    },
+    {
+      "id": "12",
+      "title": "Feet and shins: lift your toes",
+      "instruction": "Lift your toes while keeping your heels on the floor.",
+      "url": "/media/bret/pmr/pmr-12-720.349c833e26ccc4bc.webm",
+      "posterUrl": "/media/bret/pmr/pmr-12.e94d50d3900b9187.webp",
+      "mimeType": "video/webm",
+      "durationMs": 40000,
+      "frames": 960,
+      "fps": 24,
+      "sha256": "349c833e26ccc4bcfa32c393c83596607855486bbc436d27dd4bf8e56bd3d10d",
+      "bytes": 958772,
+      "sources": [
+        {
+          "url": "/media/bret/pmr/pmr-12-720.349c833e26ccc4bc.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 720,
+          "height": 716,
+          "sha256": "349c833e26ccc4bcfa32c393c83596607855486bbc436d27dd4bf8e56bd3d10d",
+          "bytes": 958772
+        },
+        {
+          "url": "/media/bret/pmr/pmr-12-360.f7a3ebfb033d0c0b.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 360,
+          "height": 358,
+          "sha256": "f7a3ebfb033d0c0bd58fc75939529d308d547bd009203956e675fb952c2d6bbb",
+          "bytes": 297781
+        }
+      ],
+      "phases": [
+        {
+          "id": "prepare-0",
+          "kind": "prepare",
+          "cycle": 1,
+          "startFrame": 0,
+          "endFrame": 72,
+          "state": "switch",
+          "instruction": "Lift your toes while keeping your heels on the floor."
+        },
+        {
+          "id": "raise-1",
+          "kind": "raise",
+          "cycle": 1,
+          "startFrame": 72,
+          "endFrame": 96,
+          "state": "tense",
+          "instruction": "Lift your toes while keeping your heels on the floor."
+        },
+        {
+          "id": "hold-2",
+          "kind": "hold",
+          "cycle": 1,
+          "startFrame": 96,
+          "endFrame": 216,
+          "state": "tense",
+          "instruction": "Keep a gentle effort. Continue breathing naturally."
+        },
+        {
+          "id": "release-3",
+          "kind": "release",
+          "cycle": 1,
+          "startFrame": 216,
+          "endFrame": 240,
+          "state": "relax",
+          "instruction": "Let the tension go."
+        },
+        {
+          "id": "rest-4",
+          "kind": "rest",
+          "cycle": 1,
+          "startFrame": 240,
+          "endFrame": 480,
+          "state": "relax",
+          "instruction": "Let the muscles soften. Notice the difference."
+        },
+        {
+          "id": "prepare-5",
+          "kind": "prepare",
+          "cycle": 2,
+          "startFrame": 480,
+          "endFrame": 528,
+          "state": "switch",
+          "instruction": "Once more. Lift your toes while keeping your heels on the floor."
+        },
+        {
+          "id": "raise-6",
+          "kind": "raise",
+          "cycle": 2,
+          "startFrame": 528,
+          "endFrame": 552,
+          "state": "tense",
+          "instruction": "Lift your toes while keeping your heels on the floor."
+        },
+        {
+          "id": "hold-7",
+          "kind": "hold",
+          "cycle": 2,
+          "startFrame": 552,
+          "endFrame": 672,
+          "state": "tense",
+          "instruction": "Keep a gentle effort. Continue breathing naturally."
+        },
+        {
+          "id": "release-8",
+          "kind": "release",
+          "cycle": 2,
+          "startFrame": 672,
+          "endFrame": 696,
+          "state": "relax",
+          "instruction": "Let the tension go."
+        },
+        {
+          "id": "rest-9",
+          "kind": "rest",
+          "cycle": 2,
+          "startFrame": 696,
+          "endFrame": 936,
+          "state": "relax",
+          "instruction": "Let the muscles soften. Notice the difference."
+        },
+        {
+          "id": "transition-10",
+          "kind": "transition",
+          "cycle": 2,
+          "startFrame": 936,
+          "endFrame": 960,
+          "state": "switch",
+          "instruction": "Rest comfortably before the next step."
+        }
+      ],
+      "manualAdvance": false,
+      "bakedPhaseHalo": true,
+      "sourceRevision": "H7"
+    },
+    {
+      "id": "13",
+      "title": "Thighs and foot support",
+      "instruction": "Press your feet into the floor and gently tighten your thighs. Stay seated.",
+      "url": "/media/bret/pmr/pmr-13-720.68203001553eb9b3.webm",
+      "posterUrl": "/media/bret/pmr/pmr-13.7f3627b492f3b006.webp",
+      "mimeType": "video/webm",
+      "durationMs": 40000,
+      "frames": 960,
+      "fps": 24,
+      "sha256": "68203001553eb9b3491d3e378d08f227e1a30187f605838ce7cdc9c218b3d501",
+      "bytes": 750711,
+      "sources": [
+        {
+          "url": "/media/bret/pmr/pmr-13-720.68203001553eb9b3.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 720,
+          "height": 716,
+          "sha256": "68203001553eb9b3491d3e378d08f227e1a30187f605838ce7cdc9c218b3d501",
+          "bytes": 750711
+        },
+        {
+          "url": "/media/bret/pmr/pmr-13-360.8d05a628fd93cac9.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 360,
+          "height": 358,
+          "sha256": "8d05a628fd93cac9324895511e3fcb16a901af50dcd3a077738a187873a55b9d",
+          "bytes": 231701
+        }
+      ],
+      "phases": [
+        {
+          "id": "prepare-0",
+          "kind": "prepare",
+          "cycle": 1,
+          "startFrame": 0,
+          "endFrame": 72,
+          "state": "switch",
+          "instruction": "Press your feet into the floor and gently tighten your thighs. Stay seated."
+        },
+        {
+          "id": "raise-1",
+          "kind": "raise",
+          "cycle": 1,
+          "startFrame": 72,
+          "endFrame": 96,
+          "state": "tense",
+          "instruction": "Press your feet into the floor and gently tighten your thighs. Stay seated."
+        },
+        {
+          "id": "hold-2",
+          "kind": "hold",
+          "cycle": 1,
+          "startFrame": 96,
+          "endFrame": 216,
+          "state": "tense",
+          "instruction": "Keep a gentle effort. Continue breathing naturally."
+        },
+        {
+          "id": "release-3",
+          "kind": "release",
+          "cycle": 1,
+          "startFrame": 216,
+          "endFrame": 240,
+          "state": "relax",
+          "instruction": "Let the tension go."
+        },
+        {
+          "id": "rest-4",
+          "kind": "rest",
+          "cycle": 1,
+          "startFrame": 240,
+          "endFrame": 480,
+          "state": "relax",
+          "instruction": "Let the muscles soften. Notice the difference."
+        },
+        {
+          "id": "prepare-5",
+          "kind": "prepare",
+          "cycle": 2,
+          "startFrame": 480,
+          "endFrame": 528,
+          "state": "switch",
+          "instruction": "Once more. Press your feet into the floor and gently tighten your thighs. Stay seated."
+        },
+        {
+          "id": "raise-6",
+          "kind": "raise",
+          "cycle": 2,
+          "startFrame": 528,
+          "endFrame": 552,
+          "state": "tense",
+          "instruction": "Press your feet into the floor and gently tighten your thighs. Stay seated."
+        },
+        {
+          "id": "hold-7",
+          "kind": "hold",
+          "cycle": 2,
+          "startFrame": 552,
+          "endFrame": 672,
+          "state": "tense",
+          "instruction": "Keep a gentle effort. Continue breathing naturally."
+        },
+        {
+          "id": "release-8",
+          "kind": "release",
+          "cycle": 2,
+          "startFrame": 672,
+          "endFrame": 696,
+          "state": "relax",
+          "instruction": "Let the tension go."
+        },
+        {
+          "id": "rest-9",
+          "kind": "rest",
+          "cycle": 2,
+          "startFrame": 696,
+          "endFrame": 936,
+          "state": "relax",
+          "instruction": "Let the muscles soften. Notice the difference."
+        },
+        {
+          "id": "transition-10",
+          "kind": "transition",
+          "cycle": 2,
+          "startFrame": 936,
+          "endFrame": 960,
+          "state": "switch",
+          "instruction": "Rest comfortably before the next step."
+        }
+      ],
+      "manualAdvance": false,
+      "bakedPhaseHalo": true,
+      "sourceRevision": "H7"
+    },
+    {
+      "id": "14",
+      "title": "Whole-body relaxation",
+      "instruction": "Let your face and shoulders soften.",
+      "url": "/media/bret/pmr/pmr-14-720.14f2b7050adb5022.webm",
+      "posterUrl": "/media/bret/pmr/pmr-14.0b0ef58a9f68c663.webp",
+      "mimeType": "video/webm",
+      "durationMs": 20000,
+      "frames": 480,
+      "fps": 24,
+      "sha256": "14f2b7050adb5022e89d9cd9d5dc5806407c4a1bb624ebeeab7505941fac6767",
+      "bytes": 359264,
+      "sources": [
+        {
+          "url": "/media/bret/pmr/pmr-14-720.14f2b7050adb5022.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 720,
+          "height": 716,
+          "sha256": "14f2b7050adb5022e89d9cd9d5dc5806407c4a1bb624ebeeab7505941fac6767",
+          "bytes": 359264
+        },
+        {
+          "url": "/media/bret/pmr/pmr-14-360.b4e16f7d471cfa44.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 360,
+          "height": 358,
+          "sha256": "b4e16f7d471cfa4400fd97a06ceab54e66b30c4c0b2bc8643165cb071a04f5cd",
+          "bytes": 110989
+        }
+      ],
+      "phases": [
+        {
+          "id": "release-0",
+          "kind": "release",
+          "cycle": 0,
+          "startFrame": 0,
+          "endFrame": 96,
+          "state": "relax",
+          "instruction": "Let your face and shoulders soften."
+        },
+        {
+          "id": "full-relaxation-1",
+          "kind": "full-relaxation",
+          "cycle": 0,
+          "startFrame": 96,
+          "endFrame": 288,
+          "state": "relax",
+          "instruction": "Let your arms, back and legs rest on the chair and floor."
+        },
+        {
+          "id": "rest-2",
+          "kind": "rest",
+          "cycle": 0,
+          "startFrame": 288,
+          "endFrame": 480,
+          "state": "relax",
+          "instruction": "Notice your natural breathing. Take your time."
+        }
+      ],
+      "manualAdvance": false,
+      "bakedPhaseHalo": true,
+      "sourceRevision": "H7"
+    },
+    {
+      "id": "15",
+      "title": "Coming back",
+      "instruction": "Gently move your fingers.",
+      "url": "/media/bret/pmr/pmr-15-720.9fc7563c1346c746.webm",
+      "posterUrl": "/media/bret/pmr/pmr-15.ddfadbfc58d3a312.webp",
+      "mimeType": "video/webm",
+      "durationMs": 12000,
+      "frames": 288,
+      "fps": 24,
+      "sha256": "9fc7563c1346c746a16aecbaedd025b147f10976b95b02e0029944a6c27847f0",
+      "bytes": 241436,
+      "sources": [
+        {
+          "url": "/media/bret/pmr/pmr-15-720.9fc7563c1346c746.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 720,
+          "height": 716,
+          "sha256": "9fc7563c1346c746a16aecbaedd025b147f10976b95b02e0029944a6c27847f0",
+          "bytes": 241436
+        },
+        {
+          "url": "/media/bret/pmr/pmr-15-360.f1dfaed987b27b62.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 360,
+          "height": 358,
+          "sha256": "f1dfaed987b27b62debd20a35ff985016157bc5dc1a79888d6f2d2cbb4d4a04d",
+          "bytes": 73733
+        }
+      ],
+      "phases": [
+        {
+          "id": "move-hands-0",
+          "kind": "move-hands",
+          "cycle": 0,
+          "startFrame": 0,
+          "endFrame": 72,
+          "state": "switch",
+          "instruction": "Gently move your fingers."
+        },
+        {
+          "id": "move-feet-1",
+          "kind": "move-feet",
+          "cycle": 0,
+          "startFrame": 72,
+          "endFrame": 144,
+          "state": "switch",
+          "instruction": "Gently move your feet."
+        },
+        {
+          "id": "upright-2",
+          "kind": "upright",
+          "cycle": 0,
+          "startFrame": 144,
+          "endFrame": 192,
+          "state": "switch",
+          "instruction": "Sit a little more upright, keeping your body supported."
+        },
+        {
+          "id": "open-eyes-3",
+          "kind": "open-eyes",
+          "cycle": 0,
+          "startFrame": 192,
+          "endFrame": 240,
+          "state": "switch",
+          "instruction": "Slowly open your eyes."
+        },
+        {
+          "id": "rest-4",
+          "kind": "rest",
+          "cycle": 0,
+          "startFrame": 240,
+          "endFrame": 288,
+          "state": "switch",
+          "instruction": "Stay comfortably seated."
+        }
+      ],
+      "manualAdvance": false,
+      "bakedPhaseHalo": true,
+      "sourceRevision": "H7"
+    },
+    {
+      "id": "16",
+      "title": "Take your time",
+      "instruction": "Pause here. Choose Next when you are ready to continue.",
+      "url": "/media/bret/pmr/pmr-16-720.18c2844b188f80d6.webm",
+      "posterUrl": "/media/bret/pmr/pmr-16.978d93abc8766c87.webp",
+      "mimeType": "video/webm",
+      "durationMs": 10000,
+      "frames": 240,
+      "fps": 24,
+      "sha256": "18c2844b188f80d6d20aa049f11cb2016eac2f1d2150fe360398d402ae183215",
+      "bytes": 184188,
+      "sources": [
+        {
+          "url": "/media/bret/pmr/pmr-16-720.18c2844b188f80d6.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 720,
+          "height": 716,
+          "sha256": "18c2844b188f80d6d20aa049f11cb2016eac2f1d2150fe360398d402ae183215",
+          "bytes": 184188
+        },
+        {
+          "url": "/media/bret/pmr/pmr-16-360.bf5debd3c9b695a9.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 360,
+          "height": 358,
+          "sha256": "bf5debd3c9b695a9501b0bb6d83a94d4c20634bf4cca397025f75d8eaeb2bc2f",
+          "bytes": 57252
+        }
+      ],
+      "phases": [
+        {
+          "id": "rest-0",
+          "kind": "rest",
+          "cycle": 0,
+          "startFrame": 0,
+          "endFrame": 240,
+          "state": "relax",
+          "instruction": "Pause here. Choose Next when you are ready to continue."
+        }
+      ],
+      "manualAdvance": true,
+      "bakedPhaseHalo": true,
+      "sourceRevision": "H7"
+    },
+    {
+      "id": "17",
+      "title": "Calm breathing",
+      "instruction": "Breathe without effort. Let your shoulders soften.",
+      "url": "/media/bret/pmr/pmr-17-720.8330c994d4fc74a9.webm",
+      "posterUrl": "/media/bret/pmr/pmr-17.332ac035e583ca98.webp",
+      "mimeType": "video/webm",
+      "durationMs": 34000,
+      "frames": 816,
+      "fps": 24,
+      "sha256": "8330c994d4fc74a9261747e86aba5ca897d039c41939649e353e5e9061eb3a26",
+      "bytes": 646651,
+      "sources": [
+        {
+          "url": "/media/bret/pmr/pmr-17-720.8330c994d4fc74a9.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 720,
+          "height": 716,
+          "sha256": "8330c994d4fc74a9261747e86aba5ca897d039c41939649e353e5e9061eb3a26",
+          "bytes": 646651
+        },
+        {
+          "url": "/media/bret/pmr/pmr-17-360.47ffa18f27621a4c.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 360,
+          "height": 358,
+          "sha256": "47ffa18f27621a4c66b32c1aef5bf63ffb6af4d0e491de74d89c01e4d052f3ff",
+          "bytes": 200082
+        }
+      ],
+      "phases": [
+        {
+          "id": "prepare-0",
+          "kind": "prepare",
+          "cycle": 0,
+          "startFrame": 0,
+          "endFrame": 48,
+          "state": "switch",
+          "instruction": "Breathe without effort. Let your shoulders soften."
+        },
+        {
+          "id": "inhale-1",
+          "kind": "inhale",
+          "cycle": 1,
+          "startFrame": 48,
+          "endFrame": 120,
+          "state": "relax",
+          "instruction": "Breathe in gently. Let your chest expand."
+        },
+        {
+          "id": "breath-turn-2",
+          "kind": "breath-turn",
+          "cycle": 1,
+          "startFrame": 120,
+          "endFrame": 144,
+          "state": "relax",
+          "instruction": "Begin a smooth breath out, without holding your breath."
+        },
+        {
+          "id": "exhale-3",
+          "kind": "exhale",
+          "cycle": 1,
+          "startFrame": 144,
+          "endFrame": 240,
+          "state": "relax",
+          "instruction": "Breathe out smoothly. Keep your shoulders relaxed."
+        },
+        {
+          "id": "rest-4",
+          "kind": "rest",
+          "cycle": 1,
+          "startFrame": 240,
+          "endFrame": 288,
+          "state": "relax",
+          "instruction": "Breathe at a pace that feels comfortable."
+        },
+        {
+          "id": "inhale-5",
+          "kind": "inhale",
+          "cycle": 2,
+          "startFrame": 288,
+          "endFrame": 360,
+          "state": "relax",
+          "instruction": "Breathe in gently. Let your chest expand."
+        },
+        {
+          "id": "breath-turn-6",
+          "kind": "breath-turn",
+          "cycle": 2,
+          "startFrame": 360,
+          "endFrame": 384,
+          "state": "relax",
+          "instruction": "Begin a smooth breath out, without holding your breath."
+        },
+        {
+          "id": "exhale-7",
+          "kind": "exhale",
+          "cycle": 2,
+          "startFrame": 384,
+          "endFrame": 480,
+          "state": "relax",
+          "instruction": "Breathe out smoothly. Keep your shoulders relaxed."
+        },
+        {
+          "id": "rest-8",
+          "kind": "rest",
+          "cycle": 2,
+          "startFrame": 480,
+          "endFrame": 528,
+          "state": "relax",
+          "instruction": "Breathe at a pace that feels comfortable."
+        },
+        {
+          "id": "inhale-9",
+          "kind": "inhale",
+          "cycle": 3,
+          "startFrame": 528,
+          "endFrame": 600,
+          "state": "relax",
+          "instruction": "Breathe in gently. Let your chest expand."
+        },
+        {
+          "id": "breath-turn-10",
+          "kind": "breath-turn",
+          "cycle": 3,
+          "startFrame": 600,
+          "endFrame": 624,
+          "state": "relax",
+          "instruction": "Begin a smooth breath out, without holding your breath."
+        },
+        {
+          "id": "exhale-11",
+          "kind": "exhale",
+          "cycle": 3,
+          "startFrame": 624,
+          "endFrame": 720,
+          "state": "relax",
+          "instruction": "Breathe out smoothly. Keep your shoulders relaxed."
+        },
+        {
+          "id": "rest-12",
+          "kind": "rest",
+          "cycle": 3,
+          "startFrame": 720,
+          "endFrame": 768,
+          "state": "relax",
+          "instruction": "Breathe at a pace that feels comfortable."
+        },
+        {
+          "id": "transition-13",
+          "kind": "transition",
+          "cycle": 3,
+          "startFrame": 768,
+          "endFrame": 816,
+          "state": "switch",
+          "instruction": "Return to your natural breathing."
+        }
+      ],
+      "manualAdvance": false,
+      "bakedPhaseHalo": true,
+      "sourceRevision": "H7"
+    },
+    {
+      "id": "18",
+      "title": "Finishing",
+      "instruction": "The practice is complete.",
+      "url": "/media/bret/pmr/pmr-18-720.9705eacf86cf0951.webm",
+      "posterUrl": "/media/bret/pmr/pmr-18.e3ff63f4f4474564.webp",
+      "mimeType": "video/webm",
+      "durationMs": 10000,
+      "frames": 240,
+      "fps": 24,
+      "sha256": "9705eacf86cf0951de5442f04e1b14f0bc3779854269b4e1131783e7bcac0ee3",
+      "bytes": 184999,
+      "sources": [
+        {
+          "url": "/media/bret/pmr/pmr-18-720.9705eacf86cf0951.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 720,
+          "height": 716,
+          "sha256": "9705eacf86cf0951de5442f04e1b14f0bc3779854269b4e1131783e7bcac0ee3",
+          "bytes": 184999
+        },
+        {
+          "url": "/media/bret/pmr/pmr-18-360.987256dad96647a2.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 360,
+          "height": 358,
+          "sha256": "987256dad96647a216c4c553cf7f8cde07141d7e6b17c8af7a6558372b3fe936",
+          "bytes": 57396
+        }
+      ],
+      "phases": [
+        {
+          "id": "rest-0",
+          "kind": "rest",
+          "cycle": 0,
+          "startFrame": 0,
+          "endFrame": 72,
+          "state": "relax",
+          "instruction": "The practice is complete."
+        },
+        {
+          "id": "exhale-1",
+          "kind": "exhale",
+          "cycle": 0,
+          "startFrame": 72,
+          "endFrame": 168,
+          "state": "relax",
+          "instruction": "Let out a comfortable, easy breath."
+        },
+        {
+          "id": "rest-2",
+          "kind": "rest",
+          "cycle": 0,
+          "startFrame": 168,
+          "endFrame": 240,
+          "state": "relax",
+          "instruction": "Notice how you feel."
+        }
+      ],
+      "manualAdvance": false,
+      "bakedPhaseHalo": true,
+      "sourceRevision": "H7"
+    }
+  ],
+  "version": "4601b09490398080",
+  "deliveryFormats": {
+    "video": [
+      "video/webm; codecs=vp9"
+    ],
+    "audio": [
+      "audio/ogg; codecs=opus"
+    ]
+  }
+}

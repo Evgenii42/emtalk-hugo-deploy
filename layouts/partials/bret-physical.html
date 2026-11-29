@@ -1,0 +1,159 @@
+<section class="pmr" data-pmr hidden aria-labelledby="pmr-heading">
+  <header class="pmr-heading">
+    <button
+      data-pmr-header-back
+      class="pmr-icon-button"
+      type="button"
+      aria-label="Back to breathing"
+    >
+      <img src='{{ "bret/physical/icons/back.svg" | relURL }}' alt="" />
+    </button>
+    <h1 id="pmr-heading" data-pmr-title tabindex="-1">Muscle relaxation</h1>
+    <details class="pmr-settings" data-pmr-settings>
+      <summary aria-label="Practice settings">
+        <img src='{{ "bret/physical/icons/settings.svg" | relURL }}' alt="" />
+      </summary>
+      <div class="pmr-settings-panel" data-pmr-settings-content>
+        {{ $music := readFile "static/content/bret/physical/pmr-music.json" | transform.Unmarshal }}
+        {{ $bed := index $music.assets 0 }}
+        <label><input type="checkbox" data-pmr-voice checked /> Voice instructions</label>
+        <p>Voice instructions are currently available for the forehead exercise.</p>
+        <audio data-pmr-voice-audio preload="none"></audio>
+        <p data-pmr-voice-status role="status" hidden></p>
+        <label><input type="checkbox" data-pmr-music /> Background music</label>
+        <label>Background track <select data-pmr-music-track>{{ range $music.assets }}<option value="{{ .id }}" data-url='{{ .url | relURL }}'>{{ .title }}</option>{{ end }}</select></label>
+        <label>Music volume <input type="range" data-pmr-music-volume min="0" max="100" value="{{ mul $music.defaultVolume 100 }}" step="1" /></label>
+        <audio data-pmr-music-audio preload="none" loop>
+          <source src='{{ $bed.url | relURL }}' type='audio/ogg; codecs="opus"' />
+        </audio>
+        <p data-pmr-music-status role="status" hidden></p>
+        <nav aria-label="Practice sets">
+          <a href="?pmrSet=complete#physical">Full practice</a>
+          <a href="?pmrSet=face#physical">Face</a>
+          <a href="?pmrSet=upper-body#physical">Upper body</a>
+          <a href="?pmrSet=lower-body#physical">Lower body</a>
+          <a href="?pmrSet=breathing#physical">Breathing</a>
+        </nav>
+        <details data-pmr-choices>
+          <summary>Choose a step</summary>
+          <label>Exercise<select data-pmr-select disabled></select></label
+          ><button data-pmr-restart type="button" disabled>
+            Restart full practice
+          </button>
+        </details>
+        <details class="pmr-text-guide" id="pmr-text-guide">
+          <summary>Read instructions without video</summary>
+          <p>
+            Follow these steps at your own pace. Keep breathing naturally and
+            use a gentle effort.
+          </p>
+          {{ $program := readFile
+          "static/content/bret/physical/pmr-complete.json" | transform.Unmarshal
+          }}
+          <ol data-pmr-guide>
+            {{ range $program.clips }} {{ $fps := .fps }}
+            <li>
+              <h3>{{ .title }}</h3>
+              <ol>
+                {{ range .phases }}
+                <li>
+                  {{ .instruction }}
+                  <small
+                    >({{ printf "%.1f" (div (sub .endFrame .startFrame) $fps) }}
+                    seconds)</small
+                  >
+                </li>
+                {{ end }}
+              </ol>
+            </li>
+            {{ end }}
+          </ol>
+        </details>
+      </div>
+    </details>
+  </header>
+  <p class="pmr-status" data-pmr-status role="status">Loading practice...</p>
+  <div class="pmr-stage" data-pmr-stage>
+    <video
+      data-pmr-video
+      muted
+      playsinline
+      preload="metadata"
+      aria-label="Animated muscle relaxation demonstration"
+    ></video>
+    <video
+      data-pmr-video
+      muted
+      playsinline
+      preload="none"
+      aria-label="Next muscle relaxation demonstration"
+      hidden
+    ></video>
+  </div>
+  <div class="pmr-card">
+    <div class="pmr-phase-row">
+      <strong class="pmr-chip" data-pmr-phase>Ready</strong
+      ><span data-pmr-step></span>
+    </div>
+    <p class="pmr-countdown" data-pmr-countdown aria-hidden="true">0:00</p>
+    <h2 data-pmr-completion-title hidden>Take a moment</h2>
+    <p
+      class="pmr-announcement"
+      data-pmr-announcement
+      aria-live="polite"
+      aria-atomic="true"
+    ></p>
+    <p data-pmr-instruction>
+      Take a comfortable position and breathe naturally.
+    </p>
+    <p class="pmr-note pmr-effort-note">
+      Keep breathing. Let go sooner if you need to.
+    </p>
+    <label class="pmr-seek"
+      ><span class="pmr-seek-label">Position in this step</span
+      ><input
+        data-pmr-seek
+        type="range"
+        min="0"
+        max="1"
+        value="0"
+        step="0.5"
+        disabled
+    /></label>
+    <div class="pmr-times">
+      <span data-pmr-time>0:00</span><span data-pmr-total></span>
+    </div>
+    <div class="pmr-controls">
+      <button data-pmr-prev class="pmr-skip" type="button" disabled>
+        <img
+          src='{{ "bret/physical/icons/previous.svg" | relURL }}'
+          alt=""
+        /><span>Previous</span>
+      </button>
+      <button
+        data-pmr-play
+        class="pmr-play games-primary"
+        type="button"
+        disabled
+      >
+        <img
+          class="pmr-play-icon"
+          src='{{ "bret/physical/icons/play.svg" | relURL }}'
+          alt=""
+        /><span class="pmr-pause-icon" aria-hidden="true"></span
+        ><span data-pmr-play-label class="pmr-visually-hidden"
+          >Start practice</span
+        >
+      </button>
+      <button data-pmr-next class="pmr-skip" type="button" disabled>
+        <img src='{{ "bret/physical/icons/next.svg" | relURL }}' alt="" /><span
+          >Next</span
+        >
+      </button>
+    </div>
+    <button data-pmr-back class="games-primary" type="button" hidden>
+      Back to breathing
+    </button>
+    <button data-pmr-retry type="button" hidden>Retry video</button>
+  </div>
+</section>

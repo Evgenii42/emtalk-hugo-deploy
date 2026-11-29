@@ -107,7 +107,9 @@ def load_news(root, existing_routes, *, include_drafts=False):
                 ):
                     raise ValueError('Invalid News body')
                 if (
-                    record['relatedRoute'] not in existing_routes
+                    not isinstance(record['relatedRoute'], str)
+                    or record['relatedRoute'].split('#', 1)[0] not in existing_routes
+                    or ('#' in record['relatedRoute'] and not re.fullmatch('[a-z][a-z0-9-]{0,63}', record['relatedRoute'].split('#', 1)[1]))
                     or not isinstance(record['ctaLabel'], str)
                     or not record['ctaLabel'].strip()
                 ):

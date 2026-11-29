@@ -20,7 +20,9 @@ import {
 const root = document.querySelector("[data-bret-practice]");
 // The former circular breathing screen is a compatibility entry. Physical
 // retains its own destination and never initializes a breathing practice.
-if (root?.dataset.journeyUrl && new URLSearchParams(location.search).get("mode") !== "pmr") {
+if (root && new URLSearchParams(location.search).get("mode") === "pmr") {
+  location.replace((document.documentElement.dataset.mountPrefix || "") + "/bret/app#physical");
+} else if (root?.dataset.journeyUrl) {
   const target = new URL(root.dataset.journeyUrl, location.href);
   target.search = location.search;
   target.hash = location.hash;

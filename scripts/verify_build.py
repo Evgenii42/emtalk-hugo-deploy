@@ -24,6 +24,14 @@ PUBLIC_MEDITATION_JSON = {
     'content/bret/meditations/index.json',
     'content/bret/meditations/focus-long.json',
     'content/bret/meditations/relax-long.json',
+    'content/bret/physical/index.json',
+    'content/bret/physical/pmr-complete.json',
+    'content/bret/physical/pmr-face.json',
+    'content/bret/physical/pmr-upper-body.json',
+    'content/bret/physical/pmr-lower-body.json',
+    'content/bret/physical/pmr-breathing.json',
+    'content/bret/physical/pmr-sets.json',
+    'content/bret/physical/pmr-music.json',
 }
 ALLOWED_EXT = {'.html', '.txt', '.xml', '.css', '.js', '.json', '.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg', '.ico', '.ttf', '.woff', '.woff2', '.opus', '.mp3', '.ogg', '.wav', '.mp4', '.webm', '.avif', '.pdf'}
 

@@ -1,0 +1,323 @@
+{
+  "schemaVersion": 1,
+  "id": "pmr-breathing",
+  "revision": "PMR-web-142",
+  "language": "en",
+  "title": "Calm breathing",
+  "width": 720,
+  "height": 716,
+  "background": "#F5F1F8",
+  "phaseColours": {
+    "tense": "#FF7D09",
+    "relax": "#4AFF4A",
+    "switch": "#5B9FC9"
+  },
+  "durationMs": 56000,
+  "nominalDurationNote": "Excludes the user-controlled pause.",
+  "narrationStatus": "text_instructions_only",
+  "clips": [
+    {
+      "id": "00",
+      "title": "Getting comfortable",
+      "instruction": "Sit comfortably, with your feet on the floor and your arms supported.",
+      "url": "/media/bret/pmr/pmr-00-720.e659453de89b6e96.webm",
+      "posterUrl": "/media/bret/pmr/pmr-00.7f3627b492f3b006.webp",
+      "mimeType": "video/webm",
+      "durationMs": 12000,
+      "frames": 288,
+      "fps": 24,
+      "sha256": "e659453de89b6e961aa0b665ec37b0f558228d308da387b7ce5c98cd31e211d7",
+      "bytes": 225540,
+      "sources": [
+        {
+          "url": "/media/bret/pmr/pmr-00-720.e659453de89b6e96.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 720,
+          "height": 716,
+          "sha256": "e659453de89b6e961aa0b665ec37b0f558228d308da387b7ce5c98cd31e211d7",
+          "bytes": 225540
+        },
+        {
+          "url": "/media/bret/pmr/pmr-00-360.71c3b53ad287ab64.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 360,
+          "height": 358,
+          "sha256": "71c3b53ad287ab6447066e37f577f9330c64b1be996c24abadcc3ab013ce55f0",
+          "bytes": 69964
+        }
+      ],
+      "phases": [
+        {
+          "id": "prepare-0",
+          "kind": "prepare",
+          "cycle": 0,
+          "startFrame": 0,
+          "endFrame": 96,
+          "state": "switch",
+          "instruction": "Sit comfortably, with your feet on the floor and your arms supported."
+        },
+        {
+          "id": "settle-1",
+          "kind": "settle",
+          "cycle": 0,
+          "startFrame": 96,
+          "endFrame": 192,
+          "state": "switch",
+          "instruction": "Use a gentle effort, without pain. Keep breathing naturally."
+        },
+        {
+          "id": "rest-2",
+          "kind": "rest",
+          "cycle": 0,
+          "startFrame": 192,
+          "endFrame": 288,
+          "state": "switch",
+          "instruction": "Notice the difference between tension and relaxation."
+        }
+      ],
+      "manualAdvance": false,
+      "bakedPhaseHalo": true,
+      "sourceRevision": "H7"
+    },
+    {
+      "id": "17",
+      "title": "Calm breathing",
+      "instruction": "Breathe without effort. Let your shoulders soften.",
+      "url": "/media/bret/pmr/pmr-17-720.8330c994d4fc74a9.webm",
+      "posterUrl": "/media/bret/pmr/pmr-17.332ac035e583ca98.webp",
+      "mimeType": "video/webm",
+      "durationMs": 34000,
+      "frames": 816,
+      "fps": 24,
+      "sha256": "8330c994d4fc74a9261747e86aba5ca897d039c41939649e353e5e9061eb3a26",
+      "bytes": 646651,
+      "sources": [
+        {
+          "url": "/media/bret/pmr/pmr-17-720.8330c994d4fc74a9.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 720,
+          "height": 716,
+          "sha256": "8330c994d4fc74a9261747e86aba5ca897d039c41939649e353e5e9061eb3a26",
+          "bytes": 646651
+        },
+        {
+          "url": "/media/bret/pmr/pmr-17-360.47ffa18f27621a4c.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 360,
+          "height": 358,
+          "sha256": "47ffa18f27621a4c66b32c1aef5bf63ffb6af4d0e491de74d89c01e4d052f3ff",
+          "bytes": 200082
+        }
+      ],
+      "phases": [
+        {
+          "id": "prepare-0",
+          "kind": "prepare",
+          "cycle": 0,
+          "startFrame": 0,
+          "endFrame": 48,
+          "state": "switch",
+          "instruction": "Breathe without effort. Let your shoulders soften."
+        },
+        {
+          "id": "inhale-1",
+          "kind": "inhale",
+          "cycle": 1,
+          "startFrame": 48,
+          "endFrame": 120,
+          "state": "relax",
+          "instruction": "Breathe in gently. Let your chest expand."
+        },
+        {
+          "id": "breath-turn-2",
+          "kind": "breath-turn",
+          "cycle": 1,
+          "startFrame": 120,
+          "endFrame": 144,
+          "state": "relax",
+          "instruction": "Begin a smooth breath out, without holding your breath."
+        },
+        {
+          "id": "exhale-3",
+          "kind": "exhale",
+          "cycle": 1,
+          "startFrame": 144,
+          "endFrame": 240,
+          "state": "relax",
+          "instruction": "Breathe out smoothly. Keep your shoulders relaxed."
+        },
+        {
+          "id": "rest-4",
+          "kind": "rest",
+          "cycle": 1,
+          "startFrame": 240,
+          "endFrame": 288,
+          "state": "relax",
+          "instruction": "Breathe at a pace that feels comfortable."
+        },
+        {
+          "id": "inhale-5",
+          "kind": "inhale",
+          "cycle": 2,
+          "startFrame": 288,
+          "endFrame": 360,
+          "state": "relax",
+          "instruction": "Breathe in gently. Let your chest expand."
+        },
+        {
+          "id": "breath-turn-6",
+          "kind": "breath-turn",
+          "cycle": 2,
+          "startFrame": 360,
+          "endFrame": 384,
+          "state": "relax",
+          "instruction": "Begin a smooth breath out, without holding your breath."
+        },
+        {
+          "id": "exhale-7",
+          "kind": "exhale",
+          "cycle": 2,
+          "startFrame": 384,
+          "endFrame": 480,
+          "state": "relax",
+          "instruction": "Breathe out smoothly. Keep your shoulders relaxed."
+        },
+        {
+          "id": "rest-8",
+          "kind": "rest",
+          "cycle": 2,
+          "startFrame": 480,
+          "endFrame": 528,
+          "state": "relax",
+          "instruction": "Breathe at a pace that feels comfortable."
+        },
+        {
+          "id": "inhale-9",
+          "kind": "inhale",
+          "cycle": 3,
+          "startFrame": 528,
+          "endFrame": 600,
+          "state": "relax",
+          "instruction": "Breathe in gently. Let your chest expand."
+        },
+        {
+          "id": "breath-turn-10",
+          "kind": "breath-turn",
+          "cycle": 3,
+          "startFrame": 600,
+          "endFrame": 624,
+          "state": "relax",
+          "instruction": "Begin a smooth breath out, without holding your breath."
+        },
+        {
+          "id": "exhale-11",
+          "kind": "exhale",
+          "cycle": 3,
+          "startFrame": 624,
+          "endFrame": 720,
+          "state": "relax",
+          "instruction": "Breathe out smoothly. Keep your shoulders relaxed."
+        },
+        {
+          "id": "rest-12",
+          "kind": "rest",
+          "cycle": 3,
+          "startFrame": 720,
+          "endFrame": 768,
+          "state": "relax",
+          "instruction": "Breathe at a pace that feels comfortable."
+        },
+        {
+          "id": "transition-13",
+          "kind": "transition",
+          "cycle": 3,
+          "startFrame": 768,
+          "endFrame": 816,
+          "state": "switch",
+          "instruction": "Return to your natural breathing."
+        }
+      ],
+      "manualAdvance": false,
+      "bakedPhaseHalo": true,
+      "sourceRevision": "H7"
+    },
+    {
+      "id": "18",
+      "title": "Finishing",
+      "instruction": "The practice is complete.",
+      "url": "/media/bret/pmr/pmr-18-720.9705eacf86cf0951.webm",
+      "posterUrl": "/media/bret/pmr/pmr-18.e3ff63f4f4474564.webp",
+      "mimeType": "video/webm",
+      "durationMs": 10000,
+      "frames": 240,
+      "fps": 24,
+      "sha256": "9705eacf86cf0951de5442f04e1b14f0bc3779854269b4e1131783e7bcac0ee3",
+      "bytes": 184999,
+      "sources": [
+        {
+          "url": "/media/bret/pmr/pmr-18-720.9705eacf86cf0951.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 720,
+          "height": 716,
+          "sha256": "9705eacf86cf0951de5442f04e1b14f0bc3779854269b4e1131783e7bcac0ee3",
+          "bytes": 184999
+        },
+        {
+          "url": "/media/bret/pmr/pmr-18-360.987256dad96647a2.webm",
+          "mimeType": "video/webm",
+          "codecs": "vp9",
+          "width": 360,
+          "height": 358,
+          "sha256": "987256dad96647a216c4c553cf7f8cde07141d7e6b17c8af7a6558372b3fe936",
+          "bytes": 57396
+        }
+      ],
+      "phases": [
+        {
+          "id": "rest-0",
+          "kind": "rest",
+          "cycle": 0,
+          "startFrame": 0,
+          "endFrame": 72,
+          "state": "relax",
+          "instruction": "The practice is complete."
+        },
+        {
+          "id": "exhale-1",
+          "kind": "exhale",
+          "cycle": 0,
+          "startFrame": 72,
+          "endFrame": 168,
+          "state": "relax",
+          "instruction": "Let out a comfortable, easy breath."
+        },
+        {
+          "id": "rest-2",
+          "kind": "rest",
+          "cycle": 0,
+          "startFrame": 168,
+          "endFrame": 240,
+          "state": "relax",
+          "instruction": "Notice how you feel."
+        }
+      ],
+      "manualAdvance": false,
+      "bakedPhaseHalo": true,
+      "sourceRevision": "H7"
+    }
+  ],
+  "version": "ad68f037fbf8f8bb",
+  "deliveryFormats": {
+    "video": [
+      "video/webm; codecs=vp9"
+    ],
+    "audio": [
+      "audio/ogg; codecs=opus"
+    ]
+  }
+}

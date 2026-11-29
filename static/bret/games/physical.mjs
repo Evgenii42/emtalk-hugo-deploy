@@ -2,6 +2,7 @@ import { createPhysicalMediaLoader } from "./physical-media.mjs";
 import { createBackgroundTrack } from "./physical-background.mjs";
 import { createNarrationTrack } from "./physical-narration.mjs";
 import { createPhysicalPreferences } from "./physical-preferences.mjs";
+import { hasPlaybackBuffer } from "./playback-buffer.mjs";
 
 // The authored manifest owns action text. Phase IDs identify timeline records;
 // renaming an ID must not silently change what the visitor is told to do.
@@ -194,6 +195,7 @@ export function setupPhysical(
   {
     fetcher = fetch,
     mediaLoader = null,
+    narrationMediaLoader = undefined,
     onBack = null,
     onComplete = null,
     onBeforeNext = () => true,
@@ -297,14 +299,15 @@ export function setupPhysical(
   if(musicVolume)musicVolume.value=String(Math.round(soundPreferences.musicVolume*100));
   if(musicTrack){musicTrack.value=soundPreferences.musicTrack;selectMusic();}
   const saveSound=()=>preferencesStore.write({version:1,voiceEnabled:voiceToggle?.checked??true,musicEnabled:musicToggle?.checked??false,musicVolume:musicVolume?Number(musicVolume.value)/100:.65,musicTrack:musicTrack?.value||"daylight"});
-  const narration=voiceAudio ? createNarrationTrack({audio:voiceAudio,document,prefix,
+  const narration=voiceAudio ? createNarrationTrack({audio:voiceAudio,standbyAudio:find("voice-next-audio"),document,prefix,
+    mediaLoader:narrationMediaLoader===undefined?createPhysicalMediaLoader({fetcher,maxBytes:2*1024*1024,timeoutMs:12000,mediaType:url=>url.endsWith('.opus')?'audio/ogg':'audio/mpeg'}):narrationMediaLoader,
     onError:()=>{if(!visible)return;voiceBlocked=true;pause();if(voiceRecovery)voiceRecovery.hidden=false;if(voiceStatus){voiceStatus.hidden=false;voiceStatus.textContent="Voice instructions could not play. Retry voice or choose to continue with text.";}status("Retry voice instructions or continue with text.");}
   }) : null;
   if(voiceRetry)on(voiceRetry,"click",()=>{voiceBlocked=false;if(voiceRecovery)voiceRecovery.hidden=true;if(voiceToggle)voiceToggle.checked=true;narration?.setEnabled(true);void playCurrent();});
   if(textContinue)on(textContinue,"click",()=>{voiceBlocked=false;if(voiceRecovery)voiceRecovery.hidden=true;if(voiceToggle)voiceToggle.checked=false;narration?.setEnabled(false);saveSound();void playCurrent();});
   if(narration){
     narration.setEnabled(Boolean(voiceToggle?.checked));
-    if(voiceToggle)on(voiceToggle,"change",()=>{if(voiceStatus)voiceStatus.hidden=true;narration.setEnabled(voiceToggle.checked);saveSound();});
+    if(voiceToggle)on(voiceToggle,"change",()=>{if(voiceStatus)voiceStatus.hidden=true;narration.setEnabled(voiceToggle.checked);if(visible)preload();saveSound();});
   }
   const AudioContextClass = typeof window !== "undefined" && (window.AudioContext || window.webkitAudioContext);
   const background = musicAudio ? createBackgroundTrack({audio:musicAudio,document,
@@ -335,6 +338,7 @@ export function setupPhysical(
   function pause() {
     playRevision++;
     playOwner = null;
+    if(pendingReady?.playback)pendingReady.cancel();
     for (const video of videos) video.pause();
     background?.pause();
     narration?.pause();
@@ -460,6 +464,7 @@ export function setupPhysical(
     const clip = program.clips[index + 1],
       video = videos[1 - active];
     const url = clip ? prefix + clip.url : null;
+    narration?.prefetch(clip?.narration||null);
     if (logicalURLs.get(video) !== url) clearVideo(video);
     media.retain([logicalURLs.get(current()), url].filter(Boolean));
     if (!clip) return;
@@ -471,7 +476,7 @@ export function setupPhysical(
           return;
         if (video.getAttribute("src") !== resourceURL) {
           logicalURLs.set(video, url);
-          video.preload = "metadata";
+          video.preload = "auto";
           video.src = resourceURL;
           video.poster = prefix + clip.posterUrl;
           video.load();
@@ -487,15 +492,17 @@ export function setupPhysical(
     token,
     event = "loadeddata",
     predicate = () => video.readyState >= 2,
+    playback = false,
   ) {
     if (video.error) return Promise.reject(Error("The video could not load."));
     if (predicate()) return Promise.resolve();
     return new Promise((resolve, reject) => {
       let timer;
-      const wait = { cancel: () => finish(cancelled()) };
+      const events=Array.isArray(event)?event:[event];
+      const wait = { playback, cancel: () => finish(cancelled()) };
       function clean() {
         timers.clearTimeout(timer);
-        video.removeEventListener(event, success);
+        for(const type of events)video.removeEventListener(type, success);
         video.removeEventListener("error", failure);
         if (pendingReady === wait) pendingReady = null;
       }
@@ -510,7 +517,7 @@ export function setupPhysical(
         finish(Error("The video could not load."));
       }
       pendingReady = wait;
-      video.addEventListener(event, success);
+      for(const type of events)video.addEventListener(type, success);
       video.addEventListener("error", failure);
       timer = timers.setTimeout(failure, readyTimeoutMs);
     });
@@ -523,12 +530,19 @@ export function setupPhysical(
     if (revision !== null && revision !== playRevision) return;
     const attempt = ++playRevision;
     playOwner = attempt;
+    if(pendingReady?.playback)pendingReady.cancel();
     const video = current();
     try {
       if (scroll && nodes.stage.getBoundingClientRect?.().top < 0)
         nodes.stage.scrollIntoView?.({ block: "start", behavior: "instant" });
       background?.unlock();
       if (voiceBlocked) {status("Retry voice instructions or continue with text.");return;}
+      if(!hasPlaybackBuffer(video,video.currentTime||0,program.clips[index].durationMs/1000)){
+        status("Getting a short section ready for smooth playback...");
+        video.preload="auto";
+        await ready(video,token,["loadeddata","progress","canplay","canplaythrough"],()=>hasPlaybackBuffer(video,video.currentTime||0,program.clips[index].durationMs/1000),true);
+        if(token!==generation||attempt!==playRevision||!visible||disposed||video!==current())return;
+      }
       if (voiceToggle?.checked && program.clips[index].narration && narration?.ready) {
         status("Preparing voice instructions...");
         try { await narration.ready(); }
@@ -635,18 +649,20 @@ export function setupPhysical(
         media.retain([logicalURLs.get(current()), url].filter(Boolean));
         const resourceURL = await media.load(url, { seekable: position > 0 || forceReload });
         if (token !== generation || !visible || disposed) return;
+        video.preload = "auto";
         if (
           forceReload ||
           video.getAttribute("src") !== resourceURL ||
-          video.error ||
-          !video.readyState
+          video.error
         ) {
           logicalURLs.set(video, url);
           video.src = resourceURL;
           video.poster = prefix + clip.posterUrl;
-          video.preload = "auto";
           video.load();
         }
+        voiceBlocked=false;if(voiceRecovery)voiceRecovery.hidden=true;
+        narration?.bind(video,clip.narration||null);
+        narration?.setEnabled(Boolean(voiceToggle?.checked));
         await ready(video, token);
         if (token !== generation || !visible || disposed) return;
       }
@@ -656,6 +672,8 @@ export function setupPhysical(
       );
       if (video.seeking)
         await ready(video, token, "seeked", () => !video.seeking);
+      if (token !== generation || !visible || disposed) return;
+      await ready(video,token,["loadeddata","progress","canplay","canplaythrough"],()=>hasPlaybackBuffer(video,video.currentTime||0,clip.durationMs/1000));
       if (token !== generation || !visible || disposed) return;
       if (!sameCurrent) {
         const demoted = videos[active];
@@ -669,7 +687,6 @@ export function setupPhysical(
       index = target;
       background?.bind(current());
       narration?.bind(current(),clip.narration||null);
-      voiceBlocked=false;if(voiceRecovery)voiceRecovery.hidden=true;
       loading = false;
       lastKnownPosition = video.currentTime;
       requestedSeek = null;
@@ -694,6 +711,7 @@ export function setupPhysical(
     } catch (error) {
       if (token !== generation || !visible || disposed) return;
       diagnostic(error);
+      narration?.bind(current(),program.clips[index].narration||null);
       loading = false;
       if (previousCompleted && current() === previousVideo) {
         completed = true;
@@ -1031,6 +1049,7 @@ export function setupPhysical(
     invalidate();
     loading = false;
     pause();
+    narration?.clearPrefetch();
     dropStandby();
     panel.hidden = true;
   }
@@ -1110,6 +1129,7 @@ export function setupPhysical(
   async function start({play=false}={}) {
     refreshSoundPreferences();
     await show();
+    window.scrollTo?.({top:0,behavior:"instant"});
     if(play && visible && !loading && !navigationFailed && !playbackFailed)await playCurrent();
   }
   async function continueWith({insertClip=null}={}) {

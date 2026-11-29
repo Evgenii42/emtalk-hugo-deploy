@@ -19,6 +19,7 @@
         <label><input type="checkbox" data-pmr-voice checked /> Voice instructions</label>
         <p>English voice instructions follow every action, including both muscle cycles.</p>
         <audio data-pmr-voice-audio preload="none"></audio>
+        <audio data-pmr-voice-next-audio preload="none"></audio>
         <p data-pmr-voice-status role="status" hidden></p>
         <label><input type="checkbox" data-pmr-music /> Background music</label>
         <label>Background track <select data-pmr-music-track>{{ range $music.assets }}<option value="{{ .id }}" data-url='{{ .url | relURL }}'>{{ .title }}</option>{{ end }}</select></label>

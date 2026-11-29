@@ -14,6 +14,7 @@ export function createPhysicalMediaLoader({
   maxBytes = MAX_CLIP_BYTES,
   timeoutMs = DOWNLOAD_TIMEOUT_MS,
   progressive = false,
+  mediaType = url => url.endsWith('.webm') ? 'video/webm' : 'video/mp4',
   timers = {
     setTimeout: (fn, ms) => globalThis.setTimeout(fn, ms),
     clearTimeout: (id) => globalThis.clearTimeout(id),
@@ -72,7 +73,7 @@ export function createPhysicalMediaLoader({
       .split(";")[0]
       .trim()
       .toLowerCase();
-    const expectedType = url.endsWith(".webm") ? "video/webm" : "video/mp4";
+    const expectedType = mediaType(url);
     if (![expectedType, "application/octet-stream"].includes(type))
       throw Error("Physical media response has an unsupported video type");
     if (!response.body?.getReader) {

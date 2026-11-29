@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "canonicalSourceCommit": "4ca389a13c6642552619fff587b22b4c8cc7a80c",
-  "stageParentCommit": "20c516326497847dc0404927c8616141b9e7152b",
-  "frozenReceiptSha256": "2c57c18a760ab55ffee75b4b122de78867cd9e182cca323005901f40bfc766ec",
+  "canonicalSourceCommit": "8b6ff67bb1caa223aaca84a37846ddf0fe067f93",
+  "stageParentCommit": "0cd9cf5667d85a45ac1e0a2d85597321b7a53752",
+  "frozenReceiptSha256": "e3f7600b59b8117b8c19dc766b0f4eea052c5b71c612a8b271f28025fe2f7c6a",
   "productionBaseURL": "https://www.emtalk.org/",
-  "sourceInputSnapshotSha256": "f408e6b0e432e2468b33ed01535298158955f85cdb65896aba4afbd4b54b868d",
-  "outputSnapshotSha256": "a51dc383d558e771bdb328dbefa93c21ffc5a697848a74178583f44e64ea50b3",
+  "sourceInputSnapshotSha256": "e23e1863cadcbc91cca8ae5e46f05a2df924095dbe1acc2d8d2ed6a9a9fa7bb4",
+  "outputSnapshotSha256": "ec330d45f5932099ef7cbfbaa648461fc8402580a4df29c6f839a7293bed7db6",
   "sourceFiles": [
     {
       "path": ".hugo-version",
@@ -899,8 +899,8 @@
     },
     {
       "path": "content/news/bret-physical-exercises.md",
-      "bytes": 1877,
-      "sha256": "201a32a99458643ae5a57e0bb5ae038498f3e9faa6bb65170c6254fadeba1d3a"
+      "bytes": 2073,
+      "sha256": "3cd44524a549321c1dc3338bf27e2b6986248a4ade9e0a89f28bcca1290ec856"
     },
     {
       "path": "content/news/decision-matrix-browser.md",
@@ -1084,8 +1084,8 @@
     },
     {
       "path": "data/render.json",
-      "bytes": 5811551,
-      "sha256": "db02c8ee088a455ad7355a83af96c6bb23764021639c9d4bfdec2290770464d1"
+      "bytes": 5811753,
+      "sha256": "e81927d663b62a36c32453f5942e60b107e2cca5921c09acd3afd41345a94dbe"
     },
     {
       "path": "data/route-map.json",
@@ -1679,8 +1679,8 @@
     },
     {
       "path": "layouts/partials/bret-physical.html",
-      "bytes": 6118,
-      "sha256": "ba784d4403ccc28d4317716fcd807481e5d0778064f418bc86f73a3284804d11"
+      "bytes": 6183,
+      "sha256": "6d24603d5bd29e6d2ca0477d2bb59a13f8bb5409d7342bc06677ebbda7548869"
     },
     {
       "path": "layouts/partials/bret-practice.html",
@@ -2479,13 +2479,13 @@
     },
     {
       "path": "static/bret/games/physical-media.mjs",
-      "bytes": 6680,
-      "sha256": "222533764044c23f16a3d77508bc3f9ae882cbf71d169e79f013aa230e30d2b4"
+      "bytes": 6717,
+      "sha256": "b816f251dfccae9947b85864aa4cc083a155222f52dd267a0211b88e7f1a8b22"
     },
     {
       "path": "static/bret/games/physical-narration.mjs",
-      "bytes": 5260,
-      "sha256": "b496c76119c930b28c7adf23b17ee9e5217d2561ad19c972cc6c55908eead7b5"
+      "bytes": 7540,
+      "sha256": "97398c3578096934c36e7f3776dfeebada7e3cc0ef33d32e35c570adf7145d80"
     },
     {
       "path": "static/bret/games/physical-plan.mjs",
@@ -2499,13 +2499,13 @@
     },
     {
       "path": "static/bret/games/physical.css",
-      "bytes": 13177,
-      "sha256": "0d7c3821362193f35eaf2bb07dde52d8bb3c660c142347112d4be74256d6fc03"
+      "bytes": 13204,
+      "sha256": "74cd2c19437fd386ef25c1502eb90d1439d84f8958c0af2483b59a63d3009e6d"
     },
     {
       "path": "static/bret/games/physical.mjs",
-      "bytes": 43207,
-      "sha256": "2f0f9cdf718550764a116cc64c4ef01ab8c24fd262ab58949cd296e5f92a5831"
+      "bytes": 44798,
+      "sha256": "29a34a38b0b8d144450ea2d9bbb46d7c2e8cc5363883a0d50e8afe9fcfa9dba6"
     },
     {
       "path": "static/bret/games/play.css",
@@ -2516,6 +2516,11 @@
       "path": "static/bret/games/play.mjs",
       "bytes": 41197,
       "sha256": "c2b3e34c491e342e13726450053e0d46dde967e85be482871550639b7d0d9822"
+    },
+    {
+      "path": "static/bret/games/playback-buffer.mjs",
+      "bytes": 755,
+      "sha256": "477a8515516a7d786dd60dd8707f3cd4d4ce0e6fd587134f0bd89cfbeda726a0"
     },
     {
       "path": "static/bret/games/progress.mjs",
@@ -4483,8 +4488,8 @@
       "sha256": "08081771136c6ac0a659b712141be52ccb8ef7761a4939b97e4f56c70d66d030"
     }
   ],
-  "scope": "BRET 143 complete exercise selection and timed English action guidance; native app contract prepared separately",
+  "scope": "BRET 144 contiguous playback buffer, bounded silent next voice and reused video requests",
   "validationMode": "owner-authorized local tests and native browser; no external or independent review claimed",
   "publicationStatus": "candidate_before_push",
-  "rollbackDeploymentId": "911d60ad-321d-4833-8092-101b3bdd537a"
+  "rollbackDeploymentId": "68c1d7e9-88bd-44fc-94d3-366eab19b752"
 }

@@ -176,6 +176,7 @@
   color: #353438;
 }
 .pmr-stage {
+  scroll-margin-top: 90px;
   position: relative;
   width: 100%;
   aspect-ratio: 360/358;

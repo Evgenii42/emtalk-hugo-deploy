@@ -1091,12 +1091,18 @@ export function setupPhysical(
     manifestRequest?.onDispose?.();
     for (const video of videos) clearVideo(video);
     media.retain([]);
+    narration?.bind(null);background?.bind(null);
     const width = globalThis.innerWidth > 0 && globalThis.innerWidth <= 767 ? 360 : 720;
     program = {...candidate, clips:candidate.clips.map(clip=>selectClipSource(clip,type=>videos[0].canPlayType?.(type)||"",width))};
     index=0;active=0;pendingTarget=0;pendingPosition=0;lastKnownPosition=0;requestedSeek=null;
     completed=false;navigationFailed=false;playbackFailed=false;
     completedExerciseIds.clear();
+    announcementKey="";
     videos[0].hidden=false;videos[1].hidden=true;
+    videos[0].poster=prefix+program.clips[0].posterUrl;
+    videos[0].setAttribute("aria-label",program.clips[0].title+" demonstration");
+    voiceBlocked=false;if(voiceRecovery)voiceRecovery.hidden=true;
+    update();
     nodes.select.replaceChildren(...program.clips.map((clip,i)=>{const option=document.createElement("option");option.value=String(i);option.textContent=`${i+1}. ${clip.title}`;return option;}));
     const guide=find("guide");
     if(guide)guide.replaceChildren(...program.clips.map(clip=>{const li=document.createElement("li");li.textContent=clip.title+": "+clip.instruction;return li;}));

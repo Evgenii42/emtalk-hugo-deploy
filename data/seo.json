@@ -141,7 +141,7 @@
     },
     "/bret": {
       "title": "Bret: Breathing, Relaxation and Games | EmTalk",
-      "description": "Try Bret breathing, guided meditations and four little games on the web. Video-guided muscle relaxation is available. Or get Bret on Android.",
+      "description": "Try Bret breathing, guided meditation, Progressive Muscle Relaxation and four little games on the web. Choose your pace, voice guidance and optional music.",
       "indexable": true,
       "headline": "Make a little space for yourself.",
       "image": "/media/social-bret.417874ecbd3d.webp",
@@ -397,7 +397,7 @@
     },
     "/bret/app": {
       "title": "Bret | EmTalk",
-      "description": "Choose breathing, guided meditation or four little games at your own pace. Video-guided muscle relaxation is available.",
+      "description": "Choose breathing, Progressive Muscle Relaxation, guided meditation or four little games. Set your pace, English voice guidance and optional music.",
       "headline": "Bret",
       "indexable": false
     },
@@ -440,9 +440,9 @@
       "imageAlt": "Two compared option shapes with the DOS title for the new decision workspace"
     },
     "/news/bret-physical-exercises": {
-      "title": "BRET Video-Guided Muscle Relaxation | EmTalk",
-      "headline": "Choose your muscle relaxation practice in BRET",
-      "description": "Choose individual body areas, preview the movements and follow English voice instructions through both muscle cycles.",
+      "title": "Progressive Muscle Relaxation (PMR) in Bret | EmTalk",
+      "headline": "Progressive Muscle Relaxation: choose your practice in Bret",
+      "description": "Try Progressive Muscle Relaxation in Bret. Choose body areas, follow English voice and video guidance, and adjust optional music. Free on the web.",
       "indexable": true,
       "image": "/media/social-news-bret-physical.2d04ea4fa1eaa6b4.webp",
       "imageWidth": 720,

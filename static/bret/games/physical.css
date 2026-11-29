@@ -413,12 +413,6 @@
   white-space: normal;
   font-size: 12px;
 }
-.bret-games[data-bret-section="physical"] {
-  background: #f5f1f8;
-}
-.bret-games[data-bret-section="physical"] .bret-app-background {
-  display: none;
-}
 @media (max-width: 767px) {
   .bret-games[data-bret-section="physical"] .bret-appbar {
     display: none;

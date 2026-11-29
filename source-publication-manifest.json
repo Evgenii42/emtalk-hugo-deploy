@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "canonicalSourceCommit": "8b6ff67bb1caa223aaca84a37846ddf0fe067f93",
-  "stageParentCommit": "0cd9cf5667d85a45ac1e0a2d85597321b7a53752",
-  "frozenReceiptSha256": "e3f7600b59b8117b8c19dc766b0f4eea052c5b71c612a8b271f28025fe2f7c6a",
+  "canonicalSourceCommit": "706107f23eca758a271eb720ccfc93293513f8db",
+  "stageParentCommit": "c9c4e10257184fa0612f35914b1e404166f51216",
+  "frozenReceiptSha256": "19725e92b2bcccb52c1a8c3e6daeff9264876f72380e99b1b3ca0ccd8ea49bae",
   "productionBaseURL": "https://www.emtalk.org/",
-  "sourceInputSnapshotSha256": "e23e1863cadcbc91cca8ae5e46f05a2df924095dbe1acc2d8d2ed6a9a9fa7bb4",
-  "outputSnapshotSha256": "ec330d45f5932099ef7cbfbaa648461fc8402580a4df29c6f839a7293bed7db6",
+  "sourceInputSnapshotSha256": "72356ad19f68ab1b2dcdc186bdcfee79bf3d5ccf1cf35ebf1e0b999df2a8207a",
+  "outputSnapshotSha256": "3ecfa5b9174c85f11c53913ed35c7e63a01d8c43cb5d13c0f33d9815380b60a2",
   "sourceFiles": [
     {
       "path": ".hugo-version",
@@ -899,8 +899,8 @@
     },
     {
       "path": "content/news/bret-physical-exercises.md",
-      "bytes": 2073,
-      "sha256": "3cd44524a549321c1dc3338bf27e2b6986248a4ade9e0a89f28bcca1290ec856"
+      "bytes": 2434,
+      "sha256": "c1c8b31a5411f5d45be0867b2016b1e40ac3d9d719284fae1b2329dd6b9e10b8"
     },
     {
       "path": "content/news/decision-matrix-browser.md",
@@ -1054,8 +1054,8 @@
     },
     {
       "path": "data/home-content.json",
-      "bytes": 2663,
-      "sha256": "4e63fa3a92832cf226415f18163f62dd66ceba0cf8ddb4b1f5bd786dc0fc63c2"
+      "bytes": 2662,
+      "sha256": "b61fd0819db88eb9c6970167e296a59c7402b76cb28e21762a69b7c7432c0ae7"
     },
     {
       "path": "data/home-explore.json",
@@ -1079,13 +1079,13 @@
     },
     {
       "path": "data/owned-pages.json",
-      "bytes": 4489,
-      "sha256": "777ced6b9d2f61757253678f341cb974b4608d17b458e1ab4471f371207f1ba5"
+      "bytes": 4574,
+      "sha256": "741d8ca2662933f11e856eef322a74d46dd087847baa170c8d3a6935077746a9"
     },
     {
       "path": "data/render.json",
-      "bytes": 5811753,
-      "sha256": "e81927d663b62a36c32453f5942e60b107e2cca5921c09acd3afd41345a94dbe"
+      "bytes": 5812260,
+      "sha256": "b18cee9a86fd2cd3d0da47bbf8308aed5821241c261d51636703ec9457f646ff"
     },
     {
       "path": "data/route-map.json",
@@ -1094,8 +1094,8 @@
     },
     {
       "path": "data/seo.json",
-      "bytes": 23849,
-      "sha256": "f774aa1fd0e72bde8b4980f1f0fe118f7f068d7d11da3e01815eec72169b2ea2"
+      "bytes": 23940,
+      "sha256": "7c86b6d4eca850f9b716514ac530731dedcbeac3d30393e72334cbdd40f6d8bd"
     },
     {
       "path": "data/source-content-schema.json",
@@ -1654,8 +1654,8 @@
     },
     {
       "path": "layouts/partials/bret-landing.html",
-      "bytes": 8605,
-      "sha256": "1afd2a690043e0807329ca4146723dd444f6d590eabc088b0fe837383b944bdf"
+      "bytes": 10257,
+      "sha256": "4b157d7838b208d7de97772d9359cc01a1bdc4be3bd1627dff6a622ddbe84899"
     },
     {
       "path": "layouts/partials/bret-launch.html",
@@ -2499,8 +2499,8 @@
     },
     {
       "path": "static/bret/games/physical.css",
-      "bytes": 13204,
-      "sha256": "74cd2c19437fd386ef25c1502eb90d1439d84f8958c0af2483b59a63d3009e6d"
+      "bytes": 13051,
+      "sha256": "f061fadf38b702f666e2d4afc140a76b0de8164a47cc04d6e128a0eba8c9ecf1"
     },
     {
       "path": "static/bret/games/physical.mjs",
@@ -3094,8 +3094,8 @@
     },
     {
       "path": "static/llms.txt",
-      "bytes": 3582,
-      "sha256": "a8d37b93e2312f584220b91af8e030a443db21f4e46e43c266e71afc8974813b"
+      "bytes": 4065,
+      "sha256": "ea61980acf8c88bbfcdec0cbd627170abf19394030605d0f4281541a269726b1"
     },
     {
       "path": "static/media/01c03a9b2a8db29cac67-6966c5e750a519b527bf07df_Instargam.svg",
@@ -4488,8 +4488,8 @@
       "sha256": "08081771136c6ac0a659b712141be52ccb8ef7761a4939b97e4f56c70d66d030"
     }
   ],
-  "scope": "BRET 144 contiguous playback buffer, bounded silent next voice and reused video requests",
+  "scope": "BRET 145 PMR visible discovery, SEO, News/RSS, llms and AI catalogs, shared Physical background",
   "validationMode": "owner-authorized local tests and native browser; no external or independent review claimed",
   "publicationStatus": "candidate_before_push",
-  "rollbackDeploymentId": "68c1d7e9-88bd-44fc-94d3-366eab19b752"
+  "rollbackDeploymentId": "51299d54-ace1-471b-a629-a3a1cd16109e"
 }

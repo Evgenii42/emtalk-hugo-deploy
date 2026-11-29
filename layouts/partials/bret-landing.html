@@ -32,10 +32,23 @@
       <div class="bret-landing__section-heading"><p class="bret-landing__eyebrow">START WITH WHAT YOU NEED</p><h2 id="bret-ways-title">Your moment. Your way.</h2><p>Choose a practice or a little challenge. There is no required order, and no perfect way to begin.</p></div>
       <div class="bret-landing__ways">
         <article class="bret-landing__way"><div class="bret-landing__way-art">{{ partial "bret-landing-art.html" (dict "name" "breath" "hero" false) }}</div><div class="bret-landing__way-copy"><span class="bret-landing__way-number">BREATH</span><h3>Find your rhythm.</h3><p>Five breathing patterns and custom timing. Follow a rhythm that feels comfortable for you.</p><span class="bret-landing__availability">Ready to try on the web</span></div></article>
-        <article class="bret-landing__way"><div class="bret-landing__way-art bret-landing__way-art--physical">{{ partial "bret-landing-art.html" (dict "name" "physical" "hero" false) }}</div><div class="bret-landing__way-copy"><span class="bret-landing__way-number">PHYSICAL</span><h3>Give your body a pause.</h3><p>Follow video-guided muscle relaxation, with gentle effort and time to let go.</p><a class="bret-landing__availability" href="{{ $p }}/bret/app#physical">Open Physical practice</a></div></article>
+        <article class="bret-landing__way"><div class="bret-landing__way-art bret-landing__way-art--physical">{{ partial "bret-landing-art.html" (dict "name" "physical" "hero" false) }}</div><div class="bret-landing__way-copy"><span class="bret-landing__way-number">PHYSICAL</span><h3>Give your body a pause.</h3><p>Try Progressive Muscle Relaxation (PMR): choose body areas, follow English voice guidance and let each gentle effort go.</p><a class="bret-landing__availability" href="{{ $p }}/bret/app#physical">Open Physical practice</a></div></article>
         <article class="bret-landing__way"><div class="bret-landing__way-art">{{ partial "bret-landing-art.html" (dict "name" "meditation" "hero" false) }}</div><div class="bret-landing__way-copy"><span class="bret-landing__way-number">MEDITATION</span><h3>A quieter kind of moment.</h3><p>Choose from two guided practices, with English audio and optional draft subtitles.</p><span class="bret-landing__availability">Available on the web</span></div></article>
         <article class="bret-landing__way"><div class="bret-landing__way-art bret-landing__way-art--games">{{ partial "bret-landing-game-art.html" . }}</div><div class="bret-landing__way-copy"><span class="bret-landing__way-number">GAMES</span><h3>A little play. A little space.</h3><p>Follow a rhythm, guide a light, arrange a corner or spot a changing pattern. Four different ways to play.</p><span class="bret-landing__availability">Available in the web preview</span></div></article>
       </div>
+    </div>
+  </section>
+
+  <section class="bret-landing__section" id="progressive-muscle-relaxation" aria-labelledby="bret-pmr-title">
+    <div class="bret-landing__container">
+      <div class="bret-landing__section-heading"><p class="bret-landing__eyebrow">VIDEO-GUIDED BODY PRACTICE</p><h2 id="bret-pmr-title">Progressive Muscle Relaxation, at your pace.</h2><p>PMR alternates a gentle muscular effort with release and rest. Bret demonstrates the movements with an illustrated guide, arrows, phase lighting and English voice instructions.</p></div>
+      <div class="bret-landing__principles">
+        <article><div><h3>Choose the areas you want.</h3><p>Select from 13 body areas or use a group preset. Preview a movement before starting. Tension-and-release exercises include two cycles; the chest step uses easy breathing.</p></div></article>
+        <article><div><h3>Keep the effort comfortable.</h3><p>Sit in a stable chair with your feet and arms supported. Keep breathing, avoid pain and skip an uncomfortable area. You can pause, move on or finish whenever you need.</p></div></article>
+        <article><div><h3>Make the sound your own.</h3><p>English voice guidance and optional background music have separate settings. Add a self-paced rest or three calm breaths before finishing. The selected sequence determines the session length.</p></div></article>
+      </div>
+      <p><a class="bret-landing__button" href="{{ $p }}/bret/app#physical-selection">Choose PMR exercises</a></p>
+      <p><a href="{{ $p }}/news/bret-physical-exercises">Read about Progressive Muscle Relaxation in Bret</a></p>
     </div>
   </section>
 

@@ -6,7 +6,7 @@ Canonical website: https://www.emtalk.org/
 
 Website content and tools can be explored without an account. Self-assessment questionnaires support reflection; their results are not a diagnosis.
 
-BRET offers a breathing journey with selectable rhythms, guided meditation and four little games in its free browser app. Video-guided muscle relaxation is available on the web. DOS (Decision Operating System) offers local option comparison, pros-and-cons exercises and decision-file backups. Web AI, sign-in and cloud sync are not connected. The Android app can have different features and does not automatically share web decisions. Website AI, account synchronization, and subscriptions are not currently offered. TAPL is in development.
+BRET offers a breathing journey with selectable rhythms, guided meditation and four little games in its free browser app. Progressive Muscle Relaxation (PMR) is available on the web with 13 selectable body areas, guided movement, English voice instructions and optional music. DOS (Decision Operating System) offers local option comparison, pros-and-cons exercises and decision-file backups. Web AI, sign-in and cloud sync are not connected. The Android app can have different features and does not automatically share web decisions. Website AI, account synchronization, and subscriptions are not currently offered. TAPL is in development.
 
 News contains project updates, product development and reading highlights. Development notes do not imply working AI, paid programs or a marketplace.
 
@@ -22,8 +22,9 @@ News contains project updates, product development and reading highlights. Devel
 
 ## Tools
 
-- [BRET](https://www.emtalk.org/bret): Breathing, guided meditation and little games at your own pace.
-- [BRET web app](https://www.emtalk.org/bret/app): Choose a breathing journey, guided meditation or one of four games. Video-guided muscle relaxation is available.
+- [BRET](https://www.emtalk.org/bret): Breathing, guided meditation, Progressive Muscle Relaxation and little games at your own pace.
+- [BRET web app](https://www.emtalk.org/bret/app): Choose a breathing journey, guided meditation or one of four games. Progressive Muscle Relaxation includes selectable body areas, two tension-and-release cycles, an easy-breathing chest step and separate voice/music settings.
+- [Progressive Muscle Relaxation in Bret](https://www.emtalk.org/news/bret-physical-exercises): Choose 13 body areas, preview movements and follow English guidance. Keep effort comfortable; pause or skip any area. Shake Off is Coming soon.
 - [DOS](https://www.emtalk.org/dm): Decision Operating System and local decision tools.
 - [DOS workspace](https://www.emtalk.org/dm/workspace): Compare options, explore reasons and keep local copies or portable backups.
 

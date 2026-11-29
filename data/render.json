@@ -25097,7 +25097,7 @@
         "mode": "augment",
         "language": "en",
         "title": "Bret: a little space for yourself",
-        "lead": "Breathing, guided meditation and little games, at your own pace. Video-guided muscle relaxation is available on the web. Try Bret here or get the Android app.",
+        "lead": "Breathing, guided meditation, Progressive Muscle Relaxation (PMR) and four little games, at your own pace. On the web, PMR offers 13 selectable body areas, English voice guidance and optional music. The Android app may have different features.",
         "indexable": true,
         "sections": [],
         "actions": [
@@ -25107,7 +25107,7 @@
           }
         ]
       },
-      "ownedHash": "a76521890a193895c1d9f179eea8db92121477bd0ce9acec7a5b15f5972c9da8",
+      "ownedHash": "dee59f7713d4abe937b4c521f4657a1363d28707c4dc6f95c22621090fcd3b4e",
       "skipTarget": {
         "id": "emtalk-main",
         "href": "#emtalk-main"
@@ -113785,11 +113785,11 @@
     },
     "/news/bret-physical-exercises": {
       "routeId": "/news/bret-physical-exercises",
-      "title": "Choose your muscle relaxation practice in BRET",
+      "title": "Progressive Muscle Relaxation: choose your practice in Bret",
       "language": "en",
       "family": "owned",
       "origin": "owned",
-      "sourceHash": "23124e74986541cabcad09ea3f1dd818deb78b12439af54635575ec7c0129508",
+      "sourceHash": "0a5606049ad978dda9d5be0b5d5c4dfdbcb169dd1ed9b6d4c7346ca5cb8004c1",
       "body": {
         "tag": "body",
         "attributes": {
@@ -113817,27 +113817,28 @@
       "ownedEntry": {
         "mode": "new",
         "language": "en",
-        "title": "Choose your muscle relaxation practice in BRET",
-        "lead": "Choose individual body areas, preview the movements and follow English voice instructions through both muscle cycles.",
+        "title": "Progressive Muscle Relaxation: choose your practice in Bret",
+        "lead": "Try Progressive Muscle Relaxation in Bret. Choose body areas, follow English voice and video guidance, and adjust optional music. Free on the web.",
         "sections": [],
         "actions": [],
         "indexable": true
       },
-      "ownedHash": "23124e74986541cabcad09ea3f1dd818deb78b12439af54635575ec7c0129508",
+      "ownedHash": "0a5606049ad978dda9d5be0b5d5c4dfdbcb169dd1ed9b6d4c7346ca5cb8004c1",
       "newsEntry": {
-        "title": "Choose your muscle relaxation practice in BRET",
+        "title": "Progressive Muscle Relaxation: choose your practice in Bret",
         "routeId": "/news/bret-physical-exercises",
         "layout": "source",
         "url": "/news/bret-physical-exercises.html",
         "managedBy": "news033-author",
-        "summary": "Choose individual body areas, preview the movements and follow English voice instructions through both muscle cycles.",
+        "summary": "Try Progressive Muscle Relaxation in Bret. Choose body areas, follow English voice and video guidance, and adjust optional music. Free on the web.",
         "kind": "product",
         "availability": "available",
         "draft": false,
         "date": "2026-11-29",
         "bodyParagraphs": [
-          "Physical now opens with one selected practice. Open Progressive muscle release, choose the areas you want with checkboxes, or use a group preset. Preview any movement before starting without changing your selection. Shake Off is being prepared and is marked Coming soon in Physical settings.",
-          "After a short preparation, your chosen areas play in a clear order. Each muscle exercise already includes two tension-and-release cycles. English voice instructions guide both cycles, release and rest. Visible instructions, movement arrows and phase lighting remain available throughout.",
+          "Progressive Muscle Relaxation (PMR) alternates a gentle muscular effort with release and rest. In Bret Physical, open Progressive muscle release and select from 13 body areas with checkboxes or a group preset. Preview any movement without changing your selection. Shake Off is still Coming soon in Physical settings.",
+          "After a short preparation, your chosen areas play in a clear order. Tension-and-release exercises include two cycles; the chest step uses easy breathing. English voice instructions guide each action, release and rest. The illustrated guide, arrows and phase lighting show what to do. Session length depends on your selection and pauses.",
+          "Available areas cover the forehead; eyes, cheeks and nose; lower face and jaw; neck and shoulders; shoulder blades and upper back; lower back; arms; hands and forearms; chest; abdomen; calves; feet and shins; and thighs and foot support.",
           "Use a gentle effort and keep breathing comfortably. Pause, skip an uncomfortable area or finish whenever you need. You can add a self-paced rest and choose three calm breaths before the closing step.",
           "Voice, background music, track choice and music volume are separate settings. Choose Soft Light or Quiet Strings, or practise without music. Videos use WebM and the separate sound layers use Opus. Settings and exercise choices stay in this browser.",
           "Playback now prepares a short video buffer and the next selected voice instructions in advance, helping each movement start together with its guidance and making exercise changes smoother.",

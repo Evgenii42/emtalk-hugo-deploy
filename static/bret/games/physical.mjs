@@ -194,6 +194,9 @@ export function setupPhysical(
   {
     fetcher = fetch,
     mediaLoader = null,
+    onBack = null,
+    onComplete = null,
+    onBeforeNext = () => true,
     preferencesStore = createPhysicalPreferences(),
     readyTimeoutMs = READY_TIMEOUT_MS,
     manifestTimeoutMs = MANIFEST_TIMEOUT_MS,
@@ -244,8 +247,9 @@ export function setupPhysical(
   const requestedSet = typeof window !== "undefined" && window.location
     ? new URLSearchParams(window.location.search).get("pmrSet") : "complete";
   const abort = new AbortController();
-  const media = mediaLoader || createPhysicalMediaLoader({ fetcher });
+  const media = mediaLoader || createPhysicalMediaLoader({ fetcher, progressive: true });
   const logicalURLs = new Map();
+  const completedExerciseIds = new Set();
   let program = null,
     index = 0,
     active = 0,
@@ -283,6 +287,8 @@ export function setupPhysical(
     node.addEventListener(event, listener, { signal: abort.signal });
   const musicAudio = find("music-audio"), musicToggle = find("music"), musicVolume = find("music-volume"), musicStatus = find("music-status");
   const voiceAudio=find("voice-audio"), voiceToggle=find("voice"), voiceStatus=find("voice-status");
+  const voiceRecovery=find("voice-recovery"),voiceRetry=find("voice-retry"),textContinue=find("text-continue");
+  let voiceBlocked = false;
   const soundPreferences=preferencesStore.read();
   const musicTrack=find("music-track");
   const selectMusic=({load=false}={})=>{if(!musicAudio||!musicTrack)return;const option=musicTrack.selectedOptions?.[0];if(option?.dataset.url){musicAudio.src=option.dataset.url;if(load)musicAudio.load();}};
@@ -292,8 +298,10 @@ export function setupPhysical(
   if(musicTrack){musicTrack.value=soundPreferences.musicTrack;selectMusic();}
   const saveSound=()=>preferencesStore.write({version:1,voiceEnabled:voiceToggle?.checked??true,musicEnabled:musicToggle?.checked??false,musicVolume:musicVolume?Number(musicVolume.value)/100:.65,musicTrack:musicTrack?.value||"daylight"});
   const narration=voiceAudio ? createNarrationTrack({audio:voiceAudio,document,prefix,
-    onError:()=>{if(voiceToggle)voiceToggle.checked=false;if(voiceStatus){voiceStatus.hidden=false;voiceStatus.textContent="Voice instructions are unavailable. Follow the text instructions to continue.";}}
+    onError:()=>{if(!visible)return;voiceBlocked=true;pause();if(voiceRecovery)voiceRecovery.hidden=false;if(voiceStatus){voiceStatus.hidden=false;voiceStatus.textContent="Voice instructions could not play. Retry voice or choose to continue with text.";}status("Retry voice instructions or continue with text.");}
   }) : null;
+  if(voiceRetry)on(voiceRetry,"click",()=>{voiceBlocked=false;if(voiceRecovery)voiceRecovery.hidden=true;if(voiceToggle)voiceToggle.checked=true;narration?.setEnabled(true);void playCurrent();});
+  if(textContinue)on(textContinue,"click",()=>{voiceBlocked=false;if(voiceRecovery)voiceRecovery.hidden=true;if(voiceToggle)voiceToggle.checked=false;narration?.setEnabled(false);saveSound();void playCurrent();});
   if(narration){
     narration.setEnabled(Boolean(voiceToggle?.checked));
     if(voiceToggle)on(voiceToggle,"change",()=>{if(voiceStatus)voiceStatus.hidden=true;narration.setEnabled(voiceToggle.checked);saveSound();});
@@ -390,15 +398,18 @@ export function setupPhysical(
         nodes.announcement,
         completed
           ? "Session complete. Notice how you feel. Stay seated for as long as you need."
-          : `Step ${index + 1} of ${program.clips.length}: ${clip.title}. ${state.label}, ${secondsRemaining} ${secondsRemaining === 1 ? "second" : "seconds"} remaining. ${instructionAt(clip, phase)}`,
+          : clip.manualAdvance
+            ? `Self-paced rest. No time limit. ${instructionAt(clip, phase)}`
+            : `Step ${index + 1} of ${program.clips.length}: ${clip.title}. ${state.label}, ${secondsRemaining} ${secondsRemaining === 1 ? "second" : "seconds"} remaining. ${instructionAt(clip, phase)}`,
       );
     }
     panel.dataset.complete = String(completed);
+    panel.dataset.manual = String(Boolean(clip.manualAdvance));
     if (back) back.hidden = !completed;
     if (completionTitle) completionTitle.hidden = !completed;
     setText(
       nodes.step,
-      Number.isInteger(clip.areaIndex) && Number.isInteger(program.areaCount)
+      Number.isInteger(clip.areaIndex) && clip.areaIndex > 0 && Number.isInteger(program.areaCount)
         ? `AREA ${String(clip.areaIndex).padStart(2, "0")}/${program.areaCount}`
         : `Step ${index + 1} of ${program.clips.length}`,
     );
@@ -410,17 +421,18 @@ export function setupPhysical(
     );
     setText(
       nodes.countdown,
-      completed ? "00:00" : clock(phaseRemaining(clip, time)).padStart(5, "0"),
+      completed ? "00:00" : clip.manualAdvance ? "Your pace" : clock(phaseRemaining(clip, time)).padStart(5, "0"),
     );
     nodes.seek.max = String(clip.durationMs / 1000);
     nodes.seek.value = String(time);
     const seekDescription = `${elapsedClock(time)} of ${elapsedClock(clip.durationMs / 1000)} in this step`;
     if (nodes.seek.getAttribute("aria-valuetext") !== seekDescription)
       nodes.seek.setAttribute("aria-valuetext", seekDescription);
-    setText(nodes.time, elapsedClock(time));
+    nodes.seek.hidden=Boolean(clip.manualAdvance);
+    setText(nodes.time, clip.manualAdvance ? "Self-paced rest" : elapsedClock(time));
     setText(
       nodes.total,
-      `${clock(Math.max(0, clip.durationMs / 1000 - time))} remaining in this step`,
+      clip.manualAdvance ? "Choose Next when ready. No time limit." : `${clock(Math.max(0, clip.durationMs / 1000 - time))} remaining in this step`,
     );
     nodes.select.value = String(index);
   }
@@ -459,7 +471,7 @@ export function setupPhysical(
           return;
         if (video.getAttribute("src") !== resourceURL) {
           logicalURLs.set(video, url);
-          video.preload = "auto";
+          video.preload = "metadata";
           video.src = resourceURL;
           video.poster = prefix + clip.posterUrl;
           video.load();
@@ -516,6 +528,19 @@ export function setupPhysical(
       if (scroll && nodes.stage.getBoundingClientRect?.().top < 0)
         nodes.stage.scrollIntoView?.({ block: "start", behavior: "instant" });
       background?.unlock();
+      if (voiceBlocked) {status("Retry voice instructions or continue with text.");return;}
+      if (voiceToggle?.checked && program.clips[index].narration && narration?.ready) {
+        status("Preparing voice instructions...");
+        try { await narration.ready(); }
+        catch(error) {
+          if(token!==generation||attempt!==playRevision||!visible||disposed)return;
+          if(error.name==="AbortError")return;
+          voiceBlocked=true;
+          if(voiceRecovery)voiceRecovery.hidden=false;
+          video.pause();status(error.message+" Retry voice or continue with text.");controls();return;
+        }
+        if(token!==generation||attempt!==playRevision||!visible||disposed||video!==current())return;
+      }
       await video.play();
       if (
         !visible ||
@@ -583,6 +608,7 @@ export function setupPhysical(
     const clip = program.clips[target];
     const previousCompleted = completed,
       previousVideo = current();
+    if (!previousVideo.getAttribute("src")) previousVideo.poster = prefix + clip.posterUrl;
     const token = invalidate();
     pendingTarget = target;
     pendingPosition = position;
@@ -607,7 +633,7 @@ export function setupPhysical(
       if (!sameCurrent) {
         if (logicalURLs.get(video) !== url) clearVideo(video);
         media.retain([logicalURLs.get(current()), url].filter(Boolean));
-        const resourceURL = await media.load(url);
+        const resourceURL = await media.load(url, { seekable: position > 0 || forceReload });
         if (token !== generation || !visible || disposed) return;
         if (
           forceReload ||
@@ -643,6 +669,7 @@ export function setupPhysical(
       index = target;
       background?.bind(current());
       narration?.bind(current(),clip.narration||null);
+      voiceBlocked=false;if(voiceRecovery)voiceRecovery.hidden=true;
       loading = false;
       lastKnownPosition = video.currentTime;
       requestedSeek = null;
@@ -804,6 +831,7 @@ export function setupPhysical(
     void go(index - 1, !current().paused);
   });
   on(nodes.next, "click", () => {
+    if (program?.clips[index+1] && onBeforeNext(program.clips[index+1]) === false) { pause(); return; }
     void go(index + 1, !current().paused);
   });
   on(nodes.select, "change", () => {
@@ -832,6 +860,7 @@ export function setupPhysical(
   });
   for (const backButton of [back, find("header-back")].filter(Boolean))
     on(backButton, "click", () => {
+      if (onBack) { pause(); onBack(); return; }
       const tab = root.querySelector('[data-bret-tab="breath"]');
       tab?.click();
       tab?.focus({ preventScroll: true });
@@ -849,6 +878,10 @@ export function setupPhysical(
     requestedSeek = target;
     completed = false;
     pause();
+    if (target > 0 && media.needsSeekable?.(logicalURLs.get(current()))) {
+      void go(index, false, { position: target, forceReload: true });
+      return;
+    }
     current().currentTime = target;
     // A no-op seek (for example Home at0) need not emit seeked. Do not pin
     // the displayed clock when the native position is already accepted.
@@ -919,13 +952,17 @@ export function setupPhysical(
     });
     on(video, "ended", () => {
       if (video !== current() || !visible || disposed) return;
+      if (program.clips[index].areaIndex > 0) completedExerciseIds.add(program.clips[index].id);
       if (program.clips[index].manualAdvance) {
         video.currentTime = 0;
         void playCurrent();
         status("Take your time. Choose Next when you are ready.");
         return;
       }
-      if (index < program.clips.length - 1) void go(index + 1, true);
+      if (index < program.clips.length - 1) {
+        if (onBeforeNext(program.clips[index + 1]) !== false) void go(index + 1, true);
+        else pause();
+      }
       else {
         const focused = document.activeElement;
         const focusWillHide =
@@ -941,6 +978,7 @@ export function setupPhysical(
         status(
           "Take a moment. Notice how you feel. Stay seated for as long as you need.",
         );
+        onComplete?.({completedExerciseIds:[...completedExerciseIds]});
       }
     });
   }
@@ -1047,5 +1085,47 @@ export function setupPhysical(
     background?.dispose();
     narration?.dispose();
   }
-  return { show, hide, dispose };
+  function setProgram(candidate) {
+    validateProgram(candidate);
+    hide();
+    manifestRequest?.onDispose?.();
+    for (const video of videos) clearVideo(video);
+    media.retain([]);
+    const width = globalThis.innerWidth > 0 && globalThis.innerWidth <= 767 ? 360 : 720;
+    program = {...candidate, clips:candidate.clips.map(clip=>selectClipSource(clip,type=>videos[0].canPlayType?.(type)||"",width))};
+    index=0;active=0;pendingTarget=0;pendingPosition=0;lastKnownPosition=0;requestedSeek=null;
+    completed=false;navigationFailed=false;playbackFailed=false;
+    completedExerciseIds.clear();
+    videos[0].hidden=false;videos[1].hidden=true;
+    nodes.select.replaceChildren(...program.clips.map((clip,i)=>{const option=document.createElement("option");option.value=String(i);option.textContent=`${i+1}. ${clip.title}`;return option;}));
+    const guide=find("guide");
+    if(guide)guide.replaceChildren(...program.clips.map(clip=>{const li=document.createElement("li");li.textContent=clip.title+": "+clip.instruction;return li;}));
+  }
+  async function start({play=false}={}) {
+    refreshSoundPreferences();
+    await show();
+    if(play && visible && !loading && !navigationFailed && !playbackFailed)await playCurrent();
+  }
+  async function continueWith({insertClip=null}={}) {
+    if(!program||disposed)return;
+    if(insertClip){
+      const width=globalThis.innerWidth>0&&globalThis.innerWidth<=767?360:720;
+      const clip=selectClipSource(insertClip,type=>videos[0].canPlayType?.(type)||"",width);
+      program={...program,clips:[...program.clips.slice(0,index+1),clip,...program.clips.slice(index+1)],durationMs:program.durationMs+clip.durationMs};
+      validateProgram(program);
+    }
+    visible=true;panel.hidden=false;
+    await go(index+1,true);
+  }
+  function refreshSoundPreferences(){
+    const saved=preferencesStore.read();
+    if(voiceToggle)voiceToggle.checked=saved.voiceEnabled;
+    narration?.setEnabled(saved.voiceEnabled);
+    if(musicToggle)musicToggle.checked=saved.musicEnabled;
+    background?.restoreEnabled(saved.musicEnabled);
+    if(musicVolume)musicVolume.value=String(Math.round(saved.musicVolume*100));
+    background?.setVolume(saved.musicVolume);
+    if(musicTrack&&musicTrack.value!==saved.musicTrack){musicTrack.value=saved.musicTrack;selectMusic({load:false});}
+  }
+  return { show, hide, dispose, setProgram, start, continueWith };
 }

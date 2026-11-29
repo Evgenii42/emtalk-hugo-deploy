@@ -2,6 +2,7 @@ import {createPracticeMedia} from './bret-media.js';
 import {createPracticeCues} from './bret-cues.js';
 import {createTrialAnalytics} from './trial-analytics.js';
 import {BRET_COPY} from './bret-copy.js';
+import {GUIDANCE} from './bret-guidance.js';
 
 export {preferences as normalizeSiteSettings} from './bret-engine.js';
 
@@ -20,7 +21,9 @@ export function createJourneySupport({audioRoot, feedback, readSession,
   const readState = () => ({prefs: prefs(), session: session(), introState: 'idle'});
   let media, mediaUnavailable = false;
   try {
-    media = createPracticeMedia({audioRoot, readState, feedback: channels,
+    const prefix=environment.document?.documentElement?.dataset?.mountPrefix||'';
+    const voiceSources=Object.fromEntries([['inhale','inhale'],['exhale','exhale'],['delay_first','breath-hold'],['delay_second','breath-hold']].map(([key,cue])=>[key,prefix+GUIDANCE[cue].url]));
+    media = createPracticeMedia({audioRoot, voiceSources, readState, feedback: channels,
       copy: {...BRET_COPY, waiting: 'Spoken guidance is taking longer to start. The breathing timer continues; you can turn spoken guidance off in settings.'},
       silentPreparation() {}, announce() {}, environment});
   } catch {

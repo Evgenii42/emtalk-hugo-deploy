@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "pmr-lower-body",
-  "revision": "PMR-web-142",
+  "revision": "PMR-web-143",
   "language": "en",
   "title": "Lower body relaxation",
   "width": 720,
@@ -14,7 +14,7 @@
   },
   "durationMs": 214000,
   "nominalDurationNote": "Excludes the user-controlled pause.",
-  "narrationStatus": "text_instructions_only",
+  "narrationStatus": "all_actions_timed",
   "clips": [
     {
       "id": "00",
@@ -79,7 +79,63 @@
       ],
       "manualAdvance": false,
       "bakedPhaseHalo": true,
-      "sourceRevision": "H7"
+      "sourceRevision": "H7",
+      "narration": {
+        "language": "en",
+        "durationMs": 12000,
+        "sources": [
+          {
+            "url": "/media/bret/pmr/pmr-voice-00.3fbd140d030a2bb8.opus",
+            "mimeType": "audio/ogg; codecs=opus",
+            "sha256": "3fbd140d030a2bb88b3306fe088cf0d8e3105a2c56626eab16569015679d2442",
+            "bytes": 57688
+          }
+        ],
+        "speechWindows": [
+          {
+            "start": 0,
+            "end": 2.322
+          },
+          {
+            "start": 4,
+            "end": 6.507770833333334
+          },
+          {
+            "start": 8,
+            "end": 10.461333333333332
+          }
+        ],
+        "actionCues": [
+          {
+            "id": "00-0",
+            "text": "Sit comfortably, with your feet supported.",
+            "start": 0,
+            "end": 2.322,
+            "phaseIds": [
+              "prepare-0"
+            ]
+          },
+          {
+            "id": "00-1",
+            "text": "Use a gentle effort. Keep breathing.",
+            "start": 4,
+            "end": 6.507770833333334,
+            "phaseIds": [
+              "settle-1"
+            ]
+          },
+          {
+            "id": "00-2",
+            "text": "Notice tension, then relaxation.",
+            "start": 8,
+            "end": 10.461333333333332,
+            "phaseIds": [
+              "rest-2"
+            ]
+          }
+        ],
+        "repeatPolicy": "follow_video_clock"
+      }
     },
     {
       "id": "10",
@@ -216,7 +272,157 @@
       ],
       "manualAdvance": false,
       "bakedPhaseHalo": true,
-      "sourceRevision": "H7"
+      "sourceRevision": "H7",
+      "narration": {
+        "language": "en",
+        "durationMs": 40000,
+        "sources": [
+          {
+            "url": "/media/bret/pmr/pmr-voice-10.d730f9ec63e3a8d4.opus",
+            "mimeType": "audio/ogg; codecs=opus",
+            "sha256": "d730f9ec63e3a8d442f2945b11d930bb82136f8615e0af5c13fe6b93540cf217",
+            "bytes": 168685
+          }
+        ],
+        "speechWindows": [
+          {
+            "start": 0,
+            "end": 1.8576041666666667
+          },
+          {
+            "start": 4,
+            "end": 5.904041666666666
+          },
+          {
+            "start": 9,
+            "end": 9.975249999999999
+          },
+          {
+            "start": 10.1,
+            "end": 13.211479166666667
+          },
+          {
+            "start": 19.057625,
+            "end": 19.94
+          },
+          {
+            "start": 20,
+            "end": 21.85760416666667
+          },
+          {
+            "start": 23,
+            "end": 24.904041666666668
+          },
+          {
+            "start": 28,
+            "end": 28.97525
+          },
+          {
+            "start": 29.1,
+            "end": 32.21147916666667
+          },
+          {
+            "start": 36,
+            "end": 38.50777083333333
+          }
+        ],
+        "actionCues": [
+          {
+            "id": "10-0",
+            "text": "Gently tighten your abdomen.",
+            "start": 0,
+            "end": 1.8576041666666667,
+            "phaseIds": [
+              "prepare-0",
+              "raise-1"
+            ]
+          },
+          {
+            "id": "10-1",
+            "text": "Hold gently. Keep breathing.",
+            "start": 4,
+            "end": 5.904041666666666,
+            "phaseIds": [
+              "hold-2"
+            ]
+          },
+          {
+            "id": "10-2",
+            "text": "Relax.",
+            "start": 9,
+            "end": 9.975249999999999,
+            "phaseIds": [
+              "release-3"
+            ]
+          },
+          {
+            "id": "10-3",
+            "text": "Let the muscles soften. Notice the difference.",
+            "start": 10.1,
+            "end": 13.211479166666667,
+            "phaseIds": [
+              "rest-4"
+            ]
+          },
+          {
+            "id": "10-4",
+            "text": "Once more.",
+            "start": 19.057625,
+            "end": 19.94,
+            "phaseIds": [
+              "prepare-5"
+            ]
+          },
+          {
+            "id": "10-5",
+            "text": "Gently tighten your abdomen.",
+            "start": 20,
+            "end": 21.85760416666667,
+            "phaseIds": [
+              "prepare-5",
+              "raise-6"
+            ]
+          },
+          {
+            "id": "10-6",
+            "text": "Hold gently. Keep breathing.",
+            "start": 23,
+            "end": 24.904041666666668,
+            "phaseIds": [
+              "hold-7"
+            ]
+          },
+          {
+            "id": "10-7",
+            "text": "Relax.",
+            "start": 28,
+            "end": 28.97525,
+            "phaseIds": [
+              "release-8"
+            ]
+          },
+          {
+            "id": "10-8",
+            "text": "Let the muscles soften. Notice the difference.",
+            "start": 29.1,
+            "end": 32.21147916666667,
+            "phaseIds": [
+              "rest-9"
+            ]
+          },
+          {
+            "id": "10-9",
+            "text": "Rest comfortably before the next step.",
+            "start": 36,
+            "end": 38.50777083333333,
+            "phaseIds": [
+              "rest-9",
+              "transition-10"
+            ]
+          }
+        ],
+        "repeatPolicy": "follow_video_clock"
+      }
     },
     {
       "id": "11",
@@ -353,7 +559,157 @@
       ],
       "manualAdvance": false,
       "bakedPhaseHalo": true,
-      "sourceRevision": "H7"
+      "sourceRevision": "H7",
+      "narration": {
+        "language": "en",
+        "durationMs": 40000,
+        "sources": [
+          {
+            "url": "/media/bret/pmr/pmr-voice-11.e36cffac9a1de75a.opus",
+            "mimeType": "audio/ogg; codecs=opus",
+            "sha256": "e36cffac9a1de75a5b337217eac39bed700f1056dc1f9c8ee851afc1f43d983d",
+            "bytes": 164705
+          }
+        ],
+        "speechWindows": [
+          {
+            "start": 0,
+            "end": 1.3467708333333333
+          },
+          {
+            "start": 4,
+            "end": 5.904041666666666
+          },
+          {
+            "start": 9,
+            "end": 9.975249999999999
+          },
+          {
+            "start": 10.1,
+            "end": 13.211479166666667
+          },
+          {
+            "start": 19.057625,
+            "end": 19.94
+          },
+          {
+            "start": 20,
+            "end": 21.346770833333334
+          },
+          {
+            "start": 23,
+            "end": 24.904041666666668
+          },
+          {
+            "start": 28,
+            "end": 28.97525
+          },
+          {
+            "start": 29.1,
+            "end": 32.21147916666667
+          },
+          {
+            "start": 36,
+            "end": 38.50777083333333
+          }
+        ],
+        "actionCues": [
+          {
+            "id": "11-0",
+            "text": "Lift your heels.",
+            "start": 0,
+            "end": 1.3467708333333333,
+            "phaseIds": [
+              "prepare-0",
+              "raise-1"
+            ]
+          },
+          {
+            "id": "11-1",
+            "text": "Hold gently. Keep breathing.",
+            "start": 4,
+            "end": 5.904041666666666,
+            "phaseIds": [
+              "hold-2"
+            ]
+          },
+          {
+            "id": "11-2",
+            "text": "Relax.",
+            "start": 9,
+            "end": 9.975249999999999,
+            "phaseIds": [
+              "release-3"
+            ]
+          },
+          {
+            "id": "11-3",
+            "text": "Let the muscles soften. Notice the difference.",
+            "start": 10.1,
+            "end": 13.211479166666667,
+            "phaseIds": [
+              "rest-4"
+            ]
+          },
+          {
+            "id": "11-4",
+            "text": "Once more.",
+            "start": 19.057625,
+            "end": 19.94,
+            "phaseIds": [
+              "prepare-5"
+            ]
+          },
+          {
+            "id": "11-5",
+            "text": "Lift your heels.",
+            "start": 20,
+            "end": 21.346770833333334,
+            "phaseIds": [
+              "prepare-5",
+              "raise-6"
+            ]
+          },
+          {
+            "id": "11-6",
+            "text": "Hold gently. Keep breathing.",
+            "start": 23,
+            "end": 24.904041666666668,
+            "phaseIds": [
+              "hold-7"
+            ]
+          },
+          {
+            "id": "11-7",
+            "text": "Relax.",
+            "start": 28,
+            "end": 28.97525,
+            "phaseIds": [
+              "release-8"
+            ]
+          },
+          {
+            "id": "11-8",
+            "text": "Let the muscles soften. Notice the difference.",
+            "start": 29.1,
+            "end": 32.21147916666667,
+            "phaseIds": [
+              "rest-9"
+            ]
+          },
+          {
+            "id": "11-9",
+            "text": "Rest comfortably before the next step.",
+            "start": 36,
+            "end": 38.50777083333333,
+            "phaseIds": [
+              "rest-9",
+              "transition-10"
+            ]
+          }
+        ],
+        "repeatPolicy": "follow_video_clock"
+      }
     },
     {
       "id": "12",
@@ -490,7 +846,157 @@
       ],
       "manualAdvance": false,
       "bakedPhaseHalo": true,
-      "sourceRevision": "H7"
+      "sourceRevision": "H7",
+      "narration": {
+        "language": "en",
+        "durationMs": 40000,
+        "sources": [
+          {
+            "url": "/media/bret/pmr/pmr-voice-12.f97cccd9e06b7157.opus",
+            "mimeType": "audio/ogg; codecs=opus",
+            "sha256": "f97cccd9e06b7157774b7836b2949828afb400ea744646e9197bde2cc5fa7d98",
+            "bytes": 162956
+          }
+        ],
+        "speechWindows": [
+          {
+            "start": 0,
+            "end": 1.1145625
+          },
+          {
+            "start": 4,
+            "end": 5.904041666666666
+          },
+          {
+            "start": 9,
+            "end": 9.975249999999999
+          },
+          {
+            "start": 10.1,
+            "end": 13.211479166666667
+          },
+          {
+            "start": 19.057625,
+            "end": 19.94
+          },
+          {
+            "start": 20,
+            "end": 21.114562499999998
+          },
+          {
+            "start": 23,
+            "end": 24.904041666666668
+          },
+          {
+            "start": 28,
+            "end": 28.97525
+          },
+          {
+            "start": 29.1,
+            "end": 32.21147916666667
+          },
+          {
+            "start": 36,
+            "end": 38.50777083333333
+          }
+        ],
+        "actionCues": [
+          {
+            "id": "12-0",
+            "text": "Lift your toes.",
+            "start": 0,
+            "end": 1.1145625,
+            "phaseIds": [
+              "prepare-0",
+              "raise-1"
+            ]
+          },
+          {
+            "id": "12-1",
+            "text": "Hold gently. Keep breathing.",
+            "start": 4,
+            "end": 5.904041666666666,
+            "phaseIds": [
+              "hold-2"
+            ]
+          },
+          {
+            "id": "12-2",
+            "text": "Relax.",
+            "start": 9,
+            "end": 9.975249999999999,
+            "phaseIds": [
+              "release-3"
+            ]
+          },
+          {
+            "id": "12-3",
+            "text": "Let the muscles soften. Notice the difference.",
+            "start": 10.1,
+            "end": 13.211479166666667,
+            "phaseIds": [
+              "rest-4"
+            ]
+          },
+          {
+            "id": "12-4",
+            "text": "Once more.",
+            "start": 19.057625,
+            "end": 19.94,
+            "phaseIds": [
+              "prepare-5"
+            ]
+          },
+          {
+            "id": "12-5",
+            "text": "Lift your toes.",
+            "start": 20,
+            "end": 21.114562499999998,
+            "phaseIds": [
+              "prepare-5",
+              "raise-6"
+            ]
+          },
+          {
+            "id": "12-6",
+            "text": "Hold gently. Keep breathing.",
+            "start": 23,
+            "end": 24.904041666666668,
+            "phaseIds": [
+              "hold-7"
+            ]
+          },
+          {
+            "id": "12-7",
+            "text": "Relax.",
+            "start": 28,
+            "end": 28.97525,
+            "phaseIds": [
+              "release-8"
+            ]
+          },
+          {
+            "id": "12-8",
+            "text": "Let the muscles soften. Notice the difference.",
+            "start": 29.1,
+            "end": 32.21147916666667,
+            "phaseIds": [
+              "rest-9"
+            ]
+          },
+          {
+            "id": "12-9",
+            "text": "Rest comfortably before the next step.",
+            "start": 36,
+            "end": 38.50777083333333,
+            "phaseIds": [
+              "rest-9",
+              "transition-10"
+            ]
+          }
+        ],
+        "repeatPolicy": "follow_video_clock"
+      }
     },
     {
       "id": "13",
@@ -627,7 +1133,157 @@
       ],
       "manualAdvance": false,
       "bakedPhaseHalo": true,
-      "sourceRevision": "H7"
+      "sourceRevision": "H7",
+      "narration": {
+        "language": "en",
+        "durationMs": 40000,
+        "sources": [
+          {
+            "url": "/media/bret/pmr/pmr-voice-13.5f1e089ed2c11083.opus",
+            "mimeType": "audio/ogg; codecs=opus",
+            "sha256": "5f1e089ed2c110838da59836cbbafb0f8bf8194c87818f446441ee995d63302d",
+            "bytes": 172802
+          }
+        ],
+        "speechWindows": [
+          {
+            "start": 0,
+            "end": 2.7399583333333335
+          },
+          {
+            "start": 4,
+            "end": 5.904041666666666
+          },
+          {
+            "start": 9,
+            "end": 9.975249999999999
+          },
+          {
+            "start": 10.1,
+            "end": 13.211479166666667
+          },
+          {
+            "start": 19.057625,
+            "end": 19.94
+          },
+          {
+            "start": 20,
+            "end": 22.739958333333334
+          },
+          {
+            "start": 23,
+            "end": 24.904041666666668
+          },
+          {
+            "start": 28,
+            "end": 28.97525
+          },
+          {
+            "start": 29.1,
+            "end": 32.21147916666667
+          },
+          {
+            "start": 36,
+            "end": 38.50777083333333
+          }
+        ],
+        "actionCues": [
+          {
+            "id": "13-0",
+            "text": "Press your feet down and tighten your thighs.",
+            "start": 0,
+            "end": 2.7399583333333335,
+            "phaseIds": [
+              "prepare-0",
+              "raise-1"
+            ]
+          },
+          {
+            "id": "13-1",
+            "text": "Hold gently. Keep breathing.",
+            "start": 4,
+            "end": 5.904041666666666,
+            "phaseIds": [
+              "hold-2"
+            ]
+          },
+          {
+            "id": "13-2",
+            "text": "Relax.",
+            "start": 9,
+            "end": 9.975249999999999,
+            "phaseIds": [
+              "release-3"
+            ]
+          },
+          {
+            "id": "13-3",
+            "text": "Let the muscles soften. Notice the difference.",
+            "start": 10.1,
+            "end": 13.211479166666667,
+            "phaseIds": [
+              "rest-4"
+            ]
+          },
+          {
+            "id": "13-4",
+            "text": "Once more.",
+            "start": 19.057625,
+            "end": 19.94,
+            "phaseIds": [
+              "prepare-5"
+            ]
+          },
+          {
+            "id": "13-5",
+            "text": "Press your feet down and tighten your thighs.",
+            "start": 20,
+            "end": 22.739958333333334,
+            "phaseIds": [
+              "prepare-5",
+              "raise-6"
+            ]
+          },
+          {
+            "id": "13-6",
+            "text": "Hold gently. Keep breathing.",
+            "start": 23,
+            "end": 24.904041666666668,
+            "phaseIds": [
+              "hold-7"
+            ]
+          },
+          {
+            "id": "13-7",
+            "text": "Relax.",
+            "start": 28,
+            "end": 28.97525,
+            "phaseIds": [
+              "release-8"
+            ]
+          },
+          {
+            "id": "13-8",
+            "text": "Let the muscles soften. Notice the difference.",
+            "start": 29.1,
+            "end": 32.21147916666667,
+            "phaseIds": [
+              "rest-9"
+            ]
+          },
+          {
+            "id": "13-9",
+            "text": "Rest comfortably before the next step.",
+            "start": 36,
+            "end": 38.50777083333333,
+            "phaseIds": [
+              "rest-9",
+              "transition-10"
+            ]
+          }
+        ],
+        "repeatPolicy": "follow_video_clock"
+      }
     },
     {
       "id": "14",
@@ -692,7 +1348,63 @@
       ],
       "manualAdvance": false,
       "bakedPhaseHalo": true,
-      "sourceRevision": "H7"
+      "sourceRevision": "H7",
+      "narration": {
+        "language": "en",
+        "durationMs": 20000,
+        "sources": [
+          {
+            "url": "/media/bret/pmr/pmr-voice-14.7b436ce2f2e56cbd.opus",
+            "mimeType": "audio/ogg; codecs=opus",
+            "sha256": "7b436ce2f2e56cbd7ac14e4603316c8286bea04c618aa63fa3ea1107f31763a7",
+            "bytes": 78001
+          }
+        ],
+        "speechWindows": [
+          {
+            "start": 0,
+            "end": 2.2755625
+          },
+          {
+            "start": 4,
+            "end": 6.368437500000001
+          },
+          {
+            "start": 12,
+            "end": 14.3684375
+          }
+        ],
+        "actionCues": [
+          {
+            "id": "14-0",
+            "text": "Let your face and shoulders soften.",
+            "start": 0,
+            "end": 2.2755625,
+            "phaseIds": [
+              "release-0"
+            ]
+          },
+          {
+            "id": "14-1",
+            "text": "Let your arms, back and legs rest.",
+            "start": 4,
+            "end": 6.368437500000001,
+            "phaseIds": [
+              "full-relaxation-1"
+            ]
+          },
+          {
+            "id": "14-2",
+            "text": "Breathe naturally. Take your time.",
+            "start": 12,
+            "end": 14.3684375,
+            "phaseIds": [
+              "rest-2"
+            ]
+          }
+        ],
+        "repeatPolicy": "follow_video_clock"
+      }
     },
     {
       "id": "15",
@@ -775,7 +1487,89 @@
       ],
       "manualAdvance": false,
       "bakedPhaseHalo": true,
-      "sourceRevision": "H7"
+      "sourceRevision": "H7",
+      "narration": {
+        "language": "en",
+        "durationMs": 12000,
+        "sources": [
+          {
+            "url": "/media/bret/pmr/pmr-voice-15.57fc59a954dc2098.opus",
+            "mimeType": "audio/ogg; codecs=opus",
+            "sha256": "57fc59a954dc209888001d80410f597485c88426c2bd36f4f2b88f8da89325c0",
+            "bytes": 54291
+          }
+        ],
+        "speechWindows": [
+          {
+            "start": 0,
+            "end": 1.7182916666666668
+          },
+          {
+            "start": 3,
+            "end": 4.5789583333333335
+          },
+          {
+            "start": 6,
+            "end": 7.068125
+          },
+          {
+            "start": 8,
+            "end": 9.161
+          },
+          {
+            "start": 10,
+            "end": 11.068125
+          }
+        ],
+        "actionCues": [
+          {
+            "id": "15-0",
+            "text": "Gently move your fingers.",
+            "start": 0,
+            "end": 1.7182916666666668,
+            "phaseIds": [
+              "move-hands-0"
+            ]
+          },
+          {
+            "id": "15-1",
+            "text": "Gently move your feet.",
+            "start": 3,
+            "end": 4.5789583333333335,
+            "phaseIds": [
+              "move-feet-1"
+            ]
+          },
+          {
+            "id": "15-2",
+            "text": "Sit upright.",
+            "start": 6,
+            "end": 7.068125,
+            "phaseIds": [
+              "upright-2"
+            ]
+          },
+          {
+            "id": "15-3",
+            "text": "Open your eyes.",
+            "start": 8,
+            "end": 9.161,
+            "phaseIds": [
+              "open-eyes-3"
+            ]
+          },
+          {
+            "id": "15-4",
+            "text": "Stay seated.",
+            "start": 10,
+            "end": 11.068125,
+            "phaseIds": [
+              "rest-4"
+            ]
+          }
+        ],
+        "repeatPolicy": "follow_video_clock"
+      }
     },
     {
       "id": "18",
@@ -840,10 +1634,66 @@
       ],
       "manualAdvance": false,
       "bakedPhaseHalo": true,
-      "sourceRevision": "H7"
+      "sourceRevision": "H7",
+      "narration": {
+        "language": "en",
+        "durationMs": 10000,
+        "sources": [
+          {
+            "url": "/media/bret/pmr/pmr-voice-18.467e55bce42ad1d6.opus",
+            "mimeType": "audio/ogg; codecs=opus",
+            "sha256": "467e55bce42ad1d62711d4023c16ea7248c7e75074f00cfbe2be156e66905c6f",
+            "bytes": 43548
+          }
+        ],
+        "speechWindows": [
+          {
+            "start": 0,
+            "end": 1.7182916666666668
+          },
+          {
+            "start": 3,
+            "end": 4.811166666666667
+          },
+          {
+            "start": 7,
+            "end": 8.393208333333334
+          }
+        ],
+        "actionCues": [
+          {
+            "id": "18-0",
+            "text": "Your practice is complete.",
+            "start": 0,
+            "end": 1.7182916666666668,
+            "phaseIds": [
+              "rest-0"
+            ]
+          },
+          {
+            "id": "18-1",
+            "text": "Take an easy breath out.",
+            "start": 3,
+            "end": 4.811166666666667,
+            "phaseIds": [
+              "exhale-1"
+            ]
+          },
+          {
+            "id": "18-2",
+            "text": "Notice how you feel.",
+            "start": 7,
+            "end": 8.393208333333334,
+            "phaseIds": [
+              "rest-2"
+            ]
+          }
+        ],
+        "repeatPolicy": "follow_video_clock"
+      }
     }
   ],
-  "version": "9820e06ee96ec6fa",
+  "version": "d96584b8be3961b5",
   "deliveryFormats": {
     "video": [
       "video/webm; codecs=vp9"

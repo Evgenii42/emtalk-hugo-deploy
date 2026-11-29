@@ -4,7 +4,7 @@
       data-pmr-header-back
       class="pmr-icon-button"
       type="button"
-      aria-label="Back to breathing"
+      aria-label="Back to exercise selection"
     >
       <img src='{{ "bret/physical/icons/back.svg" | relURL }}' alt="" />
     </button>
@@ -17,7 +17,7 @@
         {{ $music := readFile "static/content/bret/physical/pmr-music.json" | transform.Unmarshal }}
         {{ $bed := index $music.assets 0 }}
         <label><input type="checkbox" data-pmr-voice checked /> Voice instructions</label>
-        <p>Voice instructions are currently available for the forehead exercise.</p>
+        <p>English voice instructions follow every action, including both muscle cycles.</p>
         <audio data-pmr-voice-audio preload="none"></audio>
         <p data-pmr-voice-status role="status" hidden></p>
         <label><input type="checkbox" data-pmr-music /> Background music</label>
@@ -73,6 +73,7 @@
     </details>
   </header>
   <p class="pmr-status" data-pmr-status role="status">Loading practice...</p>
+  <div class="pmr-voice-recovery" data-pmr-voice-recovery hidden><button type="button" data-pmr-voice-retry>Retry voice instructions</button><button type="button" data-pmr-text-continue>Continue with text</button></div>
   <div class="pmr-stage" data-pmr-stage>
     <video
       data-pmr-video

@@ -1,0 +1,37 @@
+{{- $p := hugo.Data.render.mountPrefix -}}
+<section class="physical-flow" data-physical-flow hidden aria-labelledby="physical-flow-title">
+  <header class="pmr-heading"><button type="button" class="pmr-icon-button" data-physical-back aria-label="Back to Physical"><img src="{{ $p }}/bret/physical/icons/back.svg" width="24" height="24" alt=""></button><h1 id="physical-flow-title" tabindex="-1" data-physical-title>Session steps</h1><span></span></header>
+  <p class="physical-notice" data-physical-notice role="status"></p>
+  <button type="button" data-physical-retry hidden>Retry practice</button>
+  <div data-physical-view="settings" hidden>
+    <div class="physical-sheet"><h2>Physical settings</h2><p>Choose one practice for your Physical card.</p>
+      <fieldset class="physical-methods"><legend>Practice</legend><label><input type="radio" name="physical-method" value="pmr" checked> <span><strong>Progressive muscle release</strong><small>Gentle tension and release, one area at a time.</small></span></label><label class="physical-coming"><input type="radio" name="physical-method" value="shake-off" disabled aria-describedby="shake-off-status"> <span><strong>Shake Off</strong><small id="shake-off-status">Coming soon. This practice is being prepared.</small></span></label></fieldset>
+      <button type="button" class="games-primary" data-physical-action="settings-done">Done</button>
+      {{ partial "bret-physical-sound.html" . }}
+    </div>
+  </div>
+  <div data-physical-view="selection" hidden>
+    <header class="physical-intro"><h2>Progressive muscle release</h2><p>A guided cycle of gentle tension and release, one body area at a time.</p></header>
+    <div class="physical-preview-card"><img data-physical-poster alt="Our illustrated guide seated for the practice" width="360" height="358" decoding="async"><span class="physical-duration" data-physical-duration></span></div>
+    <div class="physical-start"><p data-physical-selection-summary aria-live="polite"></p><button type="button" class="games-primary" data-physical-action="prepare" disabled>Start practice</button><p>Choose the areas you would like to practice. Each muscle exercise includes two cycles.</p></div>
+    <div class="physical-selection-actions"><button type="button" data-physical-action="all">Full practice</button><button type="button" data-physical-action="preset-face-neck">Face and neck</button><button type="button" data-physical-action="preset-upper-body">Upper body</button><button type="button" data-physical-action="preset-lower-body">Abdomen and legs</button><button type="button" data-physical-action="clear">Clear selection</button></div>
+    <div data-physical-groups></div>
+    <label class="physical-rest-option"><input type="checkbox" data-physical-manual-rest> Add a self-paced rest before finishing</label>
+    <p class="physical-note">The shown duration excludes your pauses and self-paced rest.</p>
+    <p class="physical-note">Preview any exercise with its Play button. Previewing does not change your selection.</p>
+  </div>
+  <div data-physical-view="preparation" hidden>
+    <div class="physical-sheet"><span class="physical-grab" aria-hidden="true"></span><h2>Before you start</h2><p>A few seconds to set up can make the practice more comfortable.</p><ul class="physical-preparation"><li>Sit in a steady chair with armrests. Keep your feet supported and your back comfortable.</li><li>Use a clear but gentle effort, never pain or cramp.</li><li>Keep breathing. You can always let go sooner.</li><li>Skip any area with an injury or discomfort.</li></ul><p class="physical-safety">Stop if you feel pain, cramping, dizziness or shortness of breath. If an injury or health condition makes an action uncomfortable, leave it out.</p><p data-physical-prepared-summary></p><button type="button" class="games-primary" data-physical-action="start">I'm ready</button><button type="button" data-physical-action="selection">Not now</button></div>
+  </div>
+  <div data-physical-view="extras" hidden>
+    <img class="physical-settle" data-physical-settle alt="The guide resting in her chair" width="360" height="358" decoding="async">
+    <div class="physical-sheet"><span class="pmr-chip">Optional</span><h2>Add three calm breaths?</h2><p>You can finish here or try three gentle breathing cycles. Breathe at your own pace if needed.</p><button type="button" class="games-primary" data-physical-action="add-breaths">Add calm breaths <span data-physical-breath-duration></span></button><button type="button" data-physical-action="finish">Finish session</button></div>
+  </div>
+  <div data-physical-view="completion" hidden>
+    <img class="physical-settle" data-physical-finish-poster alt="The guide resting after the practice" width="360" height="358" decoding="async">
+    <div class="physical-sheet"><h2 data-physical-result-title>Session complete</h2><p>Notice how you feel. Stay seated for as long as you need.</p><p data-physical-result-copy></p><button type="button" class="games-primary" data-physical-action="repeat">Repeat this selection</button><button type="button" data-physical-action="selection">Change exercises</button><button type="button" data-physical-action="overview">Back to Physical</button></div>
+  </div>
+  <div data-physical-view="exit" hidden>
+    <div class="physical-sheet physical-exit"><h2>End this session?</h2><p>Let your muscles relax first. You can finish for now or return to your paused practice.</p><button type="button" class="games-primary" data-physical-action="stop">Finish for now</button><button type="button" data-physical-action="continue">Go back</button></div>
+  </div>
+</section>

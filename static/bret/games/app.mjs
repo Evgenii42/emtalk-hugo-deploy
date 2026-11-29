@@ -5,6 +5,8 @@ import { mountGame } from "./play.mjs";
 import { accrueTime, settleGoal } from "./session.mjs";
 import { setupDirections } from "./directions.mjs";
 import { setupPhysical } from "./physical.mjs";
+import { setupPhysicalFlow } from "./physical-flow.mjs";
+import { setupGameInstructions } from "./spoken-instructions.mjs";
 import { setupMeditation } from "./meditation.mjs";
 import { createProgressStore } from "./persistence.mjs";
 import { createViewHistory } from "./navigation.mjs";
@@ -70,6 +72,8 @@ let selected = null,
   directions = null,
   meditation = null,
   physical = null,
+  physicalFlow = null,
+  gameGuidance = null,
   progressText = "";
 let frameId = 0;
 let checkpointRequest = null;
@@ -121,6 +125,8 @@ function cleanupGamesInitialization() {
   } finally {
     try {
       physical?.dispose();
+      physicalFlow?.dispose();
+      gameGuidance?.dispose();
       if (typeof meditation?.dispose === "function") meditation.dispose();
       else meditation?.hide();
     } finally {
@@ -478,6 +484,7 @@ function renderGameHome() {
   totals();
 }
 function hideViews() {
+  gameGuidance?.cancel();
   meditation?.hide();
   physical?.hide();
   $$("[data-game-home],[data-catalog],[data-player],[data-garden]").forEach(
@@ -554,7 +561,9 @@ function openSetup(id, { focus = true } = {}) {
   selected = game;
   hideViews();
   $("[data-player]").hidden = false;
+  $("[data-player]").dataset.gameId = id;
   $("[data-setup]").hidden = false;
+  $(".games-instruction-options").hidden = false;
   $("[data-session]").hidden = true;
   $("[data-result]").hidden = true;
   $("[data-player-title]").textContent = selected.name;
@@ -603,9 +612,14 @@ function start(options, { replaceSaved = false } = {}) {
     notice("Your paused scene is still kept. Review the replacement note before starting a fresh scene.");
     return;
   }
+  if(!options.snapshot&&!options.guidanceHeard&&gameGuidance){
+    gameGuidance.play(game.id,()=>{if(selected===game&&!$("[data-player]").hidden)start({...options,guidanceHeard:true},{replaceSaved});});
+    return;
+  }
   notice("");
   destroy();
   if (selected !== game) return;
+  if(gameGuidance){gameGuidance.cancel();root.querySelector(".games-instruction-options").hidden=true;}
   // Copy the documented resume envelope explicitly. Lifecycle-only fields such
   // as settled belong to this newly mounted session, not its incoming options.
   run = {
@@ -963,6 +977,13 @@ $("[data-bret-menu-toggle]").addEventListener("click", () => {
   totals();
 });
 function renderView(view, { initial = false } = {}) {
+  if (view === "meditation-library") {directions.show("meditation",{notify:false});$("[data-direction]").hidden=true;meditation.show({focus:!initial});return;}
+  if (view.startsWith("physical-")) {
+    directions.show("physical",{notify:false});
+    if(view==="physical-player")physicalFlow.restorePlayer();
+    else physicalFlow.show(view.slice(9),{record:false,focus:!initial});
+    return;
+  }
   if (GAMES.some((game) => game.id === view)) openSetup(view, { focus: !initial });
   else if (view === "game-settings") gameSettings({ focus: !initial });
   else if (view === "garden") garden({ focus: !initial });
@@ -972,7 +993,7 @@ function renderView(view, { initial = false } = {}) {
 const viewHistory = createViewHistory({
   history,
   location,
-  views: ["breath", "physical", "meditation", "games", "game-settings", "garden", ...GAMES.map((game) => game.id)],
+  views: ["breath", "physical", "meditation", "games", "game-settings", "garden", "meditation-library", ...["settings","selection","preparation","player","extras","completion","exit"].map(v=>"physical-"+v), ...GAMES.map((game) => game.id)],
   onNavigate: renderView,
 });
 function recordView(view) {
@@ -1006,16 +1027,19 @@ function leaveGames() {
   return true;
 }
 meditation = setupMeditation(root);
-physical = setupPhysical(root);
+physical = setupPhysical(root,{onBack:()=>physicalFlow.back(),onComplete:result=>physicalFlow.complete(result),onBeforeNext:clip=>physicalFlow.beforeNext(clip)});
+physicalFlow = setupPhysicalFlow(root,{player:physical,onView:recordView,onOverview:()=>directions.show("physical")});
+gameGuidance = setupGameInstructions(root);
 directions = setupDirections(root, {
   onMeditation: options => meditation.show(options),
-  onPhysical: options => physical.show(options),
-  onDirectionChange: () => { meditation.hide(); physical.hide(); },
+  onPhysical: options => physicalFlow.show(options.screen),
+  onDirectionChange: () => { gameGuidance?.cancel(); meditation.hide(); physical.hide(); physicalFlow.hide(); },
   onGames: library,
   onView: recordView,
   onLeave: leaveGames,
   onGarden: garden,
 });
+$("[data-med-overview]")?.addEventListener("click",()=>directions.show("meditation"),{signal:lifecycleAbort.signal});
 const initializingProgress = beginProgress();
 function closeProgress() {
   progressGeneration++;

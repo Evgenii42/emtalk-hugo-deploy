@@ -32,6 +32,7 @@ PUBLIC_MEDITATION_JSON = {
     'content/bret/physical/pmr-breathing.json',
     'content/bret/physical/pmr-sets.json',
     'content/bret/physical/pmr-music.json',
+    'content/bret/physical/guidance.json',
 }
 ALLOWED_EXT = {'.html', '.txt', '.xml', '.css', '.js', '.json', '.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg', '.ico', '.ttf', '.woff', '.woff2', '.opus', '.mp3', '.ogg', '.wav', '.mp4', '.webm', '.avif', '.pdf'}
 

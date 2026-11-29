@@ -6,7 +6,7 @@ export function createBackgroundTrack({audio,document:doc=globalThis.document,on
   function audible(){return !disposed&&enabled&&video&&!video.paused&&!video.ended&&!video.seeking&&!video.error&&!waiting&&!doc?.hidden;}
   function stop(){serial++;pending=false;audio.pause();}
   function level(){
-    const target=enabled ? volume*(isSpeaking() ? .75 : 1) : 0;
+    const target=enabled ? volume*(isSpeaking() ? .5 : 1) : 0;
     if(gain&&context){gain.gain.setTargetAtTime(target,context.currentTime,.12);}
     else audio.volume=target;
   }

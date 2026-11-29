@@ -1,5 +1,5 @@
-// Public manifests keep canonical HTTP URLs. This adapter fully downloads each
-// small clip before exposing its owned Blob URL, independent of CDN Range.
+// Start native WebM progressively. Seeking/retry can own a bounded full Blob
+// when a CDN ignores Range. Public manifests always retain canonical URLs.
 const MAX_CLIP_BYTES = 25 * 1024 * 1024;
 const DOWNLOAD_TIMEOUT_MS = 30000;
 const abortError = () =>
@@ -13,6 +13,7 @@ export function createPhysicalMediaLoader({
   revokeObjectURL = (url) => URL.revokeObjectURL(url),
   maxBytes = MAX_CLIP_BYTES,
   timeoutMs = DOWNLOAD_TIMEOUT_MS,
+  progressive = false,
   timers = {
     setTimeout: (fn, ms) => globalThis.setTimeout(fn, ms),
     clearTimeout: (id) => globalThis.clearTimeout(id),
@@ -104,9 +105,13 @@ export function createPhysicalMediaLoader({
     if (!size) throw Error("Physical video is empty");
     return new Blob(chunks, { type: expectedType });
   }
-  function load(url) {
+  function load(url, {seekable = false} = {}) {
     if (disposed || !wanted.has(url)) return Promise.reject(abortError());
     if (entries.has(url)) return entries.get(url).promise;
+    // First frames can be decoded directly while the response is still arriving.
+    // This CDN can return 200 for Range and expose seekable[0,0]. Fetch a bounded
+    // whole-file Blob only when the visitor seeks or requests error recovery.
+    if (progressive && url.endsWith(".webm") && !seekable) return Promise.resolve(url);
     const entry = {
       abort: new AbortController(),
       resourceURL: null,
@@ -180,5 +185,5 @@ export function createPhysicalMediaLoader({
     retryURLs.clear();
     for (const [url, entry] of entries) evict(url, entry);
   }
-  return { retain, load, dispose };
+  return { retain, load, dispose, needsSeekable:url=>Boolean(progressive && url?.endsWith(".webm") && !entries.get(url)?.resourceURL) };
 }

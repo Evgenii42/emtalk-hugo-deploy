@@ -179,7 +179,7 @@ export function setupDirections(
   function render(name) {
     // Physical and meditation have dedicated players in show(); this carousel
     // only owns the breathing entry and its Journey/settings links.
-    if (name !== "breath") throw Error("Only breathing uses the direction carousel");
+    if (!DIRECTIONS[name]) throw Error("Unknown practice direction");
     // Replaced cards must not be retained by the page-lifetime abort signal.
     cardAbort.abort();
     cardAbort = new AbortController();
@@ -202,12 +202,20 @@ export function setupDirections(
     alignTrack();
     play.hidden = false;
     settings.hidden = false;
-    const url = prefix + "/bret/journey/?mode=breathing&cycles=15";
+    const url = prefix + (name === "breath" ? "/bret/journey/?mode=breathing&cycles=15" : name === "physical" ? "/bret/app#physical-selection" : "/bret/app#meditation-library");
     play.href = url;
-    play.setAttribute("aria-label", d.playLabel);
-    settings.href = url + "#settings";
-    settings.setAttribute("aria-label", d.settingsLabel);
+    play.setAttribute("aria-label", d.playLabel || (name === "physical" ? "Choose muscle relaxation exercises" : "Explore meditations"));
+    settings.href = name === "breath" ? url + "#settings" : prefix + (name === "physical" ? "/bret/app#physical-settings" : "/bret/app#meditation-library");
+    settings.setAttribute("aria-label", d.settingsLabel || (name === "physical" ? "Physical settings: choose a practice" : "Choose a meditation"));
   }
+  function openPractice(event, settingsRequested = false) {
+    if (current === "breath") return;
+    event.preventDefault();panel.hidden=true;
+    if (current === "physical") onPhysical({screen:settingsRequested?"settings":"selection"});
+    else if (current === "meditation") {onView("meditation-library");onMeditation({focus:true});}
+  }
+  on(play,"click",event=>openPractice(event));
+  on(settings,"click",event=>openPractice(event,true));
   function show(name, { notify = true } = {}) {
     if (disposed) return;
     if (name !== "games" && !DIRECTIONS[name]) name = "breath";
@@ -232,10 +240,8 @@ export function setupDirections(
     $$("[data-game-home],[data-catalog],[data-player],[data-garden]").forEach(
       (n) => (n.hidden = true),
     );
-    panel.hidden = name === "meditation" || name === "physical";
-    if (name === "meditation") onMeditation({ focus: notify });
-    else if (name === "physical") onPhysical({ focus: notify });
-    else render(name);
+    panel.hidden = false;
+    render(name);
     if (notify) {
       onView(name);
       $("[data-direction-announcement]").textContent =

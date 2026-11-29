@@ -2,7 +2,7 @@ import { Narrator } from "./bret-audio.js";
 
 // One owner per media concern. The controller supplies current product state;
 // asynchronous media attempts cannot mutate Session or certify trial outcomes.
-export function createPracticeMedia({audioRoot, readState, feedback, copy,
+export function createPracticeMedia({audioRoot, voiceSources=null, readState, feedback, copy,
   silentPreparation, announce, environment = globalThis}) {
   const music = new environment.Audio(), voice = new environment.Audio(),
     click = new environment.Audio(audioRoot + "metronom_click.wav");
@@ -74,7 +74,8 @@ export function createPracticeMedia({audioRoot, readState, feedback, copy,
     const sound = prefs.sound === "pattern"
       ? prefs.mode === "breathing" ? "sound_" + prefs.preset : "sound_4444"
       : prefs.sound;
-    const src = new URL(audioRoot + sound + ".mp3", environment.location.href).href;
+    const extension=music.canPlayType?.('audio/ogg; codecs=opus') ? '.opus' : '.mp3';
+    const src = new URL(audioRoot + sound + extension, environment.location.href).href;
     if (music.src !== src) { music.src = src; music.load(); }
     try {
       const playing = music.play();
@@ -89,7 +90,7 @@ export function createPracticeMedia({audioRoot, readState, feedback, copy,
     narrationUnavailable = false;
     const {prefs} = readState();
     if (!prefs.voice || prefs.mute) { silentPreparation(); onEnd(); return; }
-    narrator.start(audioRoot + file + ".mp3", failed => {
+    narrator.start(voiceSources?.[file] || audioRoot + file + ".mp3", failed => {
       if (failed) silentPreparation();
       const {session, introState} = readState();
       if (session?.state === "running" || introState === "playing") onEnd();

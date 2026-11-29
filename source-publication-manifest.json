@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "canonicalSourceCommit": "e9332a973f014a87e5a5d7608914e51c4ec72f78",
-  "stageParentCommit": "f684ddf0d1663744175aca7537ed22da864d6f71",
-  "frozenReceiptSha256": "584dfd17b9defce3c7fd0af918151e75861d95c9b8a1a4a57863b0a8b10f04c7",
+  "canonicalSourceCommit": "eb6eebbfc1a87aa71c6d1e6671ce26fef30358d2",
+  "stageParentCommit": "1e66071b286678892d07d48fde536e47db45d0b0",
+  "frozenReceiptSha256": "2a436b8a6350cb20237ee10631dece51a086851b21828a27c3376b0e10aacc8c",
   "productionBaseURL": "https://www.emtalk.org/",
-  "sourceInputSnapshotSha256": "6704a47e098953df17fd45c264c3693ae8bccac5491ec1d5bceafa5862d83c58",
-  "outputSnapshotSha256": "7cf9f2272c7be396a28a4ee8ad87c8a070e49f05abc8d688a9cc7bca99d62eac",
+  "sourceInputSnapshotSha256": "211376d8558c1e4f654f51290c308a7d0e443a460d8fb74789b114eb3bb3dac4",
+  "outputSnapshotSha256": "e65324dacd1f9da9a80a9461eb2b359fb117ee2d070f02120589b3e2facba63d",
   "sourceFiles": [
     {
       "path": ".hugo-version",
@@ -398,14 +398,19 @@
       "sha256": "2dab46471f6e0530cef21fc465f70b8b03c956ad86b6d698754d4bbdbdb88051"
     },
     {
+      "path": "assets/js/bret-guidance.js",
+      "bytes": 3475,
+      "sha256": "0fa93ea4d4a7c2879b9c4c4a69a9226ce4c111a812c11e0463a09a0e85599270"
+    },
+    {
       "path": "assets/js/bret-journey-support.js",
-      "bytes": 8034,
-      "sha256": "55f1a15d296c8ce7c47455a74d9a6dadf637bfd90b31b069488037d1195c6360"
+      "bytes": 8371,
+      "sha256": "ffadb8336887945bf0427e39e037a780d7e6db98b10a0d8647782bcad4cfefa3"
     },
     {
       "path": "assets/js/bret-media.js",
-      "bytes": 5526,
-      "sha256": "cf6f859520507226d34cb98423573a4ca768ee5e2966db07a39022610da39b38"
+      "bytes": 5537,
+      "sha256": "854a19b150abaa4a64293b249917890111064eeba91ab2704b5878618483aa87"
     },
     {
       "path": "assets/js/bret-practice.js",
@@ -894,8 +899,8 @@
     },
     {
       "path": "content/news/bret-physical-exercises.md",
-      "bytes": 1577,
-      "sha256": "0660cb7f904581fd047e2473fb6bcd4a354dc2e4c2ad802748eb54a28272f664"
+      "bytes": 1877,
+      "sha256": "201a32a99458643ae5a57e0bb5ae038498f3e9faa6bb65170c6254fadeba1d3a"
     },
     {
       "path": "content/news/decision-matrix-browser.md",
@@ -1079,8 +1084,8 @@
     },
     {
       "path": "data/render.json",
-      "bytes": 5811234,
-      "sha256": "b7d0a616e083c46d3896267e934019ce874d0b1d668a7f528b9d4c58325d4d5c"
+      "bytes": 5811551,
+      "sha256": "db02c8ee088a455ad7355a83af96c6bb23764021639c9d4bfdec2290770464d1"
     },
     {
       "path": "data/route-map.json",
@@ -1089,8 +1094,8 @@
     },
     {
       "path": "data/seo.json",
-      "bytes": 23839,
-      "sha256": "fe17f1c9ebc6f03ae809fd9e395989d2c6b5166ac3bfc1b8e0cbb7300721c45e"
+      "bytes": 23849,
+      "sha256": "f774aa1fd0e72bde8b4980f1f0fe118f7f068d7d11da3e01815eec72169b2ea2"
     },
     {
       "path": "data/source-content-schema.json",
@@ -1629,8 +1634,8 @@
     },
     {
       "path": "layouts/partials/bret-games.html",
-      "bytes": 9838,
-      "sha256": "79cadec934a09936c804b7999fc244180cfa262ced5f90ca715a52d5c0665899"
+      "bytes": 10515,
+      "sha256": "6cbad5826b94b57949670ccb283cac35abdc974bbb8c9e44d8205a765c865ed4"
     },
     {
       "path": "layouts/partials/bret-landing-art.html",
@@ -1659,13 +1664,23 @@
     },
     {
       "path": "layouts/partials/bret-meditation.html",
-      "bytes": 6242,
-      "sha256": "bdd2f9f2cae4d9377bd46578a6088674c5bd6337611548ed6b968a8d23cc0e5e"
+      "bytes": 6333,
+      "sha256": "fa3c2bf5cc75e03509a3c7c01783730ea76bc861b6bd38071e57f6597504aa69"
+    },
+    {
+      "path": "layouts/partials/bret-physical-flow.html",
+      "bytes": 5633,
+      "sha256": "f3808782d1abddbbe6e5fc7ad07656bb3ca5952d8415449439da89b718080726"
+    },
+    {
+      "path": "layouts/partials/bret-physical-sound.html",
+      "bytes": 627,
+      "sha256": "bb109f063d63acd97f40bd4fc9eb28df1af1044ee09b8de51ee9fc8d78769b99"
     },
     {
       "path": "layouts/partials/bret-physical.html",
-      "bytes": 5881,
-      "sha256": "513a3b8bab7a006d627fba9b9182e19f251baf279eac1b9417d58108ed1b7bab"
+      "bytes": 6118,
+      "sha256": "ba784d4403ccc28d4317716fcd807481e5d0778064f418bc86f73a3284804d11"
     },
     {
       "path": "layouts/partials/bret-practice.html",
@@ -1964,8 +1979,8 @@
     },
     {
       "path": "scripts/verify_build.py",
-      "bytes": 53692,
-      "sha256": "6888c40fd554d0dfd949642218b4e8f2b21a03f693ef0c384b7e423c666921fc"
+      "bytes": 53735,
+      "sha256": "6721e15e2685d2a71abf4b107467eeed3110c47b30c4d8848c839283d4b524a1"
     },
     {
       "path": "scripts/verify_dm_v2_fonts.py",
@@ -2354,8 +2369,8 @@
     },
     {
       "path": "static/bret/games/app.mjs",
-      "bytes": 37680,
-      "sha256": "9339acc50f9976410d0fc52e2709cdfc5166f55b4f0cc691868622206c165a61"
+      "bytes": 39343,
+      "sha256": "7d77b085fd8e6369be3db4167c1e70af6c63a236bfc53263f1a4dcd193bc1af1"
     },
     {
       "path": "static/bret/games/catalog.mjs",
@@ -2374,8 +2389,13 @@
     },
     {
       "path": "static/bret/games/directions.mjs",
-      "bytes": 10945,
-      "sha256": "82855886c464dadf9b5ab3da3e223d85047fbf51a4348dc7130712967d4908e3"
+      "bytes": 11606,
+      "sha256": "b0a00e8677b32f05c7be4efafe27c5da34116994c362f977cc53fd73cbf3dd6f"
+    },
+    {
+      "path": "static/bret/games/guidance.mjs",
+      "bytes": 3475,
+      "sha256": "0fa93ea4d4a7c2879b9c4c4a69a9226ce4c111a812c11e0463a09a0e85599270"
     },
     {
       "path": "static/bret/games/home.css",
@@ -2449,18 +2469,28 @@
     },
     {
       "path": "static/bret/games/physical-background.mjs",
-      "bytes": 3345,
-      "sha256": "abb6412534fbe4fc1ab0fee3ee6b8555911bbcac381b2f4628d644470f6d9158"
+      "bytes": 3344,
+      "sha256": "c70cff3ae402bb054c4ab53a61ed55d300be234b9ac05164f1cabec374bc979c"
+    },
+    {
+      "path": "static/bret/games/physical-flow.mjs",
+      "bytes": 10116,
+      "sha256": "8af7419b3e527875b7485820e554b2845f524e8d6213963a09a181c5a5fd2243"
     },
     {
       "path": "static/bret/games/physical-media.mjs",
-      "bytes": 6201,
-      "sha256": "3f71ce401225022024bd06a8dc9d78726938e46a7b798957a8b0e6b435317790"
+      "bytes": 6680,
+      "sha256": "222533764044c23f16a3d77508bc3f9ae882cbf71d169e79f013aa230e30d2b4"
     },
     {
       "path": "static/bret/games/physical-narration.mjs",
-      "bytes": 3405,
-      "sha256": "269b421f72914eb5d0cd7ba38af498bcf36679615b67faa9d995dec8c05a409f"
+      "bytes": 5260,
+      "sha256": "b496c76119c930b28c7adf23b17ee9e5217d2561ad19c972cc6c55908eead7b5"
+    },
+    {
+      "path": "static/bret/games/physical-plan.mjs",
+      "bytes": 2172,
+      "sha256": "24810a724e09b13ca17cae387ea022e8bcbcea165d77d4222404005bfac00197"
     },
     {
       "path": "static/bret/games/physical-preferences.mjs",
@@ -2469,13 +2499,13 @@
     },
     {
       "path": "static/bret/games/physical.css",
-      "bytes": 7606,
-      "sha256": "b9bdaf500863a2a96104771999350ef6a8ffb3238e59c765a4a9958acfe5aedd"
+      "bytes": 13177,
+      "sha256": "0d7c3821362193f35eaf2bb07dde52d8bb3c660c142347112d4be74256d6fc03"
     },
     {
       "path": "static/bret/games/physical.mjs",
-      "bytes": 37856,
-      "sha256": "aae488886a2d70cbb70cca17598efe616cbcc1778c85816827b050dc4628e3b2"
+      "bytes": 42914,
+      "sha256": "a873c58f6c23aeb53d45f2c5c37623727747036eccb04d4ac2753b38be1db527"
     },
     {
       "path": "static/bret/games/play.css",
@@ -2506,6 +2536,11 @@
       "path": "static/bret/games/shell.css",
       "bytes": 3415,
       "sha256": "5f91fa23d87d3e053e9fd75d0715ebcff74996af19dafd05ebf7a361b28c3b53"
+    },
+    {
+      "path": "static/bret/games/spoken-instructions.mjs",
+      "bytes": 2548,
+      "sha256": "3b7853b326aaf30d0fb46c8aad263e6753d8338f6770ba3bcf9df65222944bf2"
     },
     {
       "path": "static/bret/games/storage-notice.mjs",
@@ -2758,29 +2793,34 @@
       "sha256": "07e402d4dc267c085809325e5bd002ec4c934c43e3738febe822724062f5dc22"
     },
     {
+      "path": "static/content/bret/physical/guidance.json",
+      "bytes": 3681,
+      "sha256": "c7d8190753c820130c21a470aa1501b5325aefa09399b69969dcb8d4e15edf96"
+    },
+    {
       "path": "static/content/bret/physical/index.json",
-      "bytes": 2065,
-      "sha256": "df28833c9f1fc1bce50009b7a8a3865a86890b17fba35085ed8b6f28247c64e9"
+      "bytes": 2772,
+      "sha256": "1ce1cfc65c8fc1b07322446c58ecd1414cd3733af2506e19a978b7455ba21be0"
     },
     {
       "path": "static/content/bret/physical/pmr-breathing.json",
-      "bytes": 9482,
-      "sha256": "39a74fc57c60c8b04173a92771219392b916b5708d8544b0bb15129e7ad9fb97"
+      "bytes": 16257,
+      "sha256": "a91085bd1945395dbae1723bdf92a4e7aaf6d42dfc9f3a1171e01dbb01c30092"
     },
     {
       "path": "static/content/bret/physical/pmr-complete.json",
-      "bytes": 71119,
-      "sha256": "67317c08f2da6f4b81d2d4b1c7d7efd0b2db278957c1c0213d108fcabdb2348b"
+      "bytes": 129507,
+      "sha256": "2025abb2e1d26307e07043c6b48ee4637f6cc577c49fff1da8ad351887b87698"
     },
     {
       "path": "static/content/bret/physical/pmr-face.json",
-      "bytes": 22701,
-      "sha256": "50fa8f27610dbbaa3a78b8cc3852dab108e8212b7d45cb62d4c10662e9aa608b"
+      "bytes": 39017,
+      "sha256": "4a5c6d5ed5ad9f197fdd69701a835b96087ccfe9a001104d0552292af9741982"
     },
     {
       "path": "static/content/bret/physical/pmr-lower-body.json",
-      "bytes": 25537,
-      "sha256": "655fad5cd5902b835e01c4157b7610d00910c5a484cd68e2bbaccdc55a7faf32"
+      "bytes": 46677,
+      "sha256": "ad0e069206d4bd17ecb9110acf80b666a3b8bb7ad34caf837e7cb1c0f35995d9"
     },
     {
       "path": "static/content/bret/physical/pmr-music.json",
@@ -2790,12 +2830,12 @@
     {
       "path": "static/content/bret/physical/pmr-sets.json",
       "bytes": 1723,
-      "sha256": "14281dbcec625a66ee53af3cbe29f8203af2491e684257b407811d8ea6366611"
+      "sha256": "d023c00c0c848d4a3189756c2fd1a46b72cbb5cbcd578e925200af9456c47d8a"
     },
     {
       "path": "static/content/bret/physical/pmr-upper-body.json",
-      "bytes": 34650,
-      "sha256": "bf10e775a5a9ed2c407544814517e5d072912c1269244d5da8f778122adabe27"
+      "bytes": 63443,
+      "sha256": "0364a0cb7952c04b42b9aa57e0eabe4c2eb8cf93afd721bd0a1b695e756cbed6"
     },
     {
       "path": "static/dm-v2/assets/compare-add-icon-medium.svg",
@@ -3848,9 +3888,149 @@
       "sha256": "8a707d161daf688bfe009f152bda30f50db64d0bacaf1e89bb6dd980a95016b2"
     },
     {
+      "path": "static/media/bret/pmr/pmr-voice-00.3fbd140d030a2bb8.opus",
+      "bytes": 57688,
+      "sha256": "3fbd140d030a2bb88b3306fe088cf0d8e3105a2c56626eab16569015679d2442"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-01.11efc8164e0e8a9d.opus",
+      "bytes": 165305,
+      "sha256": "11efc8164e0e8a9dc9b9cb56a241d7b15fa2751c6d42b28f87345449b0184766"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-02.af974dc9d42bd631.opus",
+      "bytes": 168053,
+      "sha256": "af974dc9d42bd631a58e94ffa41a95365caca1f8d3f5b34ae30a965bc45d7f7c"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-03.6d0a577909f219df.opus",
+      "bytes": 172937,
+      "sha256": "6d0a577909f219dfb52014775adb0d6df3981e3a53f476d972f1a2100c3039a6"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-04.436b761396e59fac.opus",
+      "bytes": 170612,
+      "sha256": "436b761396e59fac5133a5c6359dae2f597e7bda248c9a1ad8dcde9cd5e5e8b0"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-05.1e087fc30c632e1f.opus",
+      "bytes": 168141,
+      "sha256": "1e087fc30c632e1fbaec710f6297455501d2015374b4885ac1711d00c006b595"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-06.2934b838222268a0.opus",
+      "bytes": 167742,
+      "sha256": "2934b838222268a07daccc1d9ca5011c435294faf5ddf6cca271e78244a4e92c"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-07.e4e37b377e3b2e56.opus",
+      "bytes": 167725,
+      "sha256": "e4e37b377e3b2e5686a59e774f842eeba5234c2e1befa40532ef40ac45966a1c"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-08.c7acc8c62fa3aa80.opus",
+      "bytes": 166133,
+      "sha256": "c7acc8c62fa3aa80a228f90c8eb04191bb2a6442bce919632d6ed6d0aa8ad783"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-09.cab5de4470c86657.opus",
+      "bytes": 132559,
+      "sha256": "cab5de4470c86657486044f611b2f3dc4096d7d93c376787de3c772a74ccc4fa"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-10.d730f9ec63e3a8d4.opus",
+      "bytes": 168685,
+      "sha256": "d730f9ec63e3a8d442f2945b11d930bb82136f8615e0af5c13fe6b93540cf217"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-11.e36cffac9a1de75a.opus",
+      "bytes": 164705,
+      "sha256": "e36cffac9a1de75a5b337217eac39bed700f1056dc1f9c8ee851afc1f43d983d"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-12.f97cccd9e06b7157.opus",
+      "bytes": 162956,
+      "sha256": "f97cccd9e06b7157774b7836b2949828afb400ea744646e9197bde2cc5fa7d98"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-13.5f1e089ed2c11083.opus",
+      "bytes": 172802,
+      "sha256": "5f1e089ed2c110838da59836cbbafb0f8bf8194c87818f446441ee995d63302d"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-14.7b436ce2f2e56cbd.opus",
+      "bytes": 78001,
+      "sha256": "7b436ce2f2e56cbd7ac14e4603316c8286bea04c618aa63fa3ea1107f31763a7"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-15.57fc59a954dc2098.opus",
+      "bytes": 54291,
+      "sha256": "57fc59a954dc209888001d80410f597485c88426c2bd36f4f2b88f8da89325c0"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-16.9289e773cb5e2d97.opus",
+      "bytes": 36814,
+      "sha256": "9289e773cb5e2d9742508cb9906f6e2a480e2cc49b3696576a51d28be1590d2b"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-17.7289d4911dcd391b.opus",
+      "bytes": 132559,
+      "sha256": "7289d4911dcd391b07aa996f3971d48af2055db2f7fb465a311e626ef4a239f6"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-18.467e55bce42ad1d6.opus",
+      "bytes": 43548,
+      "sha256": "467e55bce42ad1d62711d4023c16ea7248c7e75074f00cfbe2be156e66905c6f"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-breath-complete.5e9c783df70f8297.opus",
+      "bytes": 28352,
+      "sha256": "5e9c783df70f829727ecfc437ec638f7bec8cb228c11ecaf2ad795e8cd8f95a8"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-breath-hold.b1fe439a9ca56829.opus",
+      "bytes": 6052,
+      "sha256": "b1fe439a9ca5682909f2d1be802ffcb3b9ebf07a041ab38224333e40c5b22b34"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-breath-start.8cd0d7d655461a4d.opus",
+      "bytes": 28842,
+      "sha256": "8cd0d7d655461a4d45d646ac0949ccfaab9d451da88c5244290c55a2970224cb"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-exhale.eeca096e0b39bbb5.opus",
+      "bytes": 6721,
+      "sha256": "eeca096e0b39bbb5d06d9eeeb200d2df112e25abefb6cf88ee8c5d1bdf5ce91b"
+    },
+    {
       "path": "static/media/bret/pmr/pmr-voice-forehead.bcc29a2479c1932c.opus",
       "bytes": 122267,
       "sha256": "bcc29a2479c1932c35b6822845b4e066c18fbe00c05ee8ba324fe3ec8dc7769f"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-game-firefly.3c46dc3a7189965e.opus",
+      "bytes": 65800,
+      "sha256": "3c46dc3a7189965e66a0b26bf9c0a7a9a577427579f8a016257b8d06c70dfa90"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-game-landscape.5a327c7e700d3512.opus",
+      "bytes": 72315,
+      "sha256": "5a327c7e700d35127cd92d1c80de9f9c28cb8e624f475743153a77e92077202c"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-game-moles.5c3a5d0a7dd528f9.opus",
+      "bytes": 86845,
+      "sha256": "5c3a5d0a7dd528f9c1dbd945644a2d6c93c461b16611a4cdad198cc10601fed4"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-game-order.1d2eb3bfc301d9d6.opus",
+      "bytes": 66406,
+      "sha256": "1d2eb3bfc301d9d6653eb4ac42ce763dfc7257f8a4508be80e015c4ba6ddac6b"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-inhale.485118483007b6d4.opus",
+      "bytes": 5488,
+      "sha256": "485118483007b6d4117003e3ab83cbf9618912d7688e7f6f2817a306209ed98c"
     },
     {
       "path": "static/media/bret/relax-long/audio-4c5f873af406231d.opus",
@@ -4303,8 +4483,8 @@
       "sha256": "08081771136c6ac0a659b712141be52ccb8ef7761a4939b97e4f56c70d66d030"
     }
   ],
-  "scope": "PMR 142, website News and Opus/WebM delivery; native app contract is prepared separately",
+  "scope": "BRET 143 complete exercise selection and timed English action guidance; native app contract prepared separately",
   "validationMode": "owner-authorized local tests and native browser; no external or independent review claimed",
   "publicationStatus": "candidate_before_push",
-  "rollbackDeploymentId": "9bdb525a-cb28-44c0-85b1-af0ca5d532a8"
+  "rollbackDeploymentId": "911d60ad-321d-4833-8092-101b3bdd537a"
 }

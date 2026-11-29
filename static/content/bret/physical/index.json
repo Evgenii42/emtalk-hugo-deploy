@@ -7,11 +7,29 @@
       "id": "complete",
       "title": "Full practice",
       "jsonUrl": "/content/bret/physical/pmr-complete.json",
-      "version": "4601b09490398080",
+      "version": "fb8ffe1f9a86e7fd",
       "durationMs": 612000,
       "clipCount": 19,
       "narratedClipIds": [
-        "01"
+        "00",
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
       ],
       "thumbnailUrl": "/media/bret/pmr/pmr-01.2d04ea4fa1eaa6b4.webp"
     },
@@ -19,11 +37,17 @@
       "id": "face",
       "title": "Face relaxation",
       "jsonUrl": "/content/bret/physical/pmr-face.json",
-      "version": "45167b2b6c136268",
+      "version": "b58da1c3dda75ea2",
       "durationMs": 174000,
       "clipCount": 7,
       "narratedClipIds": [
-        "01"
+        "00",
+        "01",
+        "02",
+        "03",
+        "14",
+        "15",
+        "18"
       ],
       "thumbnailUrl": "/media/bret/pmr/pmr-01.2d04ea4fa1eaa6b4.webp"
     },
@@ -31,30 +55,54 @@
       "id": "upper-body",
       "title": "Upper body relaxation",
       "jsonUrl": "/content/bret/physical/pmr-upper-body.json",
-      "version": "0fdc3f6f252985f6",
+      "version": "44ffe3cc1ef9b125",
       "durationMs": 288000,
       "clipCount": 10,
-      "narratedClipIds": [],
+      "narratedClipIds": [
+        "00",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "14",
+        "15",
+        "18"
+      ],
       "thumbnailUrl": "/media/bret/pmr/pmr-04.440b4051c2ef8a67.webp"
     },
     {
       "id": "lower-body",
       "title": "Lower body relaxation",
       "jsonUrl": "/content/bret/physical/pmr-lower-body.json",
-      "version": "9820e06ee96ec6fa",
+      "version": "d96584b8be3961b5",
       "durationMs": 214000,
       "clipCount": 8,
-      "narratedClipIds": [],
+      "narratedClipIds": [
+        "00",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "18"
+      ],
       "thumbnailUrl": "/media/bret/pmr/pmr-10.7f3627b492f3b006.webp"
     },
     {
       "id": "breathing",
       "title": "Calm breathing",
       "jsonUrl": "/content/bret/physical/pmr-breathing.json",
-      "version": "ad68f037fbf8f8bb",
+      "version": "3e5edb43417767c3",
       "durationMs": 56000,
       "clipCount": 3,
-      "narratedClipIds": [],
+      "narratedClipIds": [
+        "00",
+        "17",
+        "18"
+      ],
       "thumbnailUrl": "/media/bret/pmr/pmr-17.332ac035e583ca98.webp"
     }
   ],
@@ -69,6 +117,7 @@
     ]
   },
   "offlinePolicy": "explicit_download_required",
-  "narrationCoverage": "forehead_only",
-  "version": "fd7990f6bbf0cc0e"
+  "narrationCoverage": "all_actions",
+  "version": "3124316cdffe69f2",
+  "guidanceJsonUrl": "/content/bret/physical/guidance.json"
 }

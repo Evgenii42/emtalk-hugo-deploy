@@ -4,7 +4,7 @@ import {hasPlaybackBuffer} from './playback-buffer.mjs';
 export function createNarrationTrack({audio:initialAudio,standbyAudio=null,mediaLoader=null,document:doc=globalThis.document,onError=()=>{},timers=globalThis,prefix=''}={}) {
   let audio=initialAudio,standby=standbyAudio,standbySource=null;
   let video=null,record=null,enabled=false,disposed=false,waiting=false,pending=false,serial=0,source=null;
-  let oncePlayed=false,bufferTimer=null;
+  let oncePlayed=false,bufferTimer=null,videoWaitTimer=null;
   const detach=[],waiters=new Set(),requests=new WeakMap();
   const retain=()=>mediaLoader?.retain([source,standbySource].filter(Boolean));
   function assign(node,url){
@@ -22,7 +22,8 @@ export function createNarrationTrack({audio:initialAudio,standbyAudio=null,media
   }
   const cancelReady=()=>{for(const cancel of [...waiters])cancel();};
   const stopped=()=>disposed||!enabled||!record||!video||video.paused||video.ended||video.seeking||video.error||waiting||oncePlayed||doc?.hidden;
-  function stop(){serial++;pending=false;clearTimeout(bufferTimer);bufferTimer=null;audio.pause();}
+  function clearVideoWait(){clearTimeout(videoWaitTimer);videoWaitTimer=null;}
+  function stop(){serial++;pending=false;clearTimeout(bufferTimer);bufferTimer=null;clearVideoWait();audio.pause();}
   function clearPrefetch(){if(!standby)return;requests.delete(standby);standby.pause();standby.removeAttribute('src');standby.preload='none';standby.load();standbySource=null;retain();}
   function failed(error){enabled=false;cancelReady();stop();clearPrefetch();onError(error);}
   function choose(narration){return narration?.sources.find(s=>audio.canPlayType(s.mimeType));}
@@ -36,13 +37,16 @@ export function createNarrationTrack({audio:initialAudio,standbyAudio=null,media
     if(disposed)return;
     try{
       prepare();
-      if(video&&record&&audio.readyState>=1){
+      if(video&&record&&audio.readyState>=2&&!audio.seeking){
         const target=Math.max(0,Math.min(video.currentTime||0,record.durationMs/1000));
-        if(force||Math.abs(audio.currentTime-target)>.1)audio.currentTime=target;
+        // Decoder clocks can differ by a few frames on phones. Seeking every
+        //100ms at100ms drift repeatedly interrupts speech, especially when a
+        // previous seek has not finished. Explicit video seeks still align.
+        if(force||Math.abs(audio.currentTime-target)>.35)audio.currentTime=target;
         audio.playbackRate=video.playbackRate||1;
       }
       if(stopped()){stop();return;}
-      if(audio.readyState<1||!audio.paused||pending)return;
+      if(audio.readyState<2||audio.seeking||!audio.paused||pending)return;
       const owner=audio,attempt=++serial;pending=true;
       Promise.resolve(owner.play()).then(()=>{
         if(attempt===serial)pending=false;
@@ -50,13 +54,13 @@ export function createNarrationTrack({audio:initialAudio,standbyAudio=null,media
       }).catch(error=>{if(!disposed&&attempt===serial&&owner===audio)failed(error);});
     }catch(error){failed(error);}
   }
-  const loaded=()=>sync(true);
+  const loaded=()=>sync();
   const error=()=>{if(source)failed(Error('Voice instructions could not load.'));};
   const stalled=()=>{clearTimeout(bufferTimer);bufferTimer=setTimeout(()=>{
     bufferTimer=null;
     if(enabled&&video&&!video.paused&&!video.ended&&audio.readyState<3&&!audio.seeking)failed(Error('Voice instructions are buffering. Retry to continue.'));
   },350);};
-  function audioEvents(node,attach){for(const [type,fn]of [['loadedmetadata',loaded],['error',error],['waiting',stalled]])node[attach?'addEventListener':'removeEventListener'](type,fn);}
+  function audioEvents(node,attach){for(const [type,fn]of [['loadeddata',loaded],['seeked',loaded],['canplay',loaded],['error',error],['waiting',stalled]])node[attach?'addEventListener':'removeEventListener'](type,fn);}
   audioEvents(audio,true);
   function bind(next,narration=null){
     cancelReady();stop();oncePlayed=false;for(const off of detach.splice(0))off();
@@ -73,11 +77,17 @@ export function createNarrationTrack({audio:initialAudio,standbyAudio=null,media
     if(!record)clearPrefetch();
     if(video){
       const on=(type,fn)=>{const node=video;node.addEventListener(type,fn);detach.push(()=>node.removeEventListener(type,fn));};
-      on('playing',()=>{waiting=false;sync(true);});on('play',()=>sync(true));
+      on('playing',()=>{clearVideoWait();waiting=false;sync();});on('play',()=>sync());
       for(const type of ['pause','seeking','ended','error'])on(type,stop);
       on('ended',()=>{if(record?.repeatPolicy==='once_per_entry')oncePlayed=true;});
       for(const type of ['seeked','ratechange'])on(type,()=>sync(true));
-      on('waiting',()=>{waiting=true;stop();});
+      on('waiting',()=>{
+        // A decoder may emit waiting/playing a few milliseconds apart even
+        // for a complete local Blob. Do not chop speech on these brief gaps.
+        clearVideoWait();videoWaitTimer=setTimeout(()=>{
+          videoWaitTimer=null;waiting=true;stop();
+        },120);
+      });
     }
     sync(true);
   }

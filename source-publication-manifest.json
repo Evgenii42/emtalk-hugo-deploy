@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "canonicalSourceCommit": "706107f23eca758a271eb720ccfc93293513f8db",
-  "stageParentCommit": "c9c4e10257184fa0612f35914b1e404166f51216",
-  "frozenReceiptSha256": "19725e92b2bcccb52c1a8c3e6daeff9264876f72380e99b1b3ca0ccd8ea49bae",
+  "canonicalSourceCommit": "756e773455aa7b2fe708d9fd618196a5edb119ad",
+  "stageParentCommit": "7990e5554556f6738a6dca2d161cd945d0042b84",
+  "frozenReceiptSha256": "5c063dbb8b4fcc8df5e9b95a576b3f7f2e190e717209fc3249befab416087aa9",
   "productionBaseURL": "https://www.emtalk.org/",
-  "sourceInputSnapshotSha256": "72356ad19f68ab1b2dcdc186bdcfee79bf3d5ccf1cf35ebf1e0b999df2a8207a",
-  "outputSnapshotSha256": "3ecfa5b9174c85f11c53913ed35c7e63a01d8c43cb5d13c0f33d9815380b60a2",
+  "sourceInputSnapshotSha256": "d5abe1603b62e8149245b3c4a05db9af77d36ed9bf8345bc4e0aeb19e36edc6f",
+  "outputSnapshotSha256": "6150b0f623c9587f0b10cdf4e4608742d5c535f032ada804c9a5efb808c7cf20",
   "sourceFiles": [
     {
       "path": ".hugo-version",
@@ -2484,8 +2484,8 @@
     },
     {
       "path": "static/bret/games/physical-narration.mjs",
-      "bytes": 7540,
-      "sha256": "97398c3578096934c36e7f3776dfeebada7e3cc0ef33d32e35c570adf7145d80"
+      "bytes": 8224,
+      "sha256": "16037bebcaaff4e112b78b7e31dc8b42642eb50b0045d21a255bb096dbe14727"
     },
     {
       "path": "static/bret/games/physical-plan.mjs",
@@ -2504,8 +2504,8 @@
     },
     {
       "path": "static/bret/games/physical.mjs",
-      "bytes": 44798,
-      "sha256": "29a34a38b0b8d144450ea2d9bbb46d7c2e8cc5363883a0d50e8afe9fcfa9dba6"
+      "bytes": 45484,
+      "sha256": "95f18b10755f5bd2dd88f9e13559ac4c733c5ce99836308b63a1a64c4f432d09"
     },
     {
       "path": "static/bret/games/play.css",
@@ -2805,27 +2805,27 @@
     {
       "path": "static/content/bret/physical/index.json",
       "bytes": 2772,
-      "sha256": "1ce1cfc65c8fc1b07322446c58ecd1414cd3733af2506e19a978b7455ba21be0"
+      "sha256": "e02e6f0db440d19bea783e4362723c66e723cd926ace45a163aa2a08ae60bc5e"
     },
     {
       "path": "static/content/bret/physical/pmr-breathing.json",
-      "bytes": 16257,
-      "sha256": "a91085bd1945395dbae1723bdf92a4e7aaf6d42dfc9f3a1171e01dbb01c30092"
+      "bytes": 17035,
+      "sha256": "b74c21b66584d9ae3013dc12d1a17eec7476efb012e2b5b9997a9121d6d610ab"
     },
     {
       "path": "static/content/bret/physical/pmr-complete.json",
-      "bytes": 129507,
-      "sha256": "2025abb2e1d26307e07043c6b48ee4637f6cc577c49fff1da8ad351887b87698"
+      "bytes": 134443,
+      "sha256": "549b7ae0a2e169a76c9df502720ef76577f4f6fb68b47e6f036366ed792f8914"
     },
     {
       "path": "static/content/bret/physical/pmr-face.json",
-      "bytes": 39017,
-      "sha256": "4a5c6d5ed5ad9f197fdd69701a835b96087ccfe9a001104d0552292af9741982"
+      "bytes": 40834,
+      "sha256": "6aaac65c96bfeda3877815bed7f4150f7abfa97d22f19d94797e2334d1041b5c"
     },
     {
       "path": "static/content/bret/physical/pmr-lower-body.json",
-      "bytes": 46677,
-      "sha256": "ad0e069206d4bd17ecb9110acf80b666a3b8bb7ad34caf837e7cb1c0f35995d9"
+      "bytes": 48754,
+      "sha256": "391cee9c72a8b87b3d21715f92fb13f4c3b363d1161332fa5420b352c8802c1c"
     },
     {
       "path": "static/content/bret/physical/pmr-music.json",
@@ -2835,12 +2835,12 @@
     {
       "path": "static/content/bret/physical/pmr-sets.json",
       "bytes": 1723,
-      "sha256": "d023c00c0c848d4a3189756c2fd1a46b72cbb5cbcd578e925200af9456c47d8a"
+      "sha256": "46da335d9f2ef822ea0647e132c7122837b3a2c8b78f38200f08b7258079f0ec"
     },
     {
       "path": "static/content/bret/physical/pmr-upper-body.json",
-      "bytes": 63443,
-      "sha256": "0364a0cb7952c04b42b9aa57e0eabe4c2eb8cf93afd721bd0a1b695e756cbed6"
+      "bytes": 66040,
+      "sha256": "f62db45ce59112c99bbabd9fcebdba4ee1fa86f65c96131f87a474d3af5a8473"
     },
     {
       "path": "static/dm-v2/assets/compare-add-icon-medium.svg",
@@ -3893,9 +3893,19 @@
       "sha256": "8a707d161daf688bfe009f152bda30f50db64d0bacaf1e89bb6dd980a95016b2"
     },
     {
+      "path": "static/media/bret/pmr/pmr-voice-00-compat.d8afbb2fc02bb386.mp3",
+      "bytes": 72524,
+      "sha256": "d8afbb2fc02bb386d989c4e843da6a7efef3c79e8d9af232db190a48a546e381"
+    },
+    {
       "path": "static/media/bret/pmr/pmr-voice-00.3fbd140d030a2bb8.opus",
       "bytes": 57688,
       "sha256": "3fbd140d030a2bb88b3306fe088cf0d8e3105a2c56626eab16569015679d2442"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-01-compat.4a82ab3544e51e37.mp3",
+      "bytes": 240572,
+      "sha256": "4a82ab3544e51e3746e10b9455942a8b9f736743715a13a0f90305421647e5d7"
     },
     {
       "path": "static/media/bret/pmr/pmr-voice-01.11efc8164e0e8a9d.opus",
@@ -3903,9 +3913,19 @@
       "sha256": "11efc8164e0e8a9dc9b9cb56a241d7b15fa2751c6d42b28f87345449b0184766"
     },
     {
+      "path": "static/media/bret/pmr/pmr-voice-02-compat.7c8946bfbb712fb8.mp3",
+      "bytes": 240572,
+      "sha256": "7c8946bfbb712fb8f705b13cf2dbaef34569cb2e1cf670c7ad109c7b6ce2380a"
+    },
+    {
       "path": "static/media/bret/pmr/pmr-voice-02.af974dc9d42bd631.opus",
       "bytes": 168053,
       "sha256": "af974dc9d42bd631a58e94ffa41a95365caca1f8d3f5b34ae30a965bc45d7f7c"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-03-compat.c19ddf5fc748957b.mp3",
+      "bytes": 240572,
+      "sha256": "c19ddf5fc748957b2f8a9712595c352111125b832e7c2eb364a0f554f3a8addb"
     },
     {
       "path": "static/media/bret/pmr/pmr-voice-03.6d0a577909f219df.opus",
@@ -3913,9 +3933,19 @@
       "sha256": "6d0a577909f219dfb52014775adb0d6df3981e3a53f476d972f1a2100c3039a6"
     },
     {
+      "path": "static/media/bret/pmr/pmr-voice-04-compat.73fff8e883fe17f7.mp3",
+      "bytes": 240572,
+      "sha256": "73fff8e883fe17f7acb8c88bb2fdd49a07f44642b27f0731ccc0e9bd40ce587b"
+    },
+    {
       "path": "static/media/bret/pmr/pmr-voice-04.436b761396e59fac.opus",
       "bytes": 170612,
       "sha256": "436b761396e59fac5133a5c6359dae2f597e7bda248c9a1ad8dcde9cd5e5e8b0"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-05-compat.65ad7ace33d3ace5.mp3",
+      "bytes": 240572,
+      "sha256": "65ad7ace33d3ace50dfb3bc7003dce810159b3441742f292954e5b0aa8529628"
     },
     {
       "path": "static/media/bret/pmr/pmr-voice-05.1e087fc30c632e1f.opus",
@@ -3923,9 +3953,19 @@
       "sha256": "1e087fc30c632e1fbaec710f6297455501d2015374b4885ac1711d00c006b595"
     },
     {
+      "path": "static/media/bret/pmr/pmr-voice-06-compat.9d43fcc5261d3cfd.mp3",
+      "bytes": 240572,
+      "sha256": "9d43fcc5261d3cfd6ef038b09f7d4943f6ff68e1949cd715d81fba6e73b0ed2b"
+    },
+    {
       "path": "static/media/bret/pmr/pmr-voice-06.2934b838222268a0.opus",
       "bytes": 167742,
       "sha256": "2934b838222268a07daccc1d9ca5011c435294faf5ddf6cca271e78244a4e92c"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-07-compat.3619271d5c2bf2f1.mp3",
+      "bytes": 240572,
+      "sha256": "3619271d5c2bf2f1db36365e3ea467eb600ea101ee35ba1941000869e798564b"
     },
     {
       "path": "static/media/bret/pmr/pmr-voice-07.e4e37b377e3b2e56.opus",
@@ -3933,9 +3973,19 @@
       "sha256": "e4e37b377e3b2e5686a59e774f842eeba5234c2e1befa40532ef40ac45966a1c"
     },
     {
+      "path": "static/media/bret/pmr/pmr-voice-08-compat.8a7eb4370c3b4677.mp3",
+      "bytes": 240572,
+      "sha256": "8a7eb4370c3b46772085bae9422f1e180159676995f80e5e1e9bd3588b72d8f8"
+    },
+    {
       "path": "static/media/bret/pmr/pmr-voice-08.c7acc8c62fa3aa80.opus",
       "bytes": 166133,
       "sha256": "c7acc8c62fa3aa80a228f90c8eb04191bb2a6442bce919632d6ed6d0aa8ad783"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-09-compat.895b0db9d2046175.mp3",
+      "bytes": 204572,
+      "sha256": "895b0db9d20461755743da70d4d52b09aaee549a3b73dc83eb8efc63f534d314"
     },
     {
       "path": "static/media/bret/pmr/pmr-voice-09.cab5de4470c86657.opus",
@@ -3943,9 +3993,19 @@
       "sha256": "cab5de4470c86657486044f611b2f3dc4096d7d93c376787de3c772a74ccc4fa"
     },
     {
+      "path": "static/media/bret/pmr/pmr-voice-10-compat.85635fdfcd229d79.mp3",
+      "bytes": 240572,
+      "sha256": "85635fdfcd229d790b46e3561850da115a6c1f656c577d7ea2512439232d197c"
+    },
+    {
       "path": "static/media/bret/pmr/pmr-voice-10.d730f9ec63e3a8d4.opus",
       "bytes": 168685,
       "sha256": "d730f9ec63e3a8d442f2945b11d930bb82136f8615e0af5c13fe6b93540cf217"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-11-compat.6b1da630863d875c.mp3",
+      "bytes": 240572,
+      "sha256": "6b1da630863d875cd6762751b47b8a4f13af36131e4944b975eb4084aad3fa5a"
     },
     {
       "path": "static/media/bret/pmr/pmr-voice-11.e36cffac9a1de75a.opus",
@@ -3953,9 +4013,19 @@
       "sha256": "e36cffac9a1de75a5b337217eac39bed700f1056dc1f9c8ee851afc1f43d983d"
     },
     {
+      "path": "static/media/bret/pmr/pmr-voice-12-compat.b2dce20a0016a703.mp3",
+      "bytes": 240572,
+      "sha256": "b2dce20a0016a703d91d31d5b4f3ee2571600bb58b616642e6b1c59cefb4c48c"
+    },
+    {
       "path": "static/media/bret/pmr/pmr-voice-12.f97cccd9e06b7157.opus",
       "bytes": 162956,
       "sha256": "f97cccd9e06b7157774b7836b2949828afb400ea744646e9197bde2cc5fa7d98"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-13-compat.4ec3d8914a5c8fff.mp3",
+      "bytes": 240572,
+      "sha256": "4ec3d8914a5c8fff10fe39cf8a306e83eef1b90b6356c09b1b6d24310e09b977"
     },
     {
       "path": "static/media/bret/pmr/pmr-voice-13.5f1e089ed2c11083.opus",
@@ -3963,9 +4033,19 @@
       "sha256": "5f1e089ed2c110838da59836cbbafb0f8bf8194c87818f446441ee995d63302d"
     },
     {
+      "path": "static/media/bret/pmr/pmr-voice-14-compat.94ac07bb436d46c0.mp3",
+      "bytes": 120620,
+      "sha256": "94ac07bb436d46c0e45b1e2bd3438510231edaed851d33aef8bb6ec0f1a534b7"
+    },
+    {
       "path": "static/media/bret/pmr/pmr-voice-14.7b436ce2f2e56cbd.opus",
       "bytes": 78001,
       "sha256": "7b436ce2f2e56cbd7ac14e4603316c8286bea04c618aa63fa3ea1107f31763a7"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-15-compat.09c0e10851858e28.mp3",
+      "bytes": 72524,
+      "sha256": "09c0e10851858e28de9f133ffb7c94ce0cafa113506f894fa87172c12932ddc9"
     },
     {
       "path": "static/media/bret/pmr/pmr-voice-15.57fc59a954dc2098.opus",
@@ -3973,14 +4053,29 @@
       "sha256": "57fc59a954dc209888001d80410f597485c88426c2bd36f4f2b88f8da89325c0"
     },
     {
+      "path": "static/media/bret/pmr/pmr-voice-16-compat.cf41351b3f983e84.mp3",
+      "bytes": 60572,
+      "sha256": "cf41351b3f983e84e775649f6b9936f23771c3b0b1138c2ae244ceb76e5ef763"
+    },
+    {
       "path": "static/media/bret/pmr/pmr-voice-16.9289e773cb5e2d97.opus",
       "bytes": 36814,
       "sha256": "9289e773cb5e2d9742508cb9906f6e2a480e2cc49b3696576a51d28be1590d2b"
     },
     {
+      "path": "static/media/bret/pmr/pmr-voice-17-compat.895b0db9d2046175.mp3",
+      "bytes": 204572,
+      "sha256": "895b0db9d20461755743da70d4d52b09aaee549a3b73dc83eb8efc63f534d314"
+    },
+    {
       "path": "static/media/bret/pmr/pmr-voice-17.7289d4911dcd391b.opus",
       "bytes": 132559,
       "sha256": "7289d4911dcd391b07aa996f3971d48af2055db2f7fb465a311e626ef4a239f6"
+    },
+    {
+      "path": "static/media/bret/pmr/pmr-voice-18-compat.dc938cdeb17e5a69.mp3",
+      "bytes": 60572,
+      "sha256": "dc938cdeb17e5a69b9faf39230408f1f0787e6ee05d42971ee0d9090a72b033a"
     },
     {
       "path": "static/media/bret/pmr/pmr-voice-18.467e55bce42ad1d6.opus",
@@ -4488,8 +4583,8 @@
       "sha256": "08081771136c6ac0a659b712141be52ccb8ef7761a4939b97e4f56c70d66d030"
     }
   ],
-  "scope": "BRET 145 PMR visible discovery, SEO, News/RSS, llms and AI catalogs, shared Physical background",
+  "scope": "BRET 146 mobile density-aware video, complete bounded clip preparation, stable voice synchronization and selected MP3 compatibility fallback",
   "validationMode": "owner-authorized local tests and native browser; no external or independent review claimed",
   "publicationStatus": "candidate_before_push",
-  "rollbackDeploymentId": "51299d54-ace1-471b-a629-a3a1cd16109e"
+  "rollbackDeploymentId": "512bf6a7-dc66-4cfc-9f5f-33936d37a2cf"
 }

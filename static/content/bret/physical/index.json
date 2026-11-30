@@ -7,7 +7,7 @@
       "id": "complete",
       "title": "Full practice",
       "jsonUrl": "/content/bret/physical/pmr-complete.json",
-      "version": "fb8ffe1f9a86e7fd",
+      "version": "40b5883c3987fe54",
       "durationMs": 612000,
       "clipCount": 19,
       "narratedClipIds": [
@@ -37,7 +37,7 @@
       "id": "face",
       "title": "Face relaxation",
       "jsonUrl": "/content/bret/physical/pmr-face.json",
-      "version": "b58da1c3dda75ea2",
+      "version": "fb02da744f91f0fd",
       "durationMs": 174000,
       "clipCount": 7,
       "narratedClipIds": [
@@ -55,7 +55,7 @@
       "id": "upper-body",
       "title": "Upper body relaxation",
       "jsonUrl": "/content/bret/physical/pmr-upper-body.json",
-      "version": "44ffe3cc1ef9b125",
+      "version": "db825fdfe6cd81d6",
       "durationMs": 288000,
       "clipCount": 10,
       "narratedClipIds": [
@@ -76,7 +76,7 @@
       "id": "lower-body",
       "title": "Lower body relaxation",
       "jsonUrl": "/content/bret/physical/pmr-lower-body.json",
-      "version": "d96584b8be3961b5",
+      "version": "eee4b94c488a09ae",
       "durationMs": 214000,
       "clipCount": 8,
       "narratedClipIds": [
@@ -95,7 +95,7 @@
       "id": "breathing",
       "title": "Calm breathing",
       "jsonUrl": "/content/bret/physical/pmr-breathing.json",
-      "version": "3e5edb43417767c3",
+      "version": "700d98261019a3d9",
       "durationMs": 56000,
       "clipCount": 3,
       "narratedClipIds": [
@@ -118,6 +118,6 @@
   },
   "offlinePolicy": "explicit_download_required",
   "narrationCoverage": "all_actions",
-  "version": "3124316cdffe69f2",
-  "guidanceJsonUrl": "/content/bret/physical/guidance.json"
+  "guidanceJsonUrl": "/content/bret/physical/guidance.json",
+  "version": "d4fe1820b1411e15"
 }

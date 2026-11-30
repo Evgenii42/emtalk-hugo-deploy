@@ -173,6 +173,16 @@ export function validateProgram(program) {
 }
 
 // Pick once per loaded program. Mobile and desktop share the same frame clock.
+export function physicalVideoWidth(width = globalThis.innerWidth, pixelRatio = globalThis.devicePixelRatio) {
+  const cssWidth = Number.isFinite(width) && width > 0 ? width : 720;
+  const density = Number.isFinite(pixelRatio) && pixelRatio > 0 ? Math.max(1, pixelRatio) : 1;
+  return Math.min(720, Math.max(360, Math.ceil(cssWidth * Math.min(2, density))));
+}
+
+export function physicalProgressiveVideo(width = globalThis.innerWidth) {
+  return !(Number.isFinite(width) && width > 0 && width <= 767);
+}
+
 export function selectClipSource(clip, canPlayType, displayWidth = 720) {
   if (!clip.sources) return clip;
   const supported = clip.sources.filter(source => canPlayType(
@@ -249,7 +259,11 @@ export function setupPhysical(
   const requestedSet = typeof window !== "undefined" && window.location
     ? new URLSearchParams(window.location.search).get("pmrSet") : "complete";
   const abort = new AbortController();
-  const media = mediaLoader || createPhysicalMediaLoader({ fetcher, progressive: true });
+  // Current720px clips are at most1.7MiB. Phones decode a complete bounded
+  // resource rather than competing progressive streams on a variable network.
+  const progressive = physicalProgressiveVideo();
+  const media = mediaLoader || createPhysicalMediaLoader({ fetcher, progressive,
+    ...(progressive ? {} : {maxBytes:3*1024*1024}) });
   const logicalURLs = new Map();
   const completedExerciseIds = new Set();
   let program = null,
@@ -647,6 +661,10 @@ export function setupPhysical(
       if (!sameCurrent) {
         if (logicalURLs.get(video) !== url) clearVideo(video);
         media.retain([logicalURLs.get(current()), url].filter(Boolean));
+        voiceBlocked=false;if(voiceRecovery)voiceRecovery.hidden=true;
+        // Prepare voice in parallel with the bounded mobile video transfer.
+        narration?.bind(video,clip.narration||null);
+        narration?.setEnabled(Boolean(voiceToggle?.checked));
         const resourceURL = await media.load(url, { seekable: position > 0 || forceReload });
         if (token !== generation || !visible || disposed) return;
         video.preload = "auto";
@@ -660,9 +678,6 @@ export function setupPhysical(
           video.poster = prefix + clip.posterUrl;
           video.load();
         }
-        voiceBlocked=false;if(voiceRecovery)voiceRecovery.hidden=true;
-        narration?.bind(video,clip.narration||null);
-        narration?.setEnabled(Boolean(voiceToggle?.checked));
         await ready(video, token);
         if (token !== generation || !visible || disposed) return;
       }
@@ -783,9 +798,9 @@ export function setupPhysical(
           throw cancelled();
         validateProgram(payload);
         if (payload.clips.some(clip => clip.sources)) {
-          // The panel may still be hidden while its manifest loads. Choose the
-          // compact mobile tier without multiplying by device pixel density.
-          const width = globalThis.innerWidth > 0 && globalThis.innerWidth <= 767 ? 360 : 720;
+          // The panel may still be hidden. Use viewport and density, capped at
+          // the existing720px tier; fetch only the selected variant.
+          const width = physicalVideoWidth();
           payload.clips = payload.clips.map(clip => selectClipSource(clip,
             type => videos[0].canPlayType?.(type) || "", width));
         }
@@ -1111,7 +1126,7 @@ export function setupPhysical(
     for (const video of videos) clearVideo(video);
     media.retain([]);
     narration?.bind(null);background?.bind(null);
-    const width = globalThis.innerWidth > 0 && globalThis.innerWidth <= 767 ? 360 : 720;
+    const width = physicalVideoWidth();
     program = {...candidate, clips:candidate.clips.map(clip=>selectClipSource(clip,type=>videos[0].canPlayType?.(type)||"",width))};
     index=0;active=0;pendingTarget=0;pendingPosition=0;lastKnownPosition=0;requestedSeek=null;
     completed=false;navigationFailed=false;playbackFailed=false;
@@ -1135,7 +1150,7 @@ export function setupPhysical(
   async function continueWith({insertClip=null}={}) {
     if(!program||disposed)return;
     if(insertClip){
-      const width=globalThis.innerWidth>0&&globalThis.innerWidth<=767?360:720;
+      const width=physicalVideoWidth();
       const clip=selectClipSource(insertClip,type=>videos[0].canPlayType?.(type)||"",width);
       program={...program,clips:[...program.clips.slice(0,index+1),clip,...program.clips.slice(index+1)],durationMs:program.durationMs+clip.durationMs};
       validateProgram(program);

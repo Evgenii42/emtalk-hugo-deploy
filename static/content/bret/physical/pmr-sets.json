@@ -26,7 +26,7 @@
         "17",
         "18"
       ],
-      "version": "fb8ffe1f9a86e7fd"
+      "version": "40b5883c3987fe54"
     },
     {
       "id": "face",
@@ -41,7 +41,7 @@
         "15",
         "18"
       ],
-      "version": "b58da1c3dda75ea2"
+      "version": "fb02da744f91f0fd"
     },
     {
       "id": "upper-body",
@@ -59,7 +59,7 @@
         "15",
         "18"
       ],
-      "version": "44ffe3cc1ef9b125"
+      "version": "db825fdfe6cd81d6"
     },
     {
       "id": "lower-body",
@@ -75,7 +75,7 @@
         "15",
         "18"
       ],
-      "version": "d96584b8be3961b5"
+      "version": "eee4b94c488a09ae"
     },
     {
       "id": "breathing",
@@ -86,8 +86,8 @@
         "17",
         "18"
       ],
-      "version": "3e5edb43417767c3"
+      "version": "700d98261019a3d9"
     }
   ],
-  "version": "5ba19bce88119a74"
+  "version": "17e503cd21c25189"
 }

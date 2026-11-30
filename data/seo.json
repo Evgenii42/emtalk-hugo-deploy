@@ -140,14 +140,14 @@
       "imageHeight": 1000
     },
     "/bret": {
-      "title": "Bret: Breathing, Relaxation and Games | EmTalk",
-      "description": "Try Bret breathing, guided meditation, Progressive Muscle Relaxation and four little games on the web. Choose your pace, voice guidance and optional music.",
+      "title": "Bret: Breathing, PMR, Meditation and Games | EmTalk",
+      "description": "Breathing exercises, Progressive Muscle Relaxation, guided meditation and little games. Choose your pace, English voice guidance and optional music in Bret.",
       "indexable": true,
       "headline": "Make a little space for yourself.",
-      "image": "/media/social-bret.417874ecbd3d.webp",
+      "image": "/media/social-bret-147.051c61c447e258a1.jpg",
       "imageWidth": 1200,
       "imageHeight": 630,
-      "imageAlt": "Breathing rings and a leaf, with the Bret title on a lavender background"
+      "imageAlt": "Neutral BRET illustration with layered lavender shapes, an orbit and a pause symbol"
     },
     "/dm": {
       "title": "DOS: Decision Operating System | EmTalk",
@@ -333,7 +333,11 @@
       "title": "Free Breathing Timer and Custom Rhythms | BRET",
       "description": "Use a box breathing or 4-7-8 timer, or create a custom rhythm. Video-guided muscle relaxation is available. Free BRET web practice, with no account needed.",
       "indexable": false,
-      "headline": "Breathing timer and custom rhythms"
+      "headline": "Breathing timer and custom rhythms",
+      "image": "/media/social-bret-147.051c61c447e258a1.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 630,
+      "imageAlt": "Neutral BRET illustration with layered lavender shapes, an orbit and a pause symbol"
     },
     "/news": {
       "title": "News from EmTalk | EmTalk",
@@ -396,10 +400,14 @@
       "imageAlt": "Illustrated steps and a sprout, labelled TAPL in development"
     },
     "/bret/app": {
-      "title": "Bret | EmTalk",
-      "description": "Choose breathing, Progressive Muscle Relaxation, guided meditation or four little games. Set your pace, English voice guidance and optional music.",
+      "title": "Bret Web App: Breathing, PMR, Meditation and Games | EmTalk",
+      "description": "Choose breathing, Progressive Muscle Relaxation, guided meditation or little games in Bret. Set your pace, English voice guidance and optional background music.",
       "headline": "Bret",
-      "indexable": false
+      "indexable": false,
+      "image": "/media/social-bret-147.051c61c447e258a1.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 630,
+      "imageAlt": "Neutral BRET illustration with layered lavender shapes, an orbit and a pause symbol"
     },
     "/bret/journey": {
       "title": "Bret Breathing Journey | EmTalk",
@@ -440,14 +448,14 @@
       "imageAlt": "Two compared option shapes with the DOS title for the new decision workspace"
     },
     "/news/bret-physical-exercises": {
-      "title": "Progressive Muscle Relaxation (PMR) in Bret | EmTalk",
+      "title": "Progressive Muscle Relaxation: 13 Body Areas | Bret",
       "headline": "Progressive Muscle Relaxation: choose your practice in Bret",
-      "description": "Try Progressive Muscle Relaxation in Bret. Choose body areas, follow English voice and video guidance, and adjust optional music. Free on the web.",
+      "description": "Choose from 13 body areas for guided Progressive Muscle Relaxation. Practise at your pace with video, English voice and optional music in Bret.",
       "indexable": true,
-      "image": "/media/social-news-bret-physical.2d04ea4fa1eaa6b4.webp",
-      "imageWidth": 720,
-      "imageHeight": 716,
-      "imageAlt": "The BRET woman demonstrating a forehead relaxation exercise"
+      "image": "/media/social-pmr-147.466b37a15e41fa83.jpg",
+      "imageWidth": 1200,
+      "imageHeight": 630,
+      "imageAlt": "Neutral Progressive Muscle Relaxation card with layered lavender shapes, an orbit and a pause symbol"
     }
   }
 }

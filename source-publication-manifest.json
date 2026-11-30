@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "canonicalSourceCommit": "756e773455aa7b2fe708d9fd618196a5edb119ad",
-  "stageParentCommit": "7990e5554556f6738a6dca2d161cd945d0042b84",
-  "frozenReceiptSha256": "5c063dbb8b4fcc8df5e9b95a576b3f7f2e190e717209fc3249befab416087aa9",
+  "canonicalSourceCommit": "dd34c4a4223e861e08e8cb235aaa9b8c66078f32",
+  "stageParentCommit": "0fbcba063aa6ba98a3ec1fd6fea52cbd038852ac",
+  "frozenReceiptSha256": "54893c7cafb2cdd51dce0f1c4d31d4ef4315bb4b7989b29d2263ed35106b52db",
   "productionBaseURL": "https://www.emtalk.org/",
-  "sourceInputSnapshotSha256": "d5abe1603b62e8149245b3c4a05db9af77d36ed9bf8345bc4e0aeb19e36edc6f",
-  "outputSnapshotSha256": "6150b0f623c9587f0b10cdf4e4608742d5c535f032ada804c9a5efb808c7cf20",
+  "sourceInputSnapshotSha256": "ca5a4db80dfb38499d82eff23ed21b2b028be94d70790ed6a5adc0ceed30b271",
+  "outputSnapshotSha256": "e3720f91dd8a9b29eb8f560a43c7373b258efa29c312593d07aa05f92e66672d",
   "sourceFiles": [
     {
       "path": ".hugo-version",
@@ -698,6 +698,16 @@
       "sha256": "cb4c78e578483a1c62a47bee6423570e031c5b57a84793e8316dfd94a169e12d"
     },
     {
+      "path": "assets/social147/bret.svg",
+      "bytes": 2026,
+      "sha256": "9d966875ef96635dd07ca806fc5c59e0a6f7eb9d76ba993142c9f6edb962fd4c"
+    },
+    {
+      "path": "assets/social147/pmr.svg",
+      "bytes": 2040,
+      "sha256": "b80a46a946ff68cda3921d587218ae18c819a12c0c0e3a6fc76faaed5bede545"
+    },
+    {
       "path": "content/_index.md",
       "bytes": 124,
       "sha256": "62bd958f7044c472f1c1051c63ba603bf04b9fdcf7d7fc3be026fd8ae9f4f01f"
@@ -899,8 +909,8 @@
     },
     {
       "path": "content/news/bret-physical-exercises.md",
-      "bytes": 2434,
-      "sha256": "c1c8b31a5411f5d45be0867b2016b1e40ac3d9d719284fae1b2329dd6b9e10b8"
+      "bytes": 2852,
+      "sha256": "4c03accd502d108e3e35136d81132448d55fc530b1e660fa1ed9155b98fd609b"
     },
     {
       "path": "content/news/decision-matrix-browser.md",
@@ -1084,8 +1094,8 @@
     },
     {
       "path": "data/render.json",
-      "bytes": 5812260,
-      "sha256": "b18cee9a86fd2cd3d0da47bbf8308aed5821241c261d51636703ec9457f646ff"
+      "bytes": 5812681,
+      "sha256": "69ec6a54ced401eaa37511f442d8056b4f7b618ca3c9478a44d94f469143e1c9"
     },
     {
       "path": "data/route-map.json",
@@ -1094,8 +1104,8 @@
     },
     {
       "path": "data/seo.json",
-      "bytes": 23940,
-      "sha256": "7c86b6d4eca850f9b716514ac530731dedcbeac3d30393e72334cbdd40f6d8bd"
+      "bytes": 24488,
+      "sha256": "ee8a8867cdb8a2680c7ac9556ec55752c5a165994e4b17bf3ffb7a1e7ded824e"
     },
     {
       "path": "data/source-content-schema.json",
@@ -1654,8 +1664,8 @@
     },
     {
       "path": "layouts/partials/bret-landing.html",
-      "bytes": 10257,
-      "sha256": "4b157d7838b208d7de97772d9359cc01a1bdc4be3bd1627dff6a622ddbe84899"
+      "bytes": 10323,
+      "sha256": "b5faf8f689c0ddaaa5eaf346c8951726084b96155757f44408f6bc1f22d4aa1f"
     },
     {
       "path": "layouts/partials/bret-launch.html",
@@ -4433,6 +4443,11 @@
       "sha256": "6dcc54bf655cc50e551b3df8601ce50b99557fdd52be8820384a989dadb604c5"
     },
     {
+      "path": "static/media/social-bret-147.051c61c447e258a1.jpg",
+      "bytes": 57174,
+      "sha256": "051c61c447e258a11bd50dcaf48791f92dcc8179cd35a2247732c597268521b5"
+    },
+    {
       "path": "static/media/social-bret.417874ecbd3d.webp",
       "bytes": 22462,
       "sha256": "417874ecbd3d7f5ba4f9913ecd7ed21a27329e79184437d17ba0d20351bb26a8"
@@ -4491,6 +4506,11 @@
       "path": "static/media/social-news.5e379dc905fd.webp",
       "bytes": 21282,
       "sha256": "5e379dc905fd246eee2a2b725e4d9854c19efa18626ed1554b877ca1962cf783"
+    },
+    {
+      "path": "static/media/social-pmr-147.466b37a15e41fa83.jpg",
+      "bytes": 64021,
+      "sha256": "466b37a15e41fa83919ff1c46d8ca2b7410f205cc271bd06f260b03cc2eb0139"
     },
     {
       "path": "static/media/social-tests.8d1252a67be7.webp",
@@ -4583,8 +4603,8 @@
       "sha256": "08081771136c6ac0a659b712141be52ccb8ef7761a4939b97e4f56c70d66d030"
     }
   ],
-  "scope": "BRET 146 mobile density-aware video, complete bounded clip preparation, stable voice synchronization and selected MP3 compatibility fallback",
+  "scope": "BRET 147 neutral DOS-style BRET/PMR share cards and current English PMR SEO/visible content",
   "validationMode": "owner-authorized local tests and native browser; no external or independent review claimed",
   "publicationStatus": "candidate_before_push",
-  "rollbackDeploymentId": "512bf6a7-dc66-4cfc-9f5f-33936d37a2cf"
+  "rollbackDeploymentId": "fc471092-5f2b-48fa-9f08-10f57c63aaaf"
 }
